@@ -1,0 +1,11 @@
+{
+  "source": "/Volumes/OutAt Mac Mini/Development & Production/ChatGPT Projects/3dudes1Quest",
+  "HEAD": "2cd82798bd58f9c739fab025a3bc9b10a6e78f99",
+  "files": {
+    "scripts/measure-build4.cjs": "3b152d179d69318bd407ad26482d605783b97ff03181edf6cff07d0812131604",
+    "scripts/measure-gameplay-polish.cjs": "8c7699a55e70660f19a8e798a23d031d69243452c3c205b12ca46920efde8de3",
+    "scripts/measure-master-art.cjs": "e45cf19e9b1daf20fa9c2dcd32c14307af79b577da48fb4571a44ea765655bd3",
+    "scripts/measure-survival.cjs": "21313bda50b8969382c59f01eeef1246206ae341c5d291ea05e5549bb3fd6c3c",
+    "scripts/serve-comparison45.cjs": "3840267492e1e0d419184f883b3f1b8a3b37d395c947bd17b1c337bee425d27f"
+  }
+}

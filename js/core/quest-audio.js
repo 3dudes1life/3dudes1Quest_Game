@@ -94,7 +94,7 @@
     blocked=true;playing=false;if(interval!==null){clearInterval(interval);interval=null}stop();
     clearTimeout(suspendTimer);suspendTimer=setTimeout(()=>{if(blocked&&ctx?.state==='running')ctx.suspend().catch(()=>{})},24);
   }
-  const priority={gameOver:5,bossDefeat:5,damage:4,bossAppear:4,warning:4,checkpoint:3,beacon:3,portal:3,secret:3,card:3,memory:3};
+  const priority={queenVictory:5,queenIntro:4,queenReady:3,queenSolo:3,queenDuo:3,gameOver:5,bossDefeat:5,damage:4,bossAppear:4,warning:4,checkpoint:3,beacon:3,portal:3,secret:3,card:3,memory:3};
   function effect(name){
     if(!ctx||ctx.state!=='running'||blocked||settings.mute||!settings.sfx||settings.sfxVolume===0)return false;
     const specs=QuestScore.effects[name];if(!specs)return false;
@@ -107,7 +107,7 @@
       for(const v of active.filter(v=>v.priority<p)){v.retiring=true;fadeVoice(v,now);}
       if(active.filter(v=>!v.retiring).length+specs.length>14||voices.size+specs.length>40){dropped++;return false}
     }
-    if(name==='gameOver')duckUntil=now+1.1;
+    if(name==='gameOver')duckUntil=now+1.1;else if(name==='queenVictory')duckUntil=now+.55;
     cooldowns.set(name,now);counts[name]=(counts[name]||0)+1;
     for(const spec of specs)note(spec,now+.002,'sfx',p);
     return true;

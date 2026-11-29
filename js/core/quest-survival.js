@@ -122,7 +122,7 @@
   shieldUntil=adapter.now()+BALANCE.shieldMs;chargeBlockedUntil=adapter.now()+2500;
   // Existing projectiles, collision rules and phase gates own all damage. Maximum six shots.
   survivors.forEach(i=>{adapter.emit(i,-12);adapter.emit(i,12)});
-  adapter.interrupt();window.QuestAudio?.effect('throuple');announce(tier()+'! · short shield active');render();return true;
+  adapter.interrupt();window.QuestAudio?.effect(window.QuestQueenShowcase?.activationCue(survivors.length)||'throuple');window.QuestQueenShowcase?.feedback('activation',{survivors,tier:tier()});announce(tier()+'! · short shield active');render();return true;
  }
  function announce(text){if(typeof document==='undefined')return;for(const id of ['survivalStatus','survivalMenuStatus','survivalPauseStatus','survivalEndStatus']){const el=document.getElementById(id);if(el)el.textContent=text}}
  function mount(){
@@ -167,6 +167,7 @@
   const ready=live()&&!blocked&&!practice&&record.charge===100&&!needsTeam;
   button.dataset.ready=String(ready);button.textContent=(testing?'TEST · ':'')+tier()+' '+record.charge+'% · '+(practice?'PRACTICE':blocked?'DRAIN · WAIT':ready?'READY · T':record.charge===100?'NEED '+missing.join(' + '):'T');
   button.setAttribute('aria-label',tier()+' '+record.charge+' percent. '+(practice?'Practice fight; campaign charge is protected.':blocked?'Rights Drain; wait for powers to return.':ready?'Ready. Press T or tap to activate.':needsTeam?'Land '+missing.join(', ')+' powers; fill charge through hits and objectives.':'Fill charge through hits and objectives.'));
+  window.QuestQueenShowcase?.feedback('state',{characters:record.characters.map(c=>({hp:c.hp})),active:record.active,charge:record.charge,contributions:record.contributions.slice(),ready,blocked,practice,tier:tier()});
   button.title=practice?'Practice fight — campaign charge is protected.':blocked?'Rights Drain — wait for powers to return.':ready?'Ready — press T or tap.':record.charge===100?'Land '+missing.join(' + ')+' powers to complete the team.':'Land powers and complete objectives to charge. Check marks show contributions.';
  }
  if(typeof addEventListener==='function')addEventListener('storage',e=>{
