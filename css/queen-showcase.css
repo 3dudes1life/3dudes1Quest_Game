@@ -1,0 +1,29 @@
+/* Only the SoCal Queen uses these rules; Build 4.5 owns all viewport geometry. */
+.queenPortrait{display:none}
+.queen-showcase-active #objectiveCard{padding-left:28px!important;border-radius:0;background:#17162c;color:#fff5ac;overflow:hidden}
+.queen-showcase-active #objectiveCard strong{font-family:ui-monospace,monospace;white-space:nowrap}
+.quest-layout.queen-showcase-active #objectiveCard .queenPortrait{display:block;position:absolute;left:4px;top:4px;width:20px;height:20px;overflow:hidden}
+.queen-showcase-active .queenPortrait img{width:80px;height:20px;max-width:none;image-rendering:pixelated}
+.queen-showcase-active:is([data-queen-stage=warning],[data-queen-stage=windup],[data-queen-stage=rain]) #objectiveCard{outline:2px solid #ffe47b;outline-offset:-2px;color:#fff5ac}
+.queen-showcase-active:is([data-queen-stage=intro],[data-queen-stage=victory]) #objectiveCard{color:#8cffe0}
+.queen-showcase-active :is(#achievementStack,#petMoment,#bossTaunt,#combatStatus,#cinematicZoneCard){visibility:hidden!important;pointer-events:none}
+.queen-showcase-active #message[data-channel=queen]{visibility:hidden}
+/* Fix the proven simultaneous top/bottom constraint; keep the existing action. */
+.quest-layout.queen-showcase-active #triangleUltimateBtn{position:fixed;top:auto!important;bottom:calc(6px + env(safe-area-inset-bottom));height:44px;min-height:44px;max-height:44px;box-sizing:border-box}
+.quest-layout.queen-showcase-active.quest-rails #triangleUltimateBtn{top:auto!important;bottom:calc(100vh - var(--view-y) - var(--view-h) + var(--control-size) + 22px);left:calc(var(--view-x) + 8px);right:auto;transform:none;width:124px}
+.quest-layout.queen-showcase-active.quest-rails[data-control-hand=left] #triangleUltimateBtn{left:auto;right:calc(100vw - var(--view-x) - var(--view-w) + 8px)}
+.queenContribution{display:none}
+.queen-showcase-active .survivor{position:relative;display:grid;grid-template-columns:24px auto;column-gap:3px;row-gap:0;padding-left:8px}
+.queen-showcase-active .survivor::before{position:absolute;left:0;top:0}
+.queen-showcase-active .survivor img{grid-column:1;grid-row:1 / 3}
+.queen-showcase-active .survivor>span{grid-column:2;grid-row:1}
+.queen-showcase-active .survivor .queenContribution{grid-column:2;grid-row:2}
+.queen-showcase-active .queenContribution{display:block;font:700 11px/12px ui-monospace,monospace;color:#fff1a3;text-decoration:none}
+.queen-showcase-active .survivor[data-queen-hit=true] .queenContribution{color:#97ffcf}
+.queen-showcase-active #teamPower{position:relative;font-family:ui-monospace,monospace;padding-bottom:6px}
+.queen-showcase-active #teamPower::after{content:'';position:absolute;left:0;bottom:0;width:var(--queen-charge,0%);height:3px;background:#ffe47b;max-width:100%}
+@media(max-width:950px){.queen-showcase-active #survivalHud{font-size:11px}.queen-showcase-active .survivor{column-gap:1px}.queen-showcase-active #teamPower{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.queen-showcase-active #teamPower{animation:none;transition:none}}
+
+/* A brief team payoff stays in its reserved button, never over the arena. */
+.queen-showcase-active #teamPower[data-queen-burst]::before{content:attr(data-queen-burst);position:absolute;inset:2px;display:grid;place-items:center;background:#144337;color:#fff38a;font:700 12px/1.2 ui-monospace,monospace;z-index:1}

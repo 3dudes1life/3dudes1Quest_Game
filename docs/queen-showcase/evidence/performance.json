@@ -1,0 +1,234 @@
+{
+  "method": "Sequential isolated unthrottled Chromium, 300 RAF intervals per arena fixture after first-use hits. Real combat update/draw, protected player, fixture entry. First-use CPU includes the existing damage method and a canvas draw; no device latency, sustained thermal, GPU memory or leak certification. Heap observations are approximate and GC-dependent.",
+  "browserVersion": "151.0.7922.34",
+  "results": [
+    {
+      "label": "before",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "frames": 300,
+      "rafMs": {
+        "p50": 13.300000000000182,
+        "p95": 14.899999999999636,
+        "max": 320.1999999999998
+      },
+      "drawAndUpdateCpuMs": {
+        "p50": 0.699999988079071,
+        "p95": 0.9000000357627869,
+        "max": 4
+      },
+      "over33": 1,
+      "longTasks": [
+        327
+      ],
+      "firstUse": [
+        {
+          "owner": 0,
+          "cpuMs": 6
+        },
+        {
+          "owner": 1,
+          "cpuMs": 0.800000011920929
+        },
+        {
+          "owner": 2,
+          "cpuMs": 0.5999999642372131
+        }
+      ],
+      "heapBefore": 10000000,
+      "heapAfter": 10000000,
+      "domNodes": 490,
+      "canvas": {
+        "x": 85.328125,
+        "y": 100,
+        "width": 1109.328125,
+        "height": 624,
+        "top": 100,
+        "right": 1194.65625,
+        "bottom": 724,
+        "left": 85.328125
+      }
+    },
+    {
+      "label": "after",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "frames": 300,
+      "rafMs": {
+        "p50": 13.300000000000182,
+        "p95": 14.799999999999955,
+        "max": 15.300000000000182
+      },
+      "drawAndUpdateCpuMs": {
+        "p50": 0.800000011920929,
+        "p95": 1.0999999642372131,
+        "max": 2.599999964237213
+      },
+      "over33": 0,
+      "longTasks": [],
+      "firstUse": [
+        {
+          "owner": 0,
+          "cpuMs": 5.899999976158142
+        },
+        {
+          "owner": 1,
+          "cpuMs": 0.8999999761581421
+        },
+        {
+          "owner": 2,
+          "cpuMs": 0.800000011920929
+        }
+      ],
+      "heapBefore": 39600000,
+      "heapAfter": 39600000,
+      "showcase": {
+        "active": true,
+        "stage": "rain",
+        "impacts": 3,
+        "activations": 0,
+        "effects": 0,
+        "maxEffects": 3,
+        "ready": false,
+        "team": {
+          "charge": 15,
+          "contributions": [
+            true,
+            true,
+            true
+          ],
+          "tier": "THROUPLE POWER"
+        },
+        "reducedMotion": false
+      },
+      "domNodes": 502,
+      "canvas": {
+        "x": 85.328125,
+        "y": 100,
+        "width": 1109.328125,
+        "height": 624,
+        "top": 100,
+        "right": 1194.65625,
+        "bottom": 724,
+        "left": 85.328125
+      }
+    },
+    {
+      "label": "before",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "frames": 300,
+      "rafMs": {
+        "p50": 13.300000000000182,
+        "p95": 14.700000000000273,
+        "max": 53.399999999999864
+      },
+      "drawAndUpdateCpuMs": {
+        "p50": 2.199999988079071,
+        "p95": 2.600000023841858,
+        "max": 4.300000011920929
+      },
+      "over33": 1,
+      "longTasks": [],
+      "firstUse": [
+        {
+          "owner": 0,
+          "cpuMs": 7.800000011920929
+        },
+        {
+          "owner": 1,
+          "cpuMs": 2.300000011920929
+        },
+        {
+          "owner": 2,
+          "cpuMs": 2
+        }
+      ],
+      "heapBefore": 39600000,
+      "heapAfter": 39600000,
+      "domNodes": 495,
+      "canvas": {
+        "x": 293.546875,
+        "y": 128,
+        "width": 152.875,
+        "height": 86,
+        "top": 128,
+        "right": 446.421875,
+        "bottom": 214,
+        "left": 293.546875
+      }
+    },
+    {
+      "label": "after",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "frames": 300,
+      "rafMs": {
+        "p50": 13.300000000000182,
+        "p95": 14.699999999999818,
+        "max": 26.799999999999955
+      },
+      "drawAndUpdateCpuMs": {
+        "p50": 2.300000011920929,
+        "p95": 2.600000023841858,
+        "max": 4.400000035762787
+      },
+      "over33": 0,
+      "longTasks": [],
+      "firstUse": [
+        {
+          "owner": 0,
+          "cpuMs": 10.699999988079071
+        },
+        {
+          "owner": 1,
+          "cpuMs": 2.5
+        },
+        {
+          "owner": 2,
+          "cpuMs": 2.199999988079071
+        }
+      ],
+      "heapBefore": 10000000,
+      "heapAfter": 10000000,
+      "showcase": {
+        "active": true,
+        "stage": "watch",
+        "impacts": 3,
+        "activations": 0,
+        "effects": 0,
+        "maxEffects": 3,
+        "ready": false,
+        "team": {
+          "charge": 15,
+          "contributions": [
+            true,
+            true,
+            true
+          ],
+          "tier": "THROUPLE POWER"
+        },
+        "reducedMotion": false
+      },
+      "domNodes": 502,
+      "canvas": {
+        "x": 293.546875,
+        "y": 128,
+        "width": 152.875,
+        "height": 86,
+        "top": 128,
+        "right": 446.421875,
+        "bottom": 214,
+        "left": 293.546875
+      }
+    }
+  ]
+}

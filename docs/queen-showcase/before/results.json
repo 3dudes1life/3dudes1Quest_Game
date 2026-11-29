@@ -1,0 +1,2940 @@
+{
+  "phase": "baseline-curated",
+  "results": [
+    {
+      "name": "desktop-legacy",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "touch": false,
+      "survival": false,
+      "seconds": 38.245,
+      "queenFightSeconds": 6.15,
+      "teamUsed": false,
+      "events": [
+        {
+          "type": "queen-entry",
+          "seconds": 15.638,
+          "state": {
+            "x": 4271.21999999994,
+            "y": 548,
+            "feet": 620,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7871.159999999998,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": 0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -687,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": true,
+            "queenDone": false,
+            "boss": {
+              "x": 4498.95,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 10,
+              "maxHp": 10,
+              "active": true,
+              "alive": true,
+              "cool": 89,
+              "dir": -1,
+              "phase": 1,
+              "summoned": false
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 1,
+            "health": 4,
+            "team": null,
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 361,
+          "hp": 9,
+          "dude": 0,
+          "team": null
+        },
+        {
+          "type": "hp-loss",
+          "time": 609,
+          "hp": 8,
+          "dude": 0,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 1212,
+          "cool": 16,
+          "phase": 2
+        },
+        {
+          "type": "hp-loss",
+          "time": 1386,
+          "hp": 7,
+          "dude": 0,
+          "team": null
+        },
+        {
+          "type": "hp-loss",
+          "time": 1571,
+          "hp": 4,
+          "dude": 1,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 2186,
+          "cool": 16,
+          "phase": 3
+        },
+        {
+          "type": "warning",
+          "time": 2895,
+          "cool": 15,
+          "phase": 3
+        },
+        {
+          "type": "hp-loss",
+          "time": 3109,
+          "hp": 3,
+          "dude": 2,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 3630,
+          "cool": 13,
+          "phase": 3
+        },
+        {
+          "type": "warning",
+          "time": 4308,
+          "cool": 15,
+          "phase": 3
+        },
+        {
+          "type": "warning",
+          "time": 5001,
+          "cool": 15,
+          "phase": 3
+        },
+        {
+          "type": "warning",
+          "time": 5671,
+          "cool": 17,
+          "phase": 3
+        },
+        {
+          "type": "hp-loss",
+          "time": 5672,
+          "hp": 1,
+          "dude": 2,
+          "team": null
+        },
+        {
+          "type": "victory",
+          "seconds": 21.788,
+          "state": {
+            "x": 4293.537027817134,
+            "y": 438,
+            "feet": 510,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7818.460000000007,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": 0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -1056,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": false,
+            "queenDone": true,
+            "boss": {
+              "x": 4452.502958897776,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 0,
+              "maxHp": 10,
+              "active": false,
+              "alive": false,
+              "cool": 33,
+              "dir": -1,
+              "phase": 3,
+              "summoned": true,
+              "transformUntil": 14349.99999999986,
+              "warned": false,
+              "animUntil": 18449.99999999989
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 2,
+            "health": 4,
+            "team": null,
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        }
+      ],
+      "errors": [],
+      "method": "Browser keyboard and UI clicks;no game-state writes"
+    },
+    {
+      "name": "desktop-survival",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "touch": false,
+      "survival": true,
+      "video": "videos/page@0df52d78e8ad888bcaae8d72528ccb9e.webm",
+      "seconds": 35.393,
+      "queenFightSeconds": 2.924,
+      "teamUsed": true,
+      "events": [
+        {
+          "type": "queen-entry",
+          "seconds": 16.554,
+          "state": {
+            "x": 4294.0199999999395,
+            "y": 548,
+            "feet": 620,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7873.639999999998,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": 0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -691,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": true,
+            "queenDone": false,
+            "boss": {
+              "x": 4494.749999999999,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 10,
+              "maxHp": 10,
+              "active": true,
+              "alive": true,
+              "cool": 85,
+              "dir": -1,
+              "phase": 1,
+              "summoned": false
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 1,
+            "health": 4,
+            "team": {
+              "charge": 100,
+              "contributions": [
+                false,
+                true,
+                false
+              ],
+              "characters": [
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                }
+              ]
+            },
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 359,
+          "hp": 9,
+          "dude": 0,
+          "team": {
+            "charge": 100,
+            "contributions": [
+              true,
+              true,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 625,
+          "hp": 8,
+          "dude": 2,
+          "team": {
+            "charge": 100,
+            "contributions": [
+              true,
+              true,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "warning",
+          "time": 1204,
+          "cool": 13,
+          "phase": 1
+        },
+        {
+          "type": "hp-loss",
+          "time": 2039,
+          "hp": 6,
+          "dude": 2,
+          "team": {
+            "charge": 100,
+            "contributions": [
+              true,
+              true,
+              true
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "team-activation",
+          "success": true
+        },
+        {
+          "type": "hp-loss",
+          "time": 2508,
+          "hp": 2,
+          "dude": 2,
+          "team": {
+            "charge": 0,
+            "contributions": [
+              false,
+              false,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "warning",
+          "time": 2617,
+          "cool": 13,
+          "phase": 3
+        },
+        {
+          "type": "hp-loss",
+          "time": 2789,
+          "hp": 1,
+          "dude": 0,
+          "team": {
+            "charge": 0,
+            "contributions": [
+              false,
+              false,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "victory",
+          "seconds": 19.478,
+          "state": {
+            "x": 4294.158549532928,
+            "y": 318.91200000000015,
+            "feet": 390.91200000000015,
+            "on": false,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7858.14,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": -0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -866,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": false,
+            "queenDone": true,
+            "boss": {
+              "x": 4513.399999999966,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 0,
+              "maxHp": 10,
+              "active": false,
+              "alive": false,
+              "cool": 41,
+              "dir": 1,
+              "phase": 3,
+              "summoned": true,
+              "warned": false,
+              "animUntil": 15399.999999999809,
+              "transformUntil": 15166.666666666497
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 0,
+            "health": 4,
+            "team": {
+              "charge": 15,
+              "contributions": [
+                false,
+                false,
+                false
+              ],
+              "characters": [
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                }
+              ]
+            },
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        }
+      ],
+      "errors": [],
+      "method": "Browser keyboard and UI clicks;no game-state writes"
+    },
+    {
+      "name": "mobile-legacy",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "touch": true,
+      "survival": false,
+      "seconds": 34.786,
+      "queenFightSeconds": 4.788,
+      "teamUsed": false,
+      "events": [
+        {
+          "type": "queen-entry",
+          "seconds": 13.755,
+          "state": {
+            "x": 4282.61999999994,
+            "y": 548,
+            "feet": 620,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7877.979999999997,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": 0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -698,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": true,
+            "queenDone": false,
+            "boss": {
+              "x": 4496.849999999999,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 10,
+              "maxHp": 10,
+              "active": true,
+              "alive": true,
+              "cool": 87,
+              "dir": -1,
+              "phase": 1,
+              "summoned": false
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 1,
+            "health": 4,
+            "team": null,
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 452,
+          "hp": 8,
+          "dude": 0,
+          "team": null
+        },
+        {
+          "type": "hp-loss",
+          "time": 997,
+          "hp": 7,
+          "dude": 0,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 1162,
+          "cool": 17,
+          "phase": 2
+        },
+        {
+          "type": "hp-loss",
+          "time": 1585,
+          "hp": 4,
+          "dude": 1,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 2105,
+          "cool": 18,
+          "phase": 3
+        },
+        {
+          "type": "hp-loss",
+          "time": 2128,
+          "hp": 3,
+          "dude": 1,
+          "team": null
+        },
+        {
+          "type": "hp-loss",
+          "time": 2733,
+          "hp": 2,
+          "dude": 2,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 2959,
+          "cool": 9,
+          "phase": 3
+        },
+        {
+          "type": "warning",
+          "time": 3705,
+          "cool": 6,
+          "phase": 3
+        },
+        {
+          "type": "warning",
+          "time": 4212,
+          "cool": 18,
+          "phase": 3
+        },
+        {
+          "type": "victory",
+          "seconds": 18.543,
+          "state": {
+            "x": 4280.451678415851,
+            "y": 435.2196000000001,
+            "feet": 507.2196000000001,
+            "on": false,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7783.740000000013,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": -0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -986,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": false,
+            "queenDone": true,
+            "boss": {
+              "x": 4688.945130927639,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 0,
+              "maxHp": 10,
+              "active": false,
+              "alive": false,
+              "cool": 26,
+              "dir": -1,
+              "phase": 3,
+              "summoned": true,
+              "transformUntil": 14516.66666666652,
+              "warned": false,
+              "animUntil": 17199.9999999998
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 2,
+            "health": 4,
+            "team": null,
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        }
+      ],
+      "errors": [],
+      "method": "Trusted CDP touch contacts and UI taps;no game-state writes"
+    },
+    {
+      "name": "mobile-survival",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "touch": true,
+      "survival": true,
+      "seconds": 33.547,
+      "queenFightSeconds": 3.382,
+      "teamUsed": true,
+      "events": [
+        {
+          "type": "queen-entry",
+          "seconds": 14.181,
+          "state": {
+            "x": 4294.0199999999395,
+            "y": 548,
+            "feet": 620,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7878.599999999997,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": 0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -699,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": true,
+            "queenDone": false,
+            "boss": {
+              "x": 4494.749999999999,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 10,
+              "maxHp": 10,
+              "active": true,
+              "alive": true,
+              "cool": 85,
+              "dir": -1,
+              "phase": 1,
+              "summoned": false
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 1,
+            "health": 4,
+            "team": {
+              "charge": 100,
+              "contributions": [
+                false,
+                true,
+                false
+              ],
+              "characters": [
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                }
+              ]
+            },
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 433,
+          "hp": 8,
+          "dude": 0,
+          "team": {
+            "charge": 100,
+            "contributions": [
+              true,
+              true,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 2512,
+          "hp": 6,
+          "dude": 2,
+          "team": {
+            "charge": 100,
+            "contributions": [
+              true,
+              true,
+              true
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 3,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "team-activation",
+          "success": true
+        },
+        {
+          "type": "hp-loss",
+          "time": 2886,
+          "hp": 4,
+          "dude": 2,
+          "team": {
+            "charge": 0,
+            "contributions": [
+              false,
+              false,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 3,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 3182,
+          "hp": 2,
+          "dude": 0,
+          "team": {
+            "charge": 0,
+            "contributions": [
+              false,
+              false,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 3,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 3303,
+          "hp": 1,
+          "dude": 0,
+          "team": {
+            "charge": 0,
+            "contributions": [
+              false,
+              false,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 3,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "victory",
+          "seconds": 17.563,
+          "state": {
+            "x": 4313.246309997802,
+            "y": 548,
+            "feet": 620,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7835.820000000004,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": -0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -902,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": false,
+            "queenDone": true,
+            "boss": {
+              "x": 4539.699999999972,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 0,
+              "maxHp": 10,
+              "active": false,
+              "alive": false,
+              "cool": 21,
+              "dir": 1,
+              "phase": 3,
+              "summoned": false,
+              "warned": false,
+              "animUntil": 14116.666666666522,
+              "transformUntil": 15849.999999999805
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 0,
+            "health": 4,
+            "team": {
+              "charge": 15,
+              "contributions": [
+                false,
+                false,
+                false
+              ],
+              "characters": [
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 3,
+                  "available": true
+                }
+              ]
+            },
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        }
+      ],
+      "errors": [],
+      "method": "Trusted CDP touch contacts and UI taps;no game-state writes"
+    },
+    {
+      "name": "compact-legacy",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "touch": true,
+      "survival": false,
+      "seconds": 36.645,
+      "queenFightSeconds": 6.527,
+      "teamUsed": false,
+      "events": [
+        {
+          "type": "queen-entry",
+          "seconds": 14.292,
+          "state": {
+            "x": 4282.61999999994,
+            "y": 548,
+            "feet": 620,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7876.119999999997,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": 0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -695,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": true,
+            "queenDone": false,
+            "boss": {
+              "x": 4496.849999999999,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 10,
+              "maxHp": 10,
+              "active": true,
+              "alive": true,
+              "cool": 87,
+              "dir": -1,
+              "phase": 1,
+              "summoned": false
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 1,
+            "health": 4,
+            "team": null,
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 442,
+          "hp": 9,
+          "dude": 0,
+          "team": null
+        },
+        {
+          "type": "hp-loss",
+          "time": 577,
+          "hp": 8,
+          "dude": 0,
+          "team": null
+        },
+        {
+          "type": "hp-loss",
+          "time": 976,
+          "hp": 7,
+          "dude": 0,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 1257,
+          "cool": 12,
+          "phase": 2
+        },
+        {
+          "type": "hp-loss",
+          "time": 1630,
+          "hp": 5,
+          "dude": 1,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 2203,
+          "cool": 13,
+          "phase": 2
+        },
+        {
+          "type": "hp-loss",
+          "time": 2710,
+          "hp": 4,
+          "dude": 2,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 3191,
+          "cool": 12,
+          "phase": 3
+        },
+        {
+          "type": "warning",
+          "time": 3858,
+          "cool": 13,
+          "phase": 3
+        },
+        {
+          "type": "hp-loss",
+          "time": 4163,
+          "hp": 2,
+          "dude": 2,
+          "team": null
+        },
+        {
+          "type": "warning",
+          "time": 4553,
+          "cool": 14,
+          "phase": 3
+        },
+        {
+          "type": "warning",
+          "time": 5392,
+          "cool": 5,
+          "phase": 3
+        },
+        {
+          "type": "warning",
+          "time": 6007,
+          "cool": 11,
+          "phase": 3
+        },
+        {
+          "type": "victory",
+          "seconds": 20.819,
+          "state": {
+            "x": 4297.860955986205,
+            "y": 438,
+            "feet": 510,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7837.680000000004,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": 0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -1087,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": false,
+            "queenDone": true,
+            "boss": {
+              "x": 4570.050101731054,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 0,
+              "maxHp": 10,
+              "active": false,
+              "alive": false,
+              "cool": 26,
+              "dir": -1,
+              "phase": 3,
+              "summoned": true,
+              "transformUntil": 15633.333333333147,
+              "warned": false,
+              "animUntil": 18816.666666666584
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 2,
+            "health": 4,
+            "team": null,
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        }
+      ],
+      "errors": [],
+      "method": "Trusted CDP touch contacts and UI taps;no game-state writes"
+    },
+    {
+      "name": "compact-survival",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "touch": true,
+      "survival": true,
+      "video": "videos/page@c2501ac5f8f7586f42ae2a4028bd995a.webm",
+      "seconds": 30.989,
+      "queenFightSeconds": 2.388,
+      "teamUsed": true,
+      "events": [
+        {
+          "type": "queen-entry",
+          "seconds": 13.248,
+          "state": {
+            "x": 4282.61999999994,
+            "y": 548,
+            "feet": 620,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7874.2599999999975,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": 0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -692,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": true,
+            "queenDone": false,
+            "boss": {
+              "x": 4496.849999999999,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 10,
+              "maxHp": 10,
+              "active": true,
+              "alive": true,
+              "cool": 87,
+              "dir": -1,
+              "phase": 1,
+              "summoned": false
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 1,
+            "health": 4,
+            "team": {
+              "charge": 100,
+              "contributions": [
+                false,
+                true,
+                false
+              ],
+              "characters": [
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                }
+              ]
+            },
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 414,
+          "hp": 9,
+          "dude": 0,
+          "team": {
+            "charge": 100,
+            "contributions": [
+              true,
+              true,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 654,
+          "hp": 8,
+          "dude": 2,
+          "team": {
+            "charge": 100,
+            "contributions": [
+              true,
+              true,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "warning",
+          "time": 1188,
+          "cool": 16,
+          "phase": 1
+        },
+        {
+          "type": "hp-loss",
+          "time": 1629,
+          "hp": 6,
+          "dude": 2,
+          "team": {
+            "charge": 100,
+            "contributions": [
+              true,
+              true,
+              true
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "team-activation",
+          "success": true
+        },
+        {
+          "type": "hp-loss",
+          "time": 1883,
+          "hp": 4,
+          "dude": 2,
+          "team": {
+            "charge": 0,
+            "contributions": [
+              false,
+              false,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 2137,
+          "hp": 2,
+          "dude": 0,
+          "team": {
+            "charge": 0,
+            "contributions": [
+              false,
+              false,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "hp-loss",
+          "time": 2296,
+          "hp": 1,
+          "dude": 0,
+          "team": {
+            "charge": 0,
+            "contributions": [
+              false,
+              false,
+              false
+            ],
+            "characters": [
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              },
+              {
+                "hp": 4,
+                "available": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "victory",
+          "seconds": 15.636,
+          "state": {
+            "x": 4269.8348052441415,
+            "y": 438,
+            "feet": 510,
+            "on": true,
+            "cards": [
+              {
+                "x": 4630,
+                "y": 520,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              },
+              {
+                "x": 7580,
+                "y": 425,
+                "w": 38,
+                "h": 52,
+                "taken": false
+              }
+            ],
+            "beacons": [
+              {
+                "x": 4870,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              },
+              {
+                "x": 6980,
+                "y": 515,
+                "w": 54,
+                "h": 92,
+                "on": false
+              }
+            ],
+            "captain": {
+              "x": 7877.359999999997,
+              "y": 518,
+              "w": 78,
+              "h": 102,
+              "vx": -0.62,
+              "min": 7780,
+              "max": 7920,
+              "alive": true,
+              "type": "leadProtester",
+              "hp": 3,
+              "maxHp": 3,
+              "signHp": 2,
+              "signUp": true,
+              "cool": -835,
+              "sign": [
+                "HATE SIGN",
+                "CAPTAIN"
+              ],
+              "shirt": "#8a405a",
+              "id": "enemy-19",
+              "hitFlash": 0,
+              "stun": 0,
+              "knock": 0,
+              "status": ""
+            },
+            "court": false,
+            "queen": false,
+            "queenDone": true,
+            "boss": {
+              "x": 4475.049999999969,
+              "y": 470,
+              "w": 120,
+              "h": 150,
+              "hp": 0,
+              "maxHp": 10,
+              "active": false,
+              "alive": false,
+              "cool": 32,
+              "dir": 1,
+              "phase": 3,
+              "summoned": false,
+              "warned": false,
+              "animUntil": 14033.333333333192,
+              "transformUntil": 14699.999999999847
+            },
+            "platforms": [
+              {
+                "x": 1800,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 2160,
+                "y": 435,
+                "w": 210,
+                "h": 24
+              },
+              {
+                "x": 2560,
+                "y": 520,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 3480,
+                "y": 520,
+                "w": 200,
+                "h": 24
+              },
+              {
+                "x": 3860,
+                "y": 450,
+                "w": 230,
+                "h": 24
+              },
+              {
+                "x": 4300,
+                "y": 510,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 5180,
+                "y": 520,
+                "w": 190,
+                "h": 24
+              },
+              {
+                "x": 5480,
+                "y": 445,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 5800,
+                "y": 375,
+                "w": 240,
+                "h": 24
+              },
+              {
+                "x": 6200,
+                "y": 500,
+                "w": 260,
+                "h": 24
+              },
+              {
+                "x": 7050,
+                "y": 500,
+                "w": 220,
+                "h": 24
+              },
+              {
+                "x": 7450,
+                "y": 435,
+                "w": 230,
+                "h": 24
+              }
+            ],
+            "dude": 0,
+            "health": 4,
+            "team": {
+              "charge": 15,
+              "contributions": [
+                false,
+                false,
+                false
+              ],
+              "characters": [
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                },
+                {
+                  "hp": 4,
+                  "available": true
+                }
+              ]
+            },
+            "shots": 0,
+            "complete": false,
+            "zoey": false
+          }
+        }
+      ],
+      "errors": [],
+      "method": "Trusted CDP touch contacts and UI taps;no game-state writes"
+    }
+  ],
+  "physicalDevicesTested": false,
+  "sourceCommit": "2cd82798bd58f9c739fab025a3bc9b10a6e78f99"
+}

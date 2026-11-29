@@ -1,0 +1,21 @@
+{
+  "method": "Identical protected arena probe on exact baseline snapshot and candidate. Native queued Heartfield burst and cookie landing after native Queen defeat; controlled HP fixture, not normal-route completion evidence.",
+  "results": [
+    {
+      "label": "before",
+      "victory": "Queen defeated! The coast is free. Continue to Los Angeles and the Court.",
+      "afterHeart": "Heartfield burst • Triangle charged!",
+      "afterCookie": "Cookie armed!",
+      "queen": true,
+      "final": false
+    },
+    {
+      "label": "after",
+      "victory": "Queen defeated! The coast is free. Continue to Los Angeles and the Court.",
+      "afterHeart": "Queen defeated! The coast is free. Continue to Los Angeles and the Court.",
+      "afterCookie": "Queen defeated! The coast is free. Continue to Los Angeles and the Court.",
+      "queen": true,
+      "final": false
+    }
+  ]
+}

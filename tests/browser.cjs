@@ -98,6 +98,7 @@ const server=http.createServer((req,res)=>{
   await require('./build45.cjs')(browser,base);
   await require('./refresh45.cjs')(browser,base);
   await require('./short-boss45.cjs')(browser,base);
+  await require('./queen-showcase.cjs')(browser,base);
   await require('./continuous-campaign.cjs')(browser,base);
   await require('./origin-story.cjs')(browser,base);
   await require('./story2-composition.cjs')(browser,base);

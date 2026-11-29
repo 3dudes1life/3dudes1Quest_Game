@@ -1,0 +1,676 @@
+[
+  {
+    "reduced": false,
+    "timing": {
+      "initial": 89,
+      "warning": {
+        "cool": 18,
+        "status": "warning",
+        "pose": "prepare"
+      },
+      "windup": "windup",
+      "attack": {
+        "cool": 85,
+        "shots": 1,
+        "stage": "attack",
+        "pose": "attack"
+      },
+      "recovery": "recovery",
+      "phases": [
+        {
+          "phase": 2,
+          "cool": 58,
+          "shots": 3
+        },
+        {
+          "phase": 3,
+          "cool": 42,
+          "shots": 2
+        }
+      ]
+    },
+    "layout": {
+      "objective": {
+        "x": 8,
+        "y": 80,
+        "width": 391,
+        "height": 26,
+        "top": 80,
+        "right": 399,
+        "bottom": 106,
+        "left": 8
+      },
+      "boss": {
+        "x": 436,
+        "y": 80,
+        "width": 296,
+        "height": 23,
+        "top": 80,
+        "right": 732,
+        "bottom": 103,
+        "left": 436
+      },
+      "world": {
+        "x": 293.546875,
+        "y": 128,
+        "width": 152.875,
+        "height": 86,
+        "top": 128,
+        "right": 446.421875,
+        "bottom": 214,
+        "left": 293.546875
+      },
+      "triangle": {
+        "x": 608,
+        "y": 129,
+        "width": 124,
+        "height": 44,
+        "top": 129,
+        "right": 732,
+        "bottom": 173,
+        "left": 608
+      },
+      "team": {
+        "x": 323.3125,
+        "y": 5,
+        "width": 261.6875,
+        "height": 44,
+        "top": 5,
+        "right": 585,
+        "bottom": 49,
+        "left": 323.3125
+      },
+      "roster": {
+        "x": 8,
+        "y": 2,
+        "width": 580,
+        "height": 50,
+        "top": 2,
+        "right": 588,
+        "bottom": 52,
+        "left": 8
+      },
+      "text": "! DOUBLE FINE · JUMP",
+      "portrait": "block",
+      "routineHidden": true,
+      "labels": [
+        "NEED HIT",
+        "NEED HIT",
+        "NEED HIT"
+      ],
+      "survivors": [
+        {
+          "img": {
+            "x": 20,
+            "y": 15,
+            "width": 24,
+            "height": 24,
+            "top": 15,
+            "right": 44,
+            "bottom": 39,
+            "left": 20
+          },
+          "span": {
+            "x": 45,
+            "y": 9.40625,
+            "width": 59.5,
+            "height": 13.1875,
+            "top": 9.40625,
+            "right": 104.5,
+            "bottom": 22.59375,
+            "left": 45
+          },
+          "small": {
+            "x": 45,
+            "y": 32.59375,
+            "width": 59.5,
+            "height": 12,
+            "top": 32.59375,
+            "right": 104.5,
+            "bottom": 44.59375,
+            "left": 45
+          }
+        },
+        {
+          "img": {
+            "x": 117.5,
+            "y": 15,
+            "width": 24,
+            "height": 24,
+            "top": 15,
+            "right": 141.5,
+            "bottom": 39,
+            "left": 117.5
+          },
+          "span": {
+            "x": 142.5,
+            "y": 9.40625,
+            "width": 72.703125,
+            "height": 13.1875,
+            "top": 9.40625,
+            "right": 215.203125,
+            "bottom": 22.59375,
+            "left": 142.5
+          },
+          "small": {
+            "x": 142.5,
+            "y": 32.59375,
+            "width": 72.703125,
+            "height": 12,
+            "top": 32.59375,
+            "right": 215.203125,
+            "bottom": 44.59375,
+            "left": 142.5
+          }
+        },
+        {
+          "img": {
+            "x": 228.203125,
+            "y": 15,
+            "width": 24,
+            "height": 24,
+            "top": 15,
+            "right": 252.203125,
+            "bottom": 39,
+            "left": 228.203125
+          },
+          "span": {
+            "x": 253.203125,
+            "y": 9.40625,
+            "width": 66.109375,
+            "height": 13.1875,
+            "top": 9.40625,
+            "right": 319.3125,
+            "bottom": 22.59375,
+            "left": 253.203125
+          },
+          "small": {
+            "x": 253.203125,
+            "y": 32.59375,
+            "width": 66.109375,
+            "height": 12,
+            "top": 32.59375,
+            "right": 319.3125,
+            "bottom": 44.59375,
+            "left": 253.203125
+          }
+        }
+      ],
+      "touch": [
+        {
+          "x": 634,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 679,
+          "bottom": 231,
+          "left": 634
+        },
+        {
+          "x": 684,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 729,
+          "bottom": 231,
+          "left": 684
+        },
+        {
+          "x": 43,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 88,
+          "bottom": 181,
+          "left": 43
+        },
+        {
+          "x": 93,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 138,
+          "bottom": 181,
+          "left": 93
+        },
+        {
+          "x": 43,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 88,
+          "bottom": 231,
+          "left": 43
+        }
+      ]
+    },
+    "reducedTeams": [
+      {
+        "tier": "DOUBLE TROUBLE 0% · T",
+        "labels": [
+          "NO HIT",
+          "NO HIT",
+          "OUT"
+        ],
+        "detail": "Warning → windup → attack → recovery. Jump the fines; move away from the marked falling fine. DOUBLE TROUBLE 0%. A full meter enables this tier. Extra contribution marks are not required."
+      },
+      {
+        "tier": "SOLO SURGE 0% · T",
+        "labels": [
+          "NO HIT",
+          "OUT",
+          "OUT"
+        ],
+        "detail": "Warning → windup → attack → recovery. Jump the fines; move away from the marked falling fine. SOLO SURGE 0%. A full meter enables this tier. Extra contribution marks are not required."
+      }
+    ],
+    "effects": {
+      "contributions": [
+        true,
+        true,
+        true
+      ],
+      "bounded": {
+        "active": true,
+        "stage": "attack",
+        "impacts": 33,
+        "activations": 0,
+        "effects": 12,
+        "maxEffects": 12,
+        "ready": false,
+        "team": {
+          "charge": 15,
+          "contributions": [
+            true,
+            true,
+            true
+          ],
+          "tier": "THROUPLE POWER"
+        },
+        "reducedMotion": false
+      },
+      "tiers": [
+        {
+          "tier": "SOLO SURGE",
+          "cue": "queenSolo",
+          "label": "SOLO SURGE!"
+        },
+        {
+          "tier": "DOUBLE TROUBLE",
+          "cue": "queenDuo",
+          "label": "DOUBLE TROUBLE!"
+        },
+        {
+          "tier": "THROUPLE POWER",
+          "cue": "throuple",
+          "label": "THROUPLE POWER!"
+        }
+      ],
+      "cues": [
+        "queenWave",
+        "queenHeart",
+        "queenCookie",
+        "queenWave",
+        "queenVictory",
+        "heartPop",
+        "switch",
+        "heart"
+      ],
+      "victory": "Queen defeated! The coast is free. Continue to Los Angeles and the Court.",
+      "protectedText": "Queen defeated! The coast is free. Continue to Los Angeles and the Court.",
+      "midpoint": {
+        "queen": true,
+        "final": false,
+        "zoey": false,
+        "complete": false,
+        "objective": "COAST RESTORED! · COURT AHEAD"
+      },
+      "continued": "Continue to Los Angeles",
+      "muted": false,
+      "voices": 19
+    },
+    "method": "Protected deterministic arena/HP-threshold fixtures. These do not replace the separately recorded normal keyboard/touch routes."
+  },
+  {
+    "reduced": true,
+    "timing": {
+      "initial": 89,
+      "warning": {
+        "cool": 18,
+        "status": "warning",
+        "pose": "prepare"
+      },
+      "windup": "windup",
+      "attack": {
+        "cool": 85,
+        "shots": 1,
+        "stage": "attack",
+        "pose": "attack"
+      },
+      "recovery": "recovery",
+      "phases": [
+        {
+          "phase": 2,
+          "cool": 58,
+          "shots": 3
+        },
+        {
+          "phase": 3,
+          "cool": 42,
+          "shots": 2
+        }
+      ]
+    },
+    "layout": {
+      "objective": {
+        "x": 8,
+        "y": 80,
+        "width": 391,
+        "height": 26,
+        "top": 80,
+        "right": 399,
+        "bottom": 106,
+        "left": 8
+      },
+      "boss": {
+        "x": 436,
+        "y": 80,
+        "width": 296,
+        "height": 23,
+        "top": 80,
+        "right": 732,
+        "bottom": 103,
+        "left": 436
+      },
+      "world": {
+        "x": 293.546875,
+        "y": 128,
+        "width": 152.875,
+        "height": 86,
+        "top": 128,
+        "right": 446.421875,
+        "bottom": 214,
+        "left": 293.546875
+      },
+      "triangle": {
+        "x": 608,
+        "y": 129,
+        "width": 124,
+        "height": 44,
+        "top": 129,
+        "right": 732,
+        "bottom": 173,
+        "left": 608
+      },
+      "team": {
+        "x": 323.3125,
+        "y": 5,
+        "width": 261.6875,
+        "height": 44,
+        "top": 5,
+        "right": 585,
+        "bottom": 49,
+        "left": 323.3125
+      },
+      "roster": {
+        "x": 8,
+        "y": 2,
+        "width": 580,
+        "height": 50,
+        "top": 2,
+        "right": 588,
+        "bottom": 52,
+        "left": 8
+      },
+      "text": "! DOUBLE FINE · JUMP",
+      "portrait": "block",
+      "routineHidden": true,
+      "labels": [
+        "NEED HIT",
+        "NEED HIT",
+        "NEED HIT"
+      ],
+      "survivors": [
+        {
+          "img": {
+            "x": 20,
+            "y": 15,
+            "width": 24,
+            "height": 24,
+            "top": 15,
+            "right": 44,
+            "bottom": 39,
+            "left": 20
+          },
+          "span": {
+            "x": 45,
+            "y": 9.40625,
+            "width": 59.5,
+            "height": 13.1875,
+            "top": 9.40625,
+            "right": 104.5,
+            "bottom": 22.59375,
+            "left": 45
+          },
+          "small": {
+            "x": 45,
+            "y": 32.59375,
+            "width": 59.5,
+            "height": 12,
+            "top": 32.59375,
+            "right": 104.5,
+            "bottom": 44.59375,
+            "left": 45
+          }
+        },
+        {
+          "img": {
+            "x": 117.5,
+            "y": 15,
+            "width": 24,
+            "height": 24,
+            "top": 15,
+            "right": 141.5,
+            "bottom": 39,
+            "left": 117.5
+          },
+          "span": {
+            "x": 142.5,
+            "y": 9.40625,
+            "width": 72.703125,
+            "height": 13.1875,
+            "top": 9.40625,
+            "right": 215.203125,
+            "bottom": 22.59375,
+            "left": 142.5
+          },
+          "small": {
+            "x": 142.5,
+            "y": 32.59375,
+            "width": 72.703125,
+            "height": 12,
+            "top": 32.59375,
+            "right": 215.203125,
+            "bottom": 44.59375,
+            "left": 142.5
+          }
+        },
+        {
+          "img": {
+            "x": 228.203125,
+            "y": 15,
+            "width": 24,
+            "height": 24,
+            "top": 15,
+            "right": 252.203125,
+            "bottom": 39,
+            "left": 228.203125
+          },
+          "span": {
+            "x": 253.203125,
+            "y": 9.40625,
+            "width": 66.109375,
+            "height": 13.1875,
+            "top": 9.40625,
+            "right": 319.3125,
+            "bottom": 22.59375,
+            "left": 253.203125
+          },
+          "small": {
+            "x": 253.203125,
+            "y": 32.59375,
+            "width": 66.109375,
+            "height": 12,
+            "top": 32.59375,
+            "right": 319.3125,
+            "bottom": 44.59375,
+            "left": 253.203125
+          }
+        }
+      ],
+      "touch": [
+        {
+          "x": 634,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 679,
+          "bottom": 231,
+          "left": 634
+        },
+        {
+          "x": 684,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 729,
+          "bottom": 231,
+          "left": 684
+        },
+        {
+          "x": 43,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 88,
+          "bottom": 181,
+          "left": 43
+        },
+        {
+          "x": 93,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 138,
+          "bottom": 181,
+          "left": 93
+        },
+        {
+          "x": 43,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 88,
+          "bottom": 231,
+          "left": 43
+        }
+      ]
+    },
+    "reducedTeams": [
+      {
+        "tier": "DOUBLE TROUBLE 0% · T",
+        "labels": [
+          "NO HIT",
+          "NO HIT",
+          "OUT"
+        ],
+        "detail": "Warning → windup → attack → recovery. Jump the fines; move away from the marked falling fine. DOUBLE TROUBLE 0%. A full meter enables this tier. Extra contribution marks are not required."
+      },
+      {
+        "tier": "SOLO SURGE 0% · T",
+        "labels": [
+          "NO HIT",
+          "OUT",
+          "OUT"
+        ],
+        "detail": "Warning → windup → attack → recovery. Jump the fines; move away from the marked falling fine. SOLO SURGE 0%. A full meter enables this tier. Extra contribution marks are not required."
+      }
+    ],
+    "effects": {
+      "contributions": [
+        true,
+        true,
+        true
+      ],
+      "bounded": {
+        "active": true,
+        "stage": "attack",
+        "impacts": 33,
+        "activations": 0,
+        "effects": 12,
+        "maxEffects": 12,
+        "ready": false,
+        "team": {
+          "charge": 15,
+          "contributions": [
+            true,
+            true,
+            true
+          ],
+          "tier": "THROUPLE POWER"
+        },
+        "reducedMotion": true
+      },
+      "tiers": [
+        {
+          "tier": "SOLO SURGE",
+          "cue": "queenSolo",
+          "label": "SOLO SURGE!"
+        },
+        {
+          "tier": "DOUBLE TROUBLE",
+          "cue": "queenDuo",
+          "label": "DOUBLE TROUBLE!"
+        },
+        {
+          "tier": "THROUPLE POWER",
+          "cue": "throuple",
+          "label": "THROUPLE POWER!"
+        }
+      ],
+      "cues": [
+        "queenWave",
+        "queenHeart",
+        "queenCookie",
+        "queenWave",
+        "queenVictory",
+        "heartPop",
+        "switch",
+        "heart"
+      ],
+      "victory": "Queen defeated! The coast is free. Continue to Los Angeles and the Court.",
+      "protectedText": "Queen defeated! The coast is free. Continue to Los Angeles and the Court.",
+      "midpoint": {
+        "queen": true,
+        "final": false,
+        "zoey": false,
+        "complete": false,
+        "objective": "COAST RESTORED! · COURT AHEAD"
+      },
+      "continued": "Continue to Los Angeles",
+      "muted": true,
+      "voices": 0
+    },
+    "method": "Protected deterministic arena/HP-threshold fixtures. These do not replace the separately recorded normal keyboard/touch routes."
+  }
+]

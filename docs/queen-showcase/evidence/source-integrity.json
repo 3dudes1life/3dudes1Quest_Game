@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "storage": {
+    "volumeUUID": "3579B240-FEFF-4F71-B6DA-ADFA7CE80D82",
+    "destination": "/Volumes/OutAt Mac Mini/Development & Production/ChatGPT Projects/3dudes1Quest-worktrees/queen-beige-showcase",
+    "device": 16777244
+  },
+  "originalCheckoutHead": "2cd82798bd58f9c739fab025a3bc9b10a6e78f99",
+  "ownerFilesUnchanged": {
+    "scripts/measure-build4.cjs": true,
+    "scripts/measure-gameplay-polish.cjs": true,
+    "scripts/measure-master-art.cjs": true,
+    "scripts/measure-survival.cjs": true,
+    "scripts/serve-comparison45.cjs": true
+  },
+  "approvedAssetsUnchanged": true,
+  "scope": "3Dudes1Quest only",
+  "frozenRuntimeFingerprint": "05c02fc1062cc6f84fb9c638f453491d9fd049f3ce49feef5a8e8fad0a47f556",
+  "normalRouteCases": 6,
+  "genuineSurvivalActivations": 3
+}
