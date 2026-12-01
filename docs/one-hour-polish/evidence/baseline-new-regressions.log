@@ -45,9 +45,9 @@ Quest save failed Error: quota
 test at tests/runtime.test.cjs:170:1
 ✖ completed jump and power taps survive cancellation of a later press, including reused pointer IDs (0.869833ms)
   AssertionError [ERR_ASSERTION]: jump completed tap survives
-  
+
   false !== true
-  
+
       at TestContext.<anonymous> (/Volumes/OutAt Mac Mini/Codex Data/worktrees/one-hour-web-polish/3dudes1Quest/tests/runtime.test.cjs:173:79)
       at Test.runInAsyncScope (node:async_hooks:226:14)
       at Test.run (node:internal/test_runner/test:1402:25)
@@ -66,9 +66,9 @@ test at tests/runtime.test.cjs:170:1
 test at tests/runtime.test.cjs:176:1
 ✖ completed keyboard and explicit queued actions survive unrelated touch cancellation (0.430625ms)
   AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
-  
+
   false !== true
-  
+
       at TestContext.<anonymous> (/Volumes/OutAt Mac Mini/Codex Data/worktrees/one-hour-web-polish/3dudes1Quest/tests/runtime.test.cjs:177:148)
       at Test.runInAsyncScope (node:async_hooks:226:14)
       at Test.run (node:internal/test_runner/test:1402:25)
