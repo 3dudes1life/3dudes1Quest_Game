@@ -1,0 +1,32 @@
+[
+  {
+    "label": "before",
+    "before": {
+      "x": 224.7328592603209,
+      "y": 548
+    },
+    "after": {
+      "x": 224.7328592603209,
+      "y": 548,
+      "vy": 0
+    },
+    "held": false,
+    "dy": 0,
+    "method": "Native right+power movement; then a trusted completed jump tap and a trusted cancelled follow-up within one deliberately stopped simulation frame. Simulation resumed normally. No position, health, progression or save flags changed. Controlled timing proof, not a normal-route or physical-device claim."
+  },
+  {
+    "label": "after",
+    "before": {
+      "x": 224.7328592603209,
+      "y": 548
+    },
+    "after": {
+      "x": 224.7328592603209,
+      "y": 509.18302592000003,
+      "vy": -0.5381916799999991
+    },
+    "held": false,
+    "dy": -38.816974079999966,
+    "method": "Native right+power movement; then a trusted completed jump tap and a trusted cancelled follow-up within one deliberately stopped simulation frame. Simulation resumed normally. No position, health, progression or save flags changed. Controlled timing proof, not a normal-route or physical-device claim."
+  }
+]

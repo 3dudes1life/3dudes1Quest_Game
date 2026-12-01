@@ -1,0 +1,10 @@
+{
+  "baseline": "60a11b40cdc0270c59776da71e919ef0229a95b3",
+  "parent": "2cd82798bd58f9c739fab025a3bc9b10a6e78f99",
+  "main": "0ca1a2bc79246a08e567dfc92f28052b611a2c81",
+  "reviewedPR": 17,
+  "pr16Unmerged": true,
+  "pr17Unmerged": true,
+  "reviewServerAtStart": "port 8877 was not listening; pinned by clean local source, matching remote PR head and retained review evidence",
+  "deadline": "2026-11-30T17:10:00-08:00"
+}

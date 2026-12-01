@@ -45,6 +45,7 @@ jobs:
           path: |
             test-results/build45/cross-platform
             test-results/queen-showcase
+            test-results/hour-polish
 
   queen-normal-route:
     runs-on: ubuntu-24.04
