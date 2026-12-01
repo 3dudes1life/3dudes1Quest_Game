@@ -1,0 +1,85 @@
+Quest save failed Error: quota
+    at context.localStorage.setItem (/Volumes/OutAt Mac Mini/Codex Data/worktrees/one-hour-web-polish/3dudes1Quest/tests/runtime.test.cjs:41:74)
+    at Object.writeSave (evalmachine.<anonymous>:172:20)
+    at TestContext.<anonymous> (/Volumes/OutAt Mac Mini/Codex Data/worktrees/one-hour-web-polish/3dudes1Quest/tests/runtime.test.cjs:41:111)
+    at Test.runInAsyncScope (node:async_hooks:226:14)
+    at Test.run (node:internal/test_runner/test:1402:25)
+    at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    at Test.postRun (node:internal/test_runner/test:1542:19)
+    at Test.run (node:internal/test_runner/test:1467:12)
+    at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+✔ simulation produces identical movement at 30, 60, 90 and 120 Hz (5.118ms)
+✔ loop start is idempotent and pause/resume discards accumulated time (0.393708ms)
+✔ landing checks swept feet and does not snap upwards from below platforms (0.324416ms)
+✔ buffered landing jumps and coyote jumps work (0.353542ms)
+✔ corrupt primary save falls back to previous snapshot; restart clears both (0.64925ms)
+✔ storage failures return false instead of claiming a successful save (1.031541ms)
+✔ all characters retain distinct jump heights and settle on the floor (0.997125ms)
+✔ quick reversals and stopping are bounded without overshooting world edges (0.7665ms)
+✔ a short jump is lower than a held jump and one-way platforms ignore rising feet (0.544333ms)
+✔ camera tracks smoothly, settles when stopped, and respects world bounds (0.706ms)
+✔ original scores have complete phrases, valid pitches and distinct melodies (1.35875ms)
+✔ all named gameplay sounds resolve to short original effects (121.364625ms)
+✔ Alaska route has reachable stepped platforms, separated shelters and three relays before the arena (19.568542ms)
+✔ 3.4.1 visual upgrade preserves 3.4 character stats and every left/right projectile property (69.455292ms)
+✔ release metadata, visible fallback badges and cache source stay aligned (102.147709ms)
+✔ additive encounters preserve legacy access without inventing new boss victories (27.616ms)
+✔ survival health is independent, KO irreversible, no checkpoint or switch healing (2.171833ms)
+✔ charge needs real unique HP loss, three contributions and consumes exactly once (0.955625ms)
+✔ survival atomic envelope isolates legacy, quota retains previous complete generation and backup (0.567041ms)
+✔ backup recovery retains a committed knockout; public tester query grants no protection (0.429708ms)
+✖ completed jump and power taps survive cancellation of a later press, including reused pointer IDs (0.869833ms)
+✖ completed keyboard and explicit queued actions survive unrelated touch cancellation (0.430625ms)
+✔ cancel-only input and interrupted completed taps cannot become ghost actions (0.373583ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 21
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 477.907875
+
+✖ failing tests:
+
+test at tests/runtime.test.cjs:170:1
+✖ completed jump and power taps survive cancellation of a later press, including reused pointer IDs (0.869833ms)
+  AssertionError [ERR_ASSERTION]: jump completed tap survives
+  
+  false !== true
+  
+      at TestContext.<anonymous> (/Volumes/OutAt Mac Mini/Codex Data/worktrees/one-hour-web-polish/3dudes1Quest/tests/runtime.test.cjs:173:79)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/runtime.test.cjs:176:1
+✖ completed keyboard and explicit queued actions survive unrelated touch cancellation (0.430625ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (/Volumes/OutAt Mac Mini/Codex Data/worktrees/one-hour-web-polish/3dudes1Quest/tests/runtime.test.cjs:177:148)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

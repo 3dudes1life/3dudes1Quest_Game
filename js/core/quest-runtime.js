@@ -33,7 +33,7 @@
   function createInput({ active, screenActive = active, canvas, buttons, switchDude, pause }) {
     const canPlay = active;
     active = () => canPlay() && !document.getElementById('viewportPause')?.matches(':not([hidden])');
-    const held = new Map(), pending = new Set();
+    const held = new Map(), pending = new Set(), completed = new Set();
     const input = { left: false, right: false, jump: false, power: false, ultimate: false };
     function sync(action) { input[action] = [...held.values()].includes(action); }
     function down(source, action) {
@@ -43,10 +43,15 @@
     }
     function up(source, cancelled = false) {
       const action = held.get(source); held.delete(source);
-      if (action) { sync(action); if (cancelled && !input[action]) pending.delete(action); }
+      if (action) {
+        sync(action);
+        // A later cancelled gesture must not erase an earlier completed tap.
+        if (!cancelled && pending.has(action)) completed.add(action);
+        if (cancelled && !input[action] && !completed.has(action)) pending.delete(action);
+      }
     }
     function releaseAll() {
-      held.clear(); pending.clear();
+      held.clear(); pending.clear(); completed.clear();
       for (const action of ['left','right','jump','power','ultimate']) input[action] = false;
       buttons.forEach(button => button.classList.remove('isPressed'));
     }
@@ -91,8 +96,8 @@
     for (const surface of [canvas, ...buttons].filter(Boolean)) surface.addEventListener('contextmenu', event => event.preventDefault());
     return Object.assign(input, {
       releaseAll, isPlaying: active,
-      consume(action) { const value = pending.has(action); pending.delete(action); return value; },
-      trigger(action) { if (active()) pending.add(action); },
+      consume(action) { const value = pending.has(action); pending.delete(action); completed.delete(action); return value; },
+      trigger(action) { if (active()) { pending.add(action); completed.add(action); } },
       focusCanvas() { canvas?.focus({ preventScroll: true }); }
     });
   }

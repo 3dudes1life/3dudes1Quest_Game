@@ -157,3 +157,28 @@ test('survival atomic envelope isolates legacy, quota retains previous complete 
 test('backup recovery retains a committed knockout; public tester query grants no protection',()=>{
  const {q,data,context}=survivalSetup();q.begin();for(let i=0;i<4;i++)q.damage();data.set('3dudes1quest-survival-v1','{interrupted');context.location.search='?tester=1';vm.runInNewContext(fs.readFileSync('js/core/quest-survival.js','utf8'),context);const recovered=context.window.QuestSurvival;assert.equal(recovered.testing,false);assert.equal(recovered.state.characters[0].hp,0);assert.equal(recovered.state.active,1);assert.equal(recovered.select(0),false);
 });
+
+function inputFixture(){
+ const {runtime,context}=setup(),events=new Map(),documentEvents=new Map();
+ context.addEventListener=(name,fn)=>{if(!events.has(name))events.set(name,[]);events.get(name).push(fn)};
+ context.document={hidden:false,getElementById:()=>null,addEventListener:(name,fn)=>{if(!documentEvents.has(name))documentEvents.set(name,[]);documentEvents.get(name).push(fn)}};
+ context.window.QuestCore={actionForCode:code=>({ArrowUp:'jump',ArrowRight:'right',Space:'power'})[code]};
+ const buttons=['right','jump','power'].map(action=>{const listeners=new Map(),classes=new Set();return{dataset:{action},classList:{add:v=>classes.add(v),remove:v=>classes.delete(v),toggle:(v,on)=>on?classes.add(v):classes.delete(v)},setPointerCapture(){},addEventListener(name,fn){listeners.set(name,fn)},emit(type,id){listeners.get(type)?.({type,pointerId:id,pointerType:'touch',button:0,preventDefault(){}})}}});
+ const input=runtime.createInput({active:()=>true,canvas:{addEventListener(){},focus(){}},buttons,switchDude(){},pause(){}});
+ return{input,touch:(action,type,id)=>buttons.find(b=>b.dataset.action===action).emit(type,id),key:(type,code)=>events.get(type).forEach(fn=>fn({code,target:{},repeat:false,preventDefault(){}})),interrupt:type=>events.get(type).forEach(fn=>fn())};
+}
+test('completed jump and power taps survive cancellation of a later press, including reused pointer IDs',()=>{
+ for(const action of['jump','power'])for(const reuse of[false,true]){
+  const f=inputFixture();f.touch('right','pointerdown',9);f.touch(action,'pointerdown',1);f.touch(action,'pointerup',1);f.touch(action,'pointerdown',reuse?1:2);f.touch(action,'pointercancel',reuse?1:2);
+  assert.equal(f.input[action],false);assert.equal(f.input.right,true);assert.equal(f.input.consume(action),true,action+' completed tap survives');assert.equal(f.input.consume(action),false,'one edge, no double fire');
+ }
+});
+test('completed keyboard and explicit queued actions survive unrelated touch cancellation',()=>{
+ const f=inputFixture();f.key('keydown','Space');f.key('keyup','Space');f.touch('power','pointerdown',1);f.touch('power','pointercancel',1);assert.equal(f.input.consume('power'),true);
+ f.input.trigger('jump');f.touch('jump','pointerdown',2);f.touch('jump','pointercancel',2);assert.equal(f.input.consume('jump'),true);
+});
+test('cancel-only input and interrupted completed taps cannot become ghost actions',()=>{
+ const f=inputFixture();f.touch('jump','pointerdown',1);f.touch('jump','pointercancel',1);assert.equal(f.input.consume('jump'),false);
+ f.touch('jump','pointerdown',2);f.touch('jump','pointerdown',3);f.touch('jump','pointercancel',2);assert.equal(f.input.jump,true);assert.equal(f.input.consume('jump'),true);f.touch('jump','pointercancel',3);assert.equal(f.input.consume('jump'),false);
+ for(const interruption of['blur','pagehide','orientationchange']){f.touch('jump','pointerdown',4);f.touch('jump','pointerup',4);f.touch('power','pointerdown',5);f.interrupt(interruption);assert.equal(f.input.jump,false);assert.equal(f.input.power,false);assert.equal(f.input.consume('jump'),false);assert.equal(f.input.consume('power'),false)}
+});
