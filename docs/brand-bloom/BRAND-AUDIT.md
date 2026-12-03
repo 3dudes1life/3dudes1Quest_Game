@@ -1,0 +1,24 @@
+# Brand placement register
+
+Scope: active index.html, tahoe.html and alaska.html; their loaded scripts/styles; all 176 bundled asset entries (SHA-256 inventory alongside this report), including historical raster alternatives. Four contact sheets cover 131 unique raster files after grouping paired PNG/WebP encodings. Active world and Story2 scene sheets were also inspected enlarged. This is a visual/text placement audit, not a determination of licensing ownership for every drawn pixel.
+
+| Original placement | World / location | Active source or asset | Action | Replacement / retained wording | Owner review |
+|---|---|---|---|---|---|
+| LA BLADE / PRIDE LIVES HERE billboard | SoCal, Downtown approach x7440 | js/app109.js · drawLosAngeles | Replaced explicitly requested promotional wording; crisp stepped neon gateway and posts, no collision | DOWNTOWN LA / PRIDE LIVES HERE; 3DUDES1LIFE > CITY HALL | None for requested wording |
+| LOS ANGELES rainbow sign | SoCal, x6810 | js/app109.js · drawLosAngeles | Reworded, complementary geographic identity | CITY OF ANGELS | None |
+| HILLCREST sign | SoCal, x1940 | js/app109.js · drawHillcrestSign | Preserved byte-identical method, bounds and lettering | HILLCREST | Public landmark protected |
+| WEST HOLLYWOOD / WEHO / HOLLYWOOD / STUDIO / PCH | SoCal storefronts and destinations | js/app109.js · drawWorld / drawZone / storefront | Preserved geographic names / generic businesses | Unchanged | No identifiable unapproved commercial brand |
+| CAFÉ / PRIDE | SoCal storefronts | js/app109.js · storefront | Preserved generic scenery | Unchanged | None identified |
+| LOS ANGELES CITY HALL / CITY HALL OPEN / RESTORE COLOR | SoCal public landmark / progression gate | js/app109.js · drawLosAngeles | Preserved landmark and existing gate conditions | Unchanged | None |
+| 3DUDES1LIFE CREATIVE PRESENTS; 3Dudes1Quest | Boot / SoCal title / release badges / world menus | index.html; all entrypoints; quest-release.js | Preserved; added one shared owner credit to existing menu, pause and ending panels | A 3Dudes1Life game | Owner brand expressly approved |
+| Previously inconsistent owner credit across adventures | Tahoe / Alaska title, pause, ending; SoCal journal/completion; cinematic controls | js/core/quest-release.js; css/retro320.css | Added bounded menu credit; no playfield overlay or story retiming | A 3Dudes1Life game; cinematic control strip: 3Dudes1Life | No new sponsor |
+| Downtown storefront shapes and scenery | SoCal six panels | assets/master-build/socal-scenes.webp (+ paired PNG) | Retained approved artwork | No identifiable commercial names/logo found | Tiny indistinct decorative marks are not treated as verified advertising |
+| Lake / forest / cave / restored forest | Tahoe six panels, foreground and actors | assets/master-build/tahoe-scenes.*; foreground.*; actors/* | Retained; visual/text audit found no promotional placement | Unchanged | None identified |
+| Pipeline / glacier / aurora scenery; hazard signs | Alaska six panels and actors | assets/master-build/alaska-scenes.*; actors/* | Retained generic industrial warnings, public geography and fictional enemies | Unchanged | None identified |
+| Dominican Republic / home / storm / overlook / journey scenery | Seven-scene Origin Story 2.0 | assets/story2/scenes.webp; js/core/quest-story.js | All approved art, script, 55 seconds and scene structure preserved | Unchanged story; owner credit outside the art | None identified |
+| Hearts, musical notes, cookie / rainbow motifs; beagles | Approved cast, powers, pets and UI | assets/cast341/*; sprites_hd/*; ui/*; runtime renderers | Preserved unique identities; no identifiable third-party logo found | Unchanged | None identified |
+| Earlier LA BLADE procedural text | Historical app108*.js variants | Not loaded by any active three-world entrypoint or current precache | Left archived code untouched; active-source regression prevents its return | Historical text remains archived | Do not confuse search hits with active placement |
+| Old portraits, simple environment layers, share card and earlier cast atlases | Bundled historical alternatives / metadata fallback | assets/portraits/*; environments/*; cast340/*; share-card.jpg; top-level PNGs | Inspected and retained; only game name, geography, generic motifs observed | Unchanged | No new ownership decision made |
+| Required creator / dependency notices | Repository tracked files and package manifests | No tracked LICENSE/NOTICE/CREDITS file found in this checkout; existing metadata unchanged | Nothing removed, reworded or relicensed | Existing notices/manifests preserved | This placement pass does not certify underlying asset provenance |
+
+No additional clearly identifiable unapproved promotional placement was found. Indistinct scenery marks have not been guessed into business names or erased. No sponsor was introduced. No approved background image was changed or regenerated.

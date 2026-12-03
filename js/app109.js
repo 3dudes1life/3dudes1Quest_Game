@@ -1377,8 +1377,14 @@ class Adventure{
     c.fillStyle='#26243c';c.fillRect(6600,565,2600,55);c.fillStyle='#494765';c.fillRect(6600,590,2600,30);c.strokeStyle='rgba(255,255,255,.48)';c.lineWidth=5;c.setLineDash([55,35]);c.beginPath();c.moveTo(6600,604);c.lineTo(9200,604);c.stroke();c.setLineDash([]);
     const cars=['#ff4f72','#3ce7d2','#ffe66d','#8d5cff','#f7f7f7'];for(let i=0;i<9;i++){const x=6600+((i*390+t*(.12+i*.018))%2550),y=572+(i%2)*25;c.fillStyle=cars[i%cars.length];c.beginPath();c.roundRect(x,y,78,24,8);c.fill();c.fillStyle='rgba(255,255,255,.75)';c.fillRect(x+55,y+6,15,6)}
     for(let x=6720;x<7900;x+=310)this.palm(x,520);
-    c.fillStyle='#16132b';c.beginPath();c.roundRect(6810,360,300,95,14);c.fill();const rainbow=['#ff4b4b','#ff9f43','#ffe66d','#49d17d','#45a3ff','#a55cff'];rainbow.forEach((co,i)=>{c.fillStyle=co;c.fillRect(6830,378+i*9,260,9)});this.text('LOS ANGELES',6960,440,18,'#fff','center');
-    c.fillStyle='#f7f4ef';c.beginPath();c.roundRect(7440,330,270,100,12);c.fill();this.text('LA BLADE',7575,370,28,'#251c38','center');this.text('PRIDE LIVES HERE',7575,405,12,'#ff4fb8','center');
+    const rainbow=['#ff4b4b','#ff9f43','#ffe66d','#49d17d','#45a3ff','#a55cff'];
+    // Original geographic gateway; scenery only, with no collision or progression changes.
+    c.save();c.fillStyle='#111327';c.fillRect(6780,354,360,108);rainbow.forEach((co,i)=>{c.fillStyle=co;c.fillRect(6786,360+i*7,348,7)});
+    c.fillStyle='#111327';c.fillRect(6786,404,348,52);c.font='bold 29px monospace';c.textAlign='center';c.textBaseline='middle';c.fillStyle='#fff5cf';c.fillText('CITY OF ANGELS',6960,430);
+    c.fillStyle='#14162b';c.fillRect(7380,298,400,160);c.fillRect(7394,458,12,60);c.fillRect(7754,458,12,60);
+    c.strokeStyle='#56e5ea';c.lineWidth=4;c.strokeRect(7386,304,388,148);c.strokeStyle='#ff69bd';c.lineWidth=3;c.strokeRect(7394,312,372,132);
+    c.font='bold 48px monospace';c.fillStyle='#e4ffff';c.fillText('DOWNTOWN LA',7580,347);c.font='bold 34px monospace';c.fillStyle='#ff8dcc';c.fillText('PRIDE LIVES HERE',7580,389);
+    c.font='bold 14px monospace';c.fillStyle='#fff5cf';c.fillText('3DUDES1LIFE  > CITY HALL',7580,425);c.restore();
     c.fillStyle='rgba(18,13,35,.90)';c.beginPath();c.roundRect(7830,410,145,210,18);c.fill();rainbow.forEach((co,i)=>{c.fillStyle=co;c.fillRect(7850+i*18,438,14,142)});this.text(this.state.cards===6&&this.state.beacons===3?'CITY HALL OPEN':'RESTORE COLOR',7902,600,12,'#fff','center');
     // Remastered City Hall: layered stone, depth, windows, stairs and architectural trim.
     c.save();
