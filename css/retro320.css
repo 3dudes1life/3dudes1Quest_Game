@@ -56,3 +56,7 @@ html.quest-layout body { font-family:ui-monospace,Monaco,monospace; background:#
 .quest-layout .petMoment small::before { content:' · '; }
 
 .quest-layout #message { left:calc(var(--world-x) + 4px); top:calc(var(--world-y) + 68px); bottom:auto; max-width:calc(var(--world-w) - 8px); transform:none; padding:3px 6px; font-size:11px; }
+
+/* Owner identity is separate from release metadata and required third-party notices. */
+.questOwnership,#originStory .questOwnership{display:block;margin:8px 0 0;color:#acdedc;font:700 11px/16px ui-monospace,monospace;letter-spacing:0;text-align:center}
+#originStory .questOwnership{margin:0;white-space:nowrap}

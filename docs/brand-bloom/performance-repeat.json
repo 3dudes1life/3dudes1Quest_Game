@@ -1,0 +1,286 @@
+{
+  "browser": "156.0.8078.4",
+  "method": "Sequential same-browser 300-RAF protected Bloom fixtures per viewport/baseline. Fixed random stream, real update/draw, invulnerable fixture player; first-use and CPU are local observations, not phone latency/thermal/GPU certification. Existing effects remain bounded. Heap is GC-dependent. QA positions for matched signage are presentation fixtures, not normal-route proof.",
+  "results": [
+    {
+      "label": "after",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "frames": 300,
+      "rafMs": {
+        "median": 16.699999999999818,
+        "p95": 16.799999999999727,
+        "max": 16.800000000000182
+      },
+      "updateDrawCpuMs": {
+        "median": 0.3999999985098839,
+        "p95": 2,
+        "max": 6.600000001490116
+      },
+      "firstDrawMs": 8.600000001490116,
+      "firstHits": [
+        {
+          "source": "rainbow",
+          "cpuMs": 10.599999994039536
+        },
+        {
+          "source": "heart",
+          "cpuMs": 0.6000000014901161
+        },
+        {
+          "source": "cookie",
+          "cpuMs": 0.30000000447034836
+        }
+      ],
+      "over33": 0,
+      "longTasks": [],
+      "maxEffects": 50,
+      "heapBefore": 30299124,
+      "heapAfter": 9550630,
+      "contours": {
+        "loaded": true,
+        "actors": [
+          "toxic-bloom",
+          "algae-slime",
+          "pine-queen",
+          "pine-beetle",
+          "larva",
+          "flying-beetle"
+        ],
+        "contours": 13,
+        "contourBytes": 1986584,
+        "contourBuilds": 13,
+        "draws": 2433,
+        "backgrounds": 613,
+        "failed": [],
+        "poses": {
+          "walk": 1545,
+          "idle": 190,
+          "hurt": 13,
+          "attack": 612,
+          "prepare": 73
+        },
+        "lastPanel": 1
+      },
+      "domNodes": 312,
+      "resourceBytes": 11985476,
+      "coreHP": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "label": "before",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "frames": 300,
+      "rafMs": {
+        "median": 16.699999999999818,
+        "p95": 16.700000000000728,
+        "max": 16.800000000000182
+      },
+      "updateDrawCpuMs": {
+        "median": 0.6999999955296516,
+        "p95": 2,
+        "max": 10
+      },
+      "firstDrawMs": 9.100000001490116,
+      "firstHits": [
+        {
+          "source": "rainbow",
+          "cpuMs": 10.400000005960464
+        },
+        {
+          "source": "heart",
+          "cpuMs": 0.3999999985098839
+        },
+        {
+          "source": "cookie",
+          "cpuMs": 0.3999999985098839
+        }
+      ],
+      "over33": 0,
+      "longTasks": [],
+      "maxEffects": 50,
+      "heapBefore": 30231504,
+      "heapAfter": 9498671,
+      "contours": {
+        "loaded": true,
+        "actors": [
+          "toxic-bloom",
+          "algae-slime",
+          "pine-queen",
+          "pine-beetle",
+          "larva",
+          "flying-beetle"
+        ],
+        "contours": 13,
+        "contourBytes": 1986584,
+        "contourBuilds": 13,
+        "draws": 2433,
+        "backgrounds": 613,
+        "failed": [],
+        "poses": {
+          "walk": 1545,
+          "idle": 190,
+          "hurt": 13,
+          "attack": 612,
+          "prepare": 73
+        },
+        "lastPanel": 1
+      },
+      "domNodes": 309,
+      "resourceBytes": 11964054,
+      "coreHP": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "label": "after",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "frames": 300,
+      "rafMs": {
+        "median": 16.699999999999818,
+        "p95": 16.700000000000273,
+        "max": 16.800000000000182
+      },
+      "updateDrawCpuMs": {
+        "median": 0.7999999970197678,
+        "p95": 2,
+        "max": 8.699999995529652
+      },
+      "firstDrawMs": 9.700000002980232,
+      "firstHits": [
+        {
+          "source": "rainbow",
+          "cpuMs": 13.299999997019768
+        },
+        {
+          "source": "heart",
+          "cpuMs": 0.5
+        },
+        {
+          "source": "cookie",
+          "cpuMs": 0.3999999985098839
+        }
+      ],
+      "over33": 0,
+      "longTasks": [],
+      "maxEffects": 50,
+      "heapBefore": 34745659,
+      "heapAfter": 9584614,
+      "contours": {
+        "loaded": true,
+        "actors": [
+          "toxic-bloom",
+          "algae-slime",
+          "pine-queen",
+          "pine-beetle",
+          "larva",
+          "flying-beetle"
+        ],
+        "contours": 13,
+        "contourBytes": 1986584,
+        "contourBuilds": 13,
+        "draws": 2433,
+        "backgrounds": 613,
+        "failed": [],
+        "poses": {
+          "walk": 1545,
+          "idle": 190,
+          "hurt": 13,
+          "attack": 612,
+          "prepare": 73
+        },
+        "lastPanel": 1
+      },
+      "domNodes": 312,
+      "resourceBytes": 11985476,
+      "coreHP": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "label": "before",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "frames": 300,
+      "rafMs": {
+        "median": 16.699999999999818,
+        "p95": 16.799999999999727,
+        "max": 16.800000000000182
+      },
+      "updateDrawCpuMs": {
+        "median": 0.8999999985098839,
+        "p95": 1.8999999985098839,
+        "max": 8.100000001490116
+      },
+      "firstDrawMs": 9.299999997019768,
+      "firstHits": [
+        {
+          "source": "rainbow",
+          "cpuMs": 12.600000001490116
+        },
+        {
+          "source": "heart",
+          "cpuMs": 0.3999999985098839
+        },
+        {
+          "source": "cookie",
+          "cpuMs": 0.3999999985098839
+        }
+      ],
+      "over33": 0,
+      "longTasks": [],
+      "maxEffects": 50,
+      "heapBefore": 34826068,
+      "heapAfter": 10103141,
+      "contours": {
+        "loaded": true,
+        "actors": [
+          "toxic-bloom",
+          "algae-slime",
+          "pine-queen",
+          "pine-beetle",
+          "larva",
+          "flying-beetle"
+        ],
+        "contours": 13,
+        "contourBytes": 1986584,
+        "contourBuilds": 13,
+        "draws": 2433,
+        "backgrounds": 613,
+        "failed": [],
+        "poses": {
+          "walk": 1545,
+          "idle": 190,
+          "hurt": 13,
+          "attack": 612,
+          "prepare": 73
+        },
+        "lastPanel": 1
+      },
+      "domNodes": 309,
+      "resourceBytes": 11964054,
+      "coreHP": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

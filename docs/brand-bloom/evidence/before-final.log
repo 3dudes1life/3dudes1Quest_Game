@@ -1,0 +1,5 @@
+PASS normal Bloom before desktop-audio
+PASS normal Bloom before desktop-muted
+PASS normal Bloom before mobile-muted
+PASS normal Bloom before compact-muted
+PASS normal Bloom before mobile-survival-muted

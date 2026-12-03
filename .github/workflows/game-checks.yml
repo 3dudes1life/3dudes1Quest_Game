@@ -46,6 +46,7 @@ jobs:
             test-results/build45/cross-platform
             test-results/queen-showcase
             test-results/hour-polish
+            test-results/brand-bloom
 
   queen-normal-route:
     runs-on: ubuntu-24.04
@@ -65,3 +66,22 @@ jobs:
         with:
           name: queen-normal-route-evidence
           path: test-results/queen-showcase/normal
+
+  bloom-normal-route:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/bloom-normal-route.cjs
+        env:
+          BLOOM_PHASE: ci
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bloom-normal-route-evidence
+          path: test-results/brand-bloom/ci

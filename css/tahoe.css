@@ -195,3 +195,15 @@ button{color:#fff;border:0;font-weight:950;cursor:pointer}
 #bossHud{border-color:#ff6d94!important;box-shadow:0 0 30px rgba(255,70,120,.36),0 16px 45px rgba(0,0,0,.45)!important}
 #bossHud small{color:#ffd55f!important}
 @media(hover:hover) and (pointer:fine){#touchControls{display:flex!important;opacity:.72!important}}
+
+/* Toxic Bloom uses the existing reserved top band, not the playable canvas. */
+.quest-layout.bloom-active #bossHud{border:0!important;border-radius:2px;box-shadow:none!important;background:#122b32;color:#f3ffe1;grid-template-columns:auto minmax(24px,1fr) auto}
+.quest-layout.bloom-active #bossHud[data-bloom-stage="warning"]{outline:2px solid #fff1a2;outline-offset:-2px}
+.quest-layout.bloom-active #bossHud :is(small,b){font:700 11px/18px ui-monospace,monospace;white-space:nowrap}
+.quest-layout.bloom-active #bossHud #bossHealthFill{background:#b7ec85;transition:none}
+.quest-layout.bloom-active #objective strong{font:700 12px/18px ui-monospace,monospace;white-space:nowrap}
+.quest-layout.bloom-active :is(#memoryCard,#checkpointCard,#playTip,#missionCard,#comboHud,#cinematicCaption){visibility:hidden;pointer-events:none}
+
+.quest-layout.bloom-active #bossHud{height:26px;box-sizing:border-box;padding-top:2px;padding-bottom:2px}
+.quest-layout.bloom-active:not(.quest-touch) :is(#objective,#bossHud){top:36px}
+.quest-layout.survival.bloom-active:not(.quest-touch) :is(#objective,#bossHud){top:78px;height:20px;padding-top:0;padding-bottom:0}
