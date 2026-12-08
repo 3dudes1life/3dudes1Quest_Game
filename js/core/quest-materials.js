@@ -130,7 +130,8 @@
   }
   function facade(c,x,y,w,h,kind){c.save();const p=palettes[kind];c.fillStyle=p[3];c.fillRect(x+3,y+2,w-6,3);c.fillStyle=p[0];c.fillRect(x+w-6,y+5,3,h-5);c.fillRect(x+4,y+37,w-8,3);c.restore()}
   function thinIce(c,x,y,w,h){c.save();c.beginPath();c.rect(x,y,w,h);c.clip();c.fillStyle='#4d93ad';c.fillRect(x,y,w,h);for(let dx=8;dx<w;dx+=42){c.fillStyle='#153a54';c.fillRect(x+dx,y+4,13,2);c.fillRect(x+dx+11,y+6,2,6);c.fillRect(x+dx+13,y+10,9,2);c.fillRect(x+dx+20,y+12,2,8);c.fillStyle='#acd9e3';c.fillRect(x+dx+2,y+2,10,2)}c.restore()}
-  function aurora(c,time,won){
+  function aurora(c,time,won,visible=true){
+    aura.visible=visible;if(!visible)return;
     const phase=reducedMotion.matches?0:time*.00025,colors=won?['#ff5fa2','#ffae50','#ffe66d','#54e7b2','#76d3de','#977bde']:['#54e7b2','#76d3de','#977bde'];
     c.save();aura.visible=true;aura.won=won;aura.phase=phase;aura.maxAlpha=0;
     for(let i=0;i<6;i++){const alpha=won?(i===2||i===3?.44:.28):.17;aura.maxAlpha=Math.max(aura.maxAlpha,alpha);c.globalAlpha*=alpha;c.fillStyle=colors[i%colors.length];for(let x=0;x<1280;x+=12)c.fillRect(x,62+i*21+Math.round(Math.sin(x*.006+phase+i*.35)*14),12,won?8:6);c.globalAlpha/=alpha}c.restore();
