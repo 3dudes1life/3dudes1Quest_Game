@@ -1,0 +1,59 @@
+{
+  "runtimeOnly": [
+    {
+      "file": "index.html",
+      "beforeBytes": 19195,
+      "afterBytes": 19256,
+      "deltaBytes": 61,
+      "deltaGzipBytes": 9
+    },
+    {
+      "file": "tahoe.html",
+      "beforeBytes": 8662,
+      "afterBytes": 8723,
+      "deltaBytes": 61,
+      "deltaGzipBytes": 9
+    },
+    {
+      "file": "js/app109.js",
+      "beforeBytes": 146455,
+      "afterBytes": 146808,
+      "deltaBytes": 353,
+      "deltaGzipBytes": 106
+    },
+    {
+      "file": "js/tahoe253.js",
+      "beforeBytes": 70872,
+      "afterBytes": 71047,
+      "deltaBytes": 175,
+      "deltaGzipBytes": 58
+    },
+    {
+      "file": "js/core/quest-materials.js",
+      "beforeBytes": 0,
+      "afterBytes": 4865,
+      "deltaBytes": 4865,
+      "deltaGzipBytes": 1750
+    },
+    {
+      "file": "js/core/quest-release.js",
+      "beforeBytes": 1021,
+      "afterBytes": 1024,
+      "deltaBytes": 3,
+      "deltaGzipBytes": 3
+    },
+    {
+      "file": "service-worker.js",
+      "beforeBytes": 8168,
+      "afterBytes": 8202,
+      "deltaBytes": 34,
+      "deltaGzipBytes": 6
+    }
+  ],
+  "totalExtraRawBytes": 5552,
+  "totalExtraGzipBytes": 1941,
+  "newRasterAssets": 0,
+  "newDependencies": 0,
+  "maxTilePixelBytes": 40960,
+  "note": "Gzip comparison is theoretical transfer, not a claim that this hosting path currently applies gzip."
+}

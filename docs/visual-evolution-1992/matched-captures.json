@@ -1,0 +1,1033 @@
+{
+  "baseline": "cb079662251bd655face82f51f6ad7962e8bf740",
+  "browser": "156.0.8078.4",
+  "method": "Matched fixed camera6600, player7120/548, time1800 and seeded enemies; enemies retained. Static rendering-only300RAF CPU benchmark if enabled, not end-to-end gameplay/device/GPU certification.",
+  "results": [
+    {
+      "world": "socal",
+      "label": "before",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "fixture": {
+        "firstSliceDrawMs": 1,
+        "camera": 6600,
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "platforms": [
+          {
+            "x": 1800,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 2160,
+            "y": 435,
+            "w": 210,
+            "h": 24
+          },
+          {
+            "x": 2560,
+            "y": 520,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 3480,
+            "y": 520,
+            "w": 200,
+            "h": 24
+          },
+          {
+            "x": 3860,
+            "y": 450,
+            "w": 230,
+            "h": 24
+          },
+          {
+            "x": 4300,
+            "y": 510,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 5180,
+            "y": 520,
+            "w": 190,
+            "h": 24
+          },
+          {
+            "x": 5480,
+            "y": 445,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 5800,
+            "y": 375,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 6200,
+            "y": 500,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 7050,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 7450,
+            "y": 435,
+            "w": 230,
+            "h": 24
+          }
+        ],
+        "enemies": [
+          {
+            "type": "protester",
+            "x": 6872.4000000000115,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7097.5999999999885,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7452.4000000000115,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7627.5999999999885,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "leadProtester",
+            "x": 7832.100000000005,
+            "y": 518,
+            "alive": true
+          },
+          {
+            "type": "flamingLaw",
+            "x": 7395,
+            "y": 558,
+            "alive": true
+          }
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "world": "tahoe",
+      "label": "before",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "fixture": {
+        "firstSliceDrawMs": 19.100000023841858,
+        "camera": 2380,
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "signal": {
+          "active": true,
+          "remaining": 3,
+          "hp": 6,
+          "stage": "warning",
+          "origin": {
+            "x": 3040,
+            "y": 299.3470318790181
+          },
+          "cores": [
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            }
+          ]
+        }
+      },
+      "perf": null
+    },
+    {
+      "world": "socal",
+      "label": "after",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "fixture": {
+        "firstSliceDrawMs": 2.199999988079071,
+        "camera": 6600,
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "platforms": [
+          {
+            "x": 1800,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 2160,
+            "y": 435,
+            "w": 210,
+            "h": 24
+          },
+          {
+            "x": 2560,
+            "y": 520,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 3480,
+            "y": 520,
+            "w": 200,
+            "h": 24
+          },
+          {
+            "x": 3860,
+            "y": 450,
+            "w": 230,
+            "h": 24
+          },
+          {
+            "x": 4300,
+            "y": 510,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 5180,
+            "y": 520,
+            "w": 190,
+            "h": 24
+          },
+          {
+            "x": 5480,
+            "y": 445,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 5800,
+            "y": 375,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 6200,
+            "y": 500,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 7050,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 7450,
+            "y": 435,
+            "w": 230,
+            "h": 24
+          }
+        ],
+        "enemies": [
+          {
+            "type": "protester",
+            "x": 6867.36000000001,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7102.63999999999,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7447.36000000001,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7632.63999999999,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "leadProtester",
+            "x": 7836.440000000004,
+            "y": 518,
+            "alive": true
+          },
+          {
+            "type": "flamingLaw",
+            "x": 7388,
+            "y": 558,
+            "alive": true
+          }
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "world": "tahoe",
+      "label": "after",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "fixture": {
+        "firstSliceDrawMs": 17.69999998807907,
+        "camera": 2380,
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "signal": {
+          "active": true,
+          "remaining": 3,
+          "hp": 6,
+          "stage": "warning",
+          "origin": {
+            "x": 3040,
+            "y": 299.3470318790181
+          },
+          "cores": [
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            }
+          ]
+        }
+      },
+      "perf": null
+    },
+    {
+      "world": "socal",
+      "label": "before",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "fixture": {
+        "firstSliceDrawMs": 22.599999964237213,
+        "camera": 6600,
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "platforms": [
+          {
+            "x": 1800,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 2160,
+            "y": 435,
+            "w": 210,
+            "h": 24
+          },
+          {
+            "x": 2560,
+            "y": 520,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 3480,
+            "y": 520,
+            "w": 200,
+            "h": 24
+          },
+          {
+            "x": 3860,
+            "y": 450,
+            "w": 230,
+            "h": 24
+          },
+          {
+            "x": 4300,
+            "y": 510,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 5180,
+            "y": 520,
+            "w": 190,
+            "h": 24
+          },
+          {
+            "x": 5480,
+            "y": 445,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 5800,
+            "y": 375,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 6200,
+            "y": 500,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 7050,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 7450,
+            "y": 435,
+            "w": 230,
+            "h": 24
+          }
+        ],
+        "enemies": [
+          {
+            "type": "protester",
+            "x": 6870.960000000011,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7099.039999999989,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7450.960000000011,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7629.039999999989,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "leadProtester",
+            "x": 7833.340000000005,
+            "y": 518,
+            "alive": true
+          },
+          {
+            "type": "flamingLaw",
+            "x": 7393,
+            "y": 558,
+            "alive": true
+          }
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "world": "tahoe",
+      "label": "before",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "fixture": {
+        "firstSliceDrawMs": 16.80000001192093,
+        "camera": 2380,
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "signal": {
+          "active": true,
+          "remaining": 3,
+          "hp": 6,
+          "stage": "warning",
+          "origin": {
+            "x": 3040,
+            "y": 299.3470318790181
+          },
+          "cores": [
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            }
+          ]
+        }
+      },
+      "perf": null
+    },
+    {
+      "world": "socal",
+      "label": "after",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "fixture": {
+        "firstSliceDrawMs": 22.299999952316284,
+        "camera": 6600,
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "platforms": [
+          {
+            "x": 1800,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 2160,
+            "y": 435,
+            "w": 210,
+            "h": 24
+          },
+          {
+            "x": 2560,
+            "y": 520,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 3480,
+            "y": 520,
+            "w": 200,
+            "h": 24
+          },
+          {
+            "x": 3860,
+            "y": 450,
+            "w": 230,
+            "h": 24
+          },
+          {
+            "x": 4300,
+            "y": 510,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 5180,
+            "y": 520,
+            "w": 190,
+            "h": 24
+          },
+          {
+            "x": 5480,
+            "y": 445,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 5800,
+            "y": 375,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 6200,
+            "y": 500,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 7050,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 7450,
+            "y": 435,
+            "w": 230,
+            "h": 24
+          }
+        ],
+        "enemies": [
+          {
+            "type": "protester",
+            "x": 6870.960000000011,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7099.039999999989,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7450.960000000011,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7629.039999999989,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "leadProtester",
+            "x": 7833.340000000005,
+            "y": 518,
+            "alive": true
+          },
+          {
+            "type": "flamingLaw",
+            "x": 7393,
+            "y": 558,
+            "alive": true
+          }
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "world": "tahoe",
+      "label": "after",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "fixture": {
+        "firstSliceDrawMs": 16.900000035762787,
+        "camera": 2380,
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "signal": {
+          "active": true,
+          "remaining": 3,
+          "hp": 6,
+          "stage": "warning",
+          "origin": {
+            "x": 3040,
+            "y": 299.3470318790181
+          },
+          "cores": [
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            }
+          ]
+        }
+      },
+      "perf": null
+    },
+    {
+      "world": "socal",
+      "label": "before",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "fixture": {
+        "firstSliceDrawMs": 20.69999998807907,
+        "camera": 6600,
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "platforms": [
+          {
+            "x": 1800,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 2160,
+            "y": 435,
+            "w": 210,
+            "h": 24
+          },
+          {
+            "x": 2560,
+            "y": 520,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 3480,
+            "y": 520,
+            "w": 200,
+            "h": 24
+          },
+          {
+            "x": 3860,
+            "y": 450,
+            "w": 230,
+            "h": 24
+          },
+          {
+            "x": 4300,
+            "y": 510,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 5180,
+            "y": 520,
+            "w": 190,
+            "h": 24
+          },
+          {
+            "x": 5480,
+            "y": 445,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 5800,
+            "y": 375,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 6200,
+            "y": 500,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 7050,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 7450,
+            "y": 435,
+            "w": 230,
+            "h": 24
+          }
+        ],
+        "enemies": [
+          {
+            "type": "protester",
+            "x": 6870.960000000011,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7099.039999999989,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7450.960000000011,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7629.039999999989,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "leadProtester",
+            "x": 7833.340000000005,
+            "y": 518,
+            "alive": true
+          },
+          {
+            "type": "flamingLaw",
+            "x": 7393,
+            "y": 558,
+            "alive": true
+          }
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "world": "tahoe",
+      "label": "before",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "fixture": {
+        "firstSliceDrawMs": 19.30000001192093,
+        "camera": 2380,
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "signal": {
+          "active": true,
+          "remaining": 3,
+          "hp": 6,
+          "stage": "warning",
+          "origin": {
+            "x": 3040,
+            "y": 299.3470318790181
+          },
+          "cores": [
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            }
+          ]
+        }
+      },
+      "perf": null
+    },
+    {
+      "world": "socal",
+      "label": "after",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "fixture": {
+        "firstSliceDrawMs": 21,
+        "camera": 6600,
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "platforms": [
+          {
+            "x": 1800,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 2160,
+            "y": 435,
+            "w": 210,
+            "h": 24
+          },
+          {
+            "x": 2560,
+            "y": 520,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 3480,
+            "y": 520,
+            "w": 200,
+            "h": 24
+          },
+          {
+            "x": 3860,
+            "y": 450,
+            "w": 230,
+            "h": 24
+          },
+          {
+            "x": 4300,
+            "y": 510,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 5180,
+            "y": 520,
+            "w": 190,
+            "h": 24
+          },
+          {
+            "x": 5480,
+            "y": 445,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 5800,
+            "y": 375,
+            "w": 240,
+            "h": 24
+          },
+          {
+            "x": 6200,
+            "y": 500,
+            "w": 260,
+            "h": 24
+          },
+          {
+            "x": 7050,
+            "y": 500,
+            "w": 220,
+            "h": 24
+          },
+          {
+            "x": 7450,
+            "y": 435,
+            "w": 230,
+            "h": 24
+          }
+        ],
+        "enemies": [
+          {
+            "type": "protester",
+            "x": 6870.960000000011,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7099.039999999989,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7450.960000000011,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "protester",
+            "x": 7629.039999999989,
+            "y": 536,
+            "alive": true
+          },
+          {
+            "type": "leadProtester",
+            "x": 7833.340000000005,
+            "y": 518,
+            "alive": true
+          },
+          {
+            "type": "flamingLaw",
+            "x": 7393,
+            "y": 558,
+            "alive": true
+          }
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "world": "tahoe",
+      "label": "after",
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "fixture": {
+        "firstSliceDrawMs": 19.30000001192093,
+        "camera": 2380,
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "signal": {
+          "active": true,
+          "remaining": 3,
+          "hp": 6,
+          "stage": "warning",
+          "origin": {
+            "x": 3040,
+            "y": 299.3470318790181
+          },
+          "cores": [
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            },
+            {
+              "hp": 2,
+              "status": "hit"
+            }
+          ]
+        }
+      },
+      "perf": null
+    }
+  ]
+}
