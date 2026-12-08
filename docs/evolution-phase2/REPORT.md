@@ -7,7 +7,7 @@ Three Dudes. Five Worlds. One Adventure.
 Recommendation: **GO for owner review; NO-GO for merge/deployment until explicit approval and physical-phone acceptance.** Draft PR #21 targets the approved Phase1 branch. The draft chain #16 → #17 → #18 → #19 → #20 remains intact. No draft has been merged or deployed by this work.
 
 Starting baseline: `913298cfb774b25b11efe871b89f0d45b0f90879` (PR #20).
-Runtime/title source checkpoint: `e419b6f986ddba3c96083a2af1e23910b7b1bedd`. The final evidence commit and exact-head CI results are recorded on [PR #21](https://github.com/3dudes1life/3dudes1Quest_Game/pull/21) and in the final chat handoff; this report does not self-reference its own Git commit.
+Runtime/title source checkpoint: `81ce6f50a0b65c31749e5804ba40b1a48521fb1a`. The final evidence commit and exact-head CI results are recorded on [PR #21](https://github.com/3dudes1life/3dudes1Quest_Game/pull/21) and in the final chat handoff; this report does not self-reference its own Git commit.
 
 ## Changes and modified implementation files
 
@@ -52,20 +52,20 @@ Sequential local Chromium, fixed seeded camera/state; 180 draws per scene and 17
 
 | World / width (height) | CPU p95 before / after, ms | RAF p95 before / after, ms | Intervals >33ms before / after |
 | --- | --- | --- | --- |
-| socal / 1280 (800) | 0.60 / 0.50 | 16.80 / 16.80 | 0 / 0 |
-| tahoe / 1280 (800) | 0.30 / 1.10 | 16.70 / 16.80 | 0 / 0 |
-| alaska / 1280 (800) | 0.20 / 1.00 | 16.80 / 16.80 | 0 / 0 |
-| socal / 844 (390) | 1.30 / 1.20 | 16.80 / 16.80 | 0 / 0 |
-| tahoe / 844 (390) | 1.50 / 1.60 | 16.80 / 16.80 | 0 / 0 |
-| alaska / 844 (390) | 1.20 / 1.40 | 16.80 / 16.80 | 0 / 0 |
-| socal / 740 (240) | 1.60 / 2.10 | 16.70 / 16.70 | 0 / 0 |
-| tahoe / 740 (240) | 1.50 / 1.70 | 16.70 / 16.70 | 0 / 0 |
-| alaska / 740 (240) | 1.30 / 1.40 | 16.80 / 16.80 | 0 / 0 |
+| socal / 1280 (800) | 0.70 / 2.00 | 16.80 / 16.70 | 0 / 0 |
+| tahoe / 1280 (800) | 0.30 / 1.20 | 16.80 / 16.80 | 0 / 0 |
+| alaska / 1280 (800) | 0.20 / 0.90 | 16.80 / 16.80 | 0 / 0 |
+| socal / 844 (390) | 2.60 / 2.30 | 16.70 / 16.70 | 0 / 0 |
+| tahoe / 844 (390) | 1.50 / 1.50 | 16.80 / 16.80 | 0 / 0 |
+| alaska / 844 (390) | 1.20 / 1.40 | 16.70 / 16.80 | 0 / 0 |
+| socal / 740 (240) | 1.40 / 1.80 | 16.80 / 16.70 | 0 / 0 |
+| tahoe / 740 (240) | 1.70 / 1.40 | 16.80 / 16.80 | 0 / 0 |
+| alaska / 740 (240) | 1.20 / 1.20 | 16.70 / 16.80 | 0 / 0 |
 
 ### First use, transfer and memory
 
-- before: worst observed first whole slice **20.30ms** (alaska/pipeline, 844×390); instrumented material calls within that slice **0.00ms**. Fresh-module cold tile creation/draw maximum across three repeats **0.20ms**; largest 30-draw warm mean **0.01ms**. Timers have finite resolution.
-- after: worst observed first whole slice **19.80ms** (socal/la, 740×240); instrumented material calls within that slice **0.60ms**. Fresh-module cold tile creation/draw maximum across three repeats **0.20ms**; largest 30-draw warm mean **0.01ms**. Timers have finite resolution.
+- before: worst observed first whole slice **17.40ms** (socal/la, 740×240); instrumented material calls within that slice **0.40ms**. Fresh-module cold tile creation/draw maximum across three repeats **0.20ms**; largest 30-draw warm mean **0.01ms**. Timers have finite resolution.
+- after: worst observed first whole slice **18.00ms** (socal/la, 932×430); instrumented material calls within that slice **0.50ms**. Fresh-module cold tile creation/draw maximum across three repeats **0.20ms**; largest 30-draw warm mean **0.01ms**. Timers have finite resolution.
 
 The historical 24.5ms first-slice observation is not evidence of 24.5ms tile creation. Current whole-slice and isolated-helper measurements separate those costs: remaining time includes the existing scene/image/browser drawing path. These samples do not isolate GPU upload or prove a particular image decoder is responsible. Transient cold work remains; no fake warm-up, asset-quality reduction or speedup claim was introduced.
 
@@ -75,12 +75,12 @@ Fresh 1280×800 context asset transfer (encoded body bytes; no compression/quali
 
 | World | Before bytes / requests | After bytes / requests |
 | --- | --- | --- |
-| socal | 11,856,975 / 50 | 11,876,771 / 51 |
-| tahoe | 11,993,046 / 44 | 12,006,544 / 45 |
-| alaska | 12,073,851 / 48 | 12,091,711 / 50 |
+| socal | 11,841,695 / 49 | 11,889,536 / 51 |
+| tahoe | 11,993,046 / 44 | 12,006,556 / 45 |
+| alaska | 12,073,851 / 48 | 12,091,723 / 50 |
 
-- before observed static-profile JS heap range: 7.72–37.13 MiB. Short-run samples without forced GC or retained-object analysis.
-- after observed static-profile JS heap range: 7.58–30.74 MiB. Short-run samples without forced GC or retained-object analysis.
+- before observed static-profile JS heap range: 7.67–37.09 MiB. Short-run samples without forced GC or retained-object analysis.
+- after observed static-profile JS heap range: 7.65–30.28 MiB. Short-run samples without forced GC or retained-object analysis.
 
 ## Busy encounters
 
