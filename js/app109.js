@@ -1385,7 +1385,7 @@ class Adventure{
     c.fillStyle='#14162b';c.fillRect(7380,298,400,160);c.fillRect(7394,458,12,60);c.fillRect(7754,458,12,60);
     c.strokeStyle='#56e5ea';c.lineWidth=4;c.strokeRect(7386,304,388,148);c.strokeStyle='#ff69bd';c.lineWidth=3;c.strokeRect(7394,312,372,132);
     c.font='bold 48px monospace';c.fillStyle='#e4ffff';c.fillText('DOWNTOWN LA',7580,347);c.font='bold 34px monospace';c.fillStyle='#ff8dcc';c.fillText('PRIDE LIVES HERE',7580,389);
-    c.font='bold 14px monospace';c.fillStyle='#fff5cf';c.fillText('3DUDES1LIFE  > CITY HALL',7580,425);c.restore();
+    c.font='bold 14px monospace';c.fillStyle='#fff5cf';c.fillText('3Dudes1Life  > CITY HALL',7580,425);c.restore();
     c.fillStyle='rgba(18,13,35,.90)';c.beginPath();c.roundRect(7830,410,145,210,18);c.fill();rainbow.forEach((co,i)=>{c.fillStyle=co;c.fillRect(7850+i*18,438,14,142)});this.text(this.state.cards===6&&this.state.beacons===3?'CITY HALL OPEN':'RESTORE COLOR',7902,600,12,'#fff','center');
     // Remastered City Hall: layered stone, depth, windows, stairs and architectural trim.
     c.save();
@@ -2664,7 +2664,7 @@ qs('passportClose').onclick=()=>closeFeatureOverlay('passportOverlay');
 qs('photoCapture').onclick=()=>{
   try{
     const link=document.createElement('a');
-    link.download=`3Dudes1Quest-SoCal-${Date.now()}.png`;
+    link.download=`3Dudes1Life-The-Quest-SoCal-${Date.now()}.png`;
     link.href=canvas.toDataURL('image/png');
     link.click();
     game.showPetMoment('Photo saved!','Your SoCal adventure moment is ready.','📸');

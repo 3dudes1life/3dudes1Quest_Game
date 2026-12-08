@@ -1,0 +1,9 @@
+/* Original16-bit title lettering and shared presentation. No simulation selectors. */
+.quest-layout #titleScreen .questGameTitle{margin:4px auto 8px!important;width:min(410px,100%);line-height:1!important}
+.questGameTitle img,.bootLogo img{width:100%;height:auto;image-rendering:pixelated;display:block;margin:auto}
+.quest-layout .titleMenuCard{border:3px solid #a6dadd;border-radius:2px;box-shadow:6px 6px 0 #101326;background:#1b1b35}
+.quest-layout .questTagline{color:#ffe4ac;font:700 13px/1.5 ui-monospace,monospace;letter-spacing:.3px;margin:4px 0 12px}
+.questBrandLine{font:700 13px/1.35 ui-monospace,monospace;color:#9ae3e5;margin:4px 0 8px}
+.quest-layout .bootLogo{width:min(480px,80vw);margin:16px auto!important}
+.questOwnership{font-family:ui-monospace,monospace}.storyBrand{color:#a6e0e4;font:700 11px/1.3 ui-monospace,monospace;white-space:nowrap}
+@media(max-height:450px){.quest-layout #titleScreen .questGameTitle{width:245px}.quest-layout .questTagline{font-size:11px;margin:3px 0 6px}.quest-layout .bootLogo{width:240px}.storyBrand{display:none}}
