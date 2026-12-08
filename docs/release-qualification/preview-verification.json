@@ -1,0 +1,16 @@
+{
+  "method": "Actual authenticated temporary HTTPS endpoint, Chromium touch emulation; not a physical phone.",
+  "unauthenticated": 401,
+  "qaDenied": 403,
+  "developmentScriptsDenied": 404,
+  "nativeLogin": 303,
+  "htmlSHA256": "743b349d5b317d29fdd152c100e209a61d2b437ba9f56627cf03e7ccc0316629",
+  "byteExactHTML": true,
+  "offlineWorlds": [
+    "index",
+    "tahoe",
+    "alaska"
+  ],
+  "errors": [],
+  "expiresUTC": "2026-12-08T21:37:46.549Z"
+}

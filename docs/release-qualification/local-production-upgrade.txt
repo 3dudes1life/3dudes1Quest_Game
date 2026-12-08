@@ -1,0 +1,6 @@
+PASS production upgrade Legacy socal
+PASS production upgrade Legacy tahoe
+PASS production upgrade Legacy alaska
+PASS production upgrade Survival socal
+PASS production upgrade Survival tahoe
+PASS production upgrade Survival alaska

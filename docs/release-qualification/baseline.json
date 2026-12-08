@@ -1,0 +1,117 @@
+{
+  "approved": "871dfcd91d52793ff29fd08246201921aaa51a2a",
+  "production": "0ca1a2bc79246a08e567dfc92f28052b611a2c81",
+  "initialTreeEquivalent": true,
+  "approvedTree": "0fccbaab815cf5858ec3216afe66d383f636eda3",
+  "dependencies": [
+    {
+      "pr": 16,
+      "head": "2cd82798bd58f9c739fab025a3bc9b10a6e78f99",
+      "ancestorOfApproved": true
+    },
+    {
+      "pr": 17,
+      "head": "60a11b40cdc0270c59776da71e919ef0229a95b3",
+      "ancestorOfApproved": true
+    },
+    {
+      "pr": 18,
+      "head": "c422f957a3bc2a617e1ab1c2721d6c755d6eee1c",
+      "ancestorOfApproved": true
+    },
+    {
+      "pr": 19,
+      "head": "cb079662251bd655face82f51f6ad7962e8bf740",
+      "ancestorOfApproved": true
+    },
+    {
+      "pr": 20,
+      "head": "913298cfb774b25b11efe871b89f0d45b0f90879",
+      "ancestorOfApproved": true
+    },
+    {
+      "pr": 21,
+      "head": "871dfcd91d52793ff29fd08246201921aaa51a2a",
+      "ancestorOfApproved": true
+    }
+  ],
+  "rollbackTag": "rollback/production-before-consolidated-20261208-0ca1a2b",
+  "bundleVerification": "The bundle contains this ref:\nff17b71b34d53bc0faa533634ced40eed402f4bd refs/tags/rollback/production-before-consolidated-20261208-0ca1a2b\nThe bundle records a complete history.\nThe bundle uses this hash algorithm: sha1\n/Volumes/OutAt Mac Mini/Codex Data/worktrees/release-qualification/3dudes1Quest/.artifacts/production-rollback.bundle is okay\n",
+  "rollbackArtifacts": [
+    {
+      "file": ".artifacts/production-rollback.tar",
+      "bytes": 168806400,
+      "sha256": "8806b7f9a46d80f6d7c964827c1cbc69b8cdc46ca1c41840c2861df087752309"
+    },
+    {
+      "file": ".artifacts/production-rollback.bundle",
+      "bytes": 172811250,
+      "sha256": "f67cd65a15c7e0e3c3135c70b4a79d7e0c05075c061801f66f2dc5017a630829"
+    }
+  ],
+  "productionLiveFingerprints": [
+    {
+      "file": "index.html",
+      "sha256": "2d1e9a9ffbed48f7440ef3584d55959c2908c93822398effa25a6f46a2ddac6b",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "tahoe.html",
+      "sha256": "d3c11e83bf478682a8f7acab04db04cada44356eeaff95320a109656ab43b31f",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "alaska.html",
+      "sha256": "dbcdaeb6b0d267fd41751581a841421a1a08114767217b2bf02271b389f76a31",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "service-worker.js",
+      "sha256": "fd9cb95feb61162945d91e95ca4ac764ca96103962dcb42e320024b1bbc0f0a7",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "js/core/quest-release.js",
+      "sha256": "86e114cb74bb77b391152cbfe8c8b023426ab69f84c08644fda8067ccf6d88dd",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "js/app109.js",
+      "sha256": "a60122da004b689a37a17848e4b4489f77a76cd7510c2bf6ab1bb38bfe602b1b",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "js/tahoe253.js",
+      "sha256": "fb89dafee47d5e372613650abf2b88f41d343b8f7288d5881d9a66c6418f15fa",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "js/core/quest-adventure.js",
+      "sha256": "e7e4ab2a3e7df94b96ad46b926551e1fb228b7bb1d65fe67fd375c73de82a557",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "manifest.webmanifest",
+      "sha256": "e11583292e6386aa1089dbf3ef3f2dd5304469d2d3d85ff8094bb6e731b24003",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "VERSION.txt",
+      "sha256": "cc714f5e0224a78311f4835e9fbb88e69ba35f65e7dd5cb7d86cabb4a84bbd72",
+      "matchesProductionCommit": true
+    },
+    {
+      "file": "package.json",
+      "sha256": "8b2b6a76f68e85807b7d5e7bce69d1773f7ec834416cf14be9cc79acd8fde2db",
+      "matchesProductionCommit": true
+    }
+  ],
+  "notPubliclyServed": [
+    {
+      "file": "CNAME",
+      "status": 404,
+      "note": "GitHub Pages configuration; domain verified through Pages API and repository instead."
+    }
+  ],
+  "checkedUTC": "2026-12-08T17:15:51.286934+00:00"
+}

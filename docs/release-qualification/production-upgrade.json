@@ -1,0 +1,1132 @@
+{
+  "production": "0ca1a2bc79246a08e567dfc92f28052b611a2c81",
+  "approved": "871dfcd91d52793ff29fd08246201921aaa51a2a",
+  "method": "Byte-exact production source/worker on one origin, real production-format saves, real waiting-worker and pause/save/update handlers, injected quota failure, then candidate offline navigation and native movement. Simulation is frozen while comparing saved-state fixtures, then released for a separate native movement pass; no physical device claim.",
+  "cases": [
+    {
+      "active": "socal",
+      "survival": false,
+      "before": {
+        "release": {
+          "version": "3.4.1",
+          "cacheRevision": "build4-candidate-1"
+        },
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Quest",
+          "short_name": "1Quest",
+          "description": "A colorful platform adventure starring Will, Daniel, Caleb, Rigsby, and Zoey.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        }
+      },
+      "after": {
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1",
+          "3dudes1quest-3.4.1-visual-evolution-phase2-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Life: The Quest",
+          "short_name": "3Dudes1Life",
+          "description": "Three Dudes. Five Worlds. One Adventure. Southern California, Lake Tahoe and Alaska are playable; two future destinations await.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        },
+        "sentinel": "retain-me"
+      },
+      "expected": {
+        "socal": {
+          "card": true,
+          "cards": 1,
+          "score": 321
+        },
+        "tahoe": {
+          "checkpoint": 3360,
+          "memory": true,
+          "crystal": true,
+          "score": 789,
+          "nest": false,
+          "cores": [
+            1,
+            2,
+            2
+          ]
+        },
+        "alaska": {
+          "checkpoint": 2450,
+          "relay": 0,
+          "shard": true,
+          "score": 654
+        }
+      },
+      "team": null,
+      "audio": {
+        "music": true,
+        "sfx": true,
+        "musicVolume": 0.21,
+        "sfxVolume": 0.37,
+        "mute": true
+      },
+      "quotaBlocked": true,
+      "offlineWorlds": 3
+    },
+    {
+      "active": "tahoe",
+      "survival": false,
+      "before": {
+        "release": {
+          "version": "3.4.1",
+          "cacheRevision": "build4-candidate-1"
+        },
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Quest",
+          "short_name": "1Quest",
+          "description": "A colorful platform adventure starring Will, Daniel, Caleb, Rigsby, and Zoey.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        }
+      },
+      "after": {
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1",
+          "3dudes1quest-3.4.1-visual-evolution-phase2-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Life: The Quest",
+          "short_name": "3Dudes1Life",
+          "description": "Three Dudes. Five Worlds. One Adventure. Southern California, Lake Tahoe and Alaska are playable; two future destinations await.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        },
+        "sentinel": "retain-me"
+      },
+      "expected": {
+        "socal": {
+          "card": true,
+          "cards": 1,
+          "score": 321
+        },
+        "tahoe": {
+          "checkpoint": 3360,
+          "memory": true,
+          "crystal": true,
+          "score": 789,
+          "nest": false,
+          "cores": [
+            1,
+            2,
+            2
+          ]
+        },
+        "alaska": {
+          "checkpoint": 2450,
+          "relay": 0,
+          "shard": true,
+          "score": 654
+        }
+      },
+      "team": null,
+      "audio": {
+        "music": true,
+        "sfx": true,
+        "musicVolume": 0.21,
+        "sfxVolume": 0.37,
+        "mute": true
+      },
+      "quotaBlocked": true,
+      "offlineWorlds": 3
+    },
+    {
+      "active": "alaska",
+      "survival": false,
+      "before": {
+        "release": {
+          "version": "3.4.1",
+          "cacheRevision": "build4-candidate-1"
+        },
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Quest",
+          "short_name": "1Quest",
+          "description": "A colorful platform adventure starring Will, Daniel, Caleb, Rigsby, and Zoey.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        }
+      },
+      "after": {
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1",
+          "3dudes1quest-3.4.1-visual-evolution-phase2-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Life: The Quest",
+          "short_name": "3Dudes1Life",
+          "description": "Three Dudes. Five Worlds. One Adventure. Southern California, Lake Tahoe and Alaska are playable; two future destinations await.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        },
+        "sentinel": "retain-me"
+      },
+      "expected": {
+        "socal": {
+          "card": true,
+          "cards": 1,
+          "score": 321
+        },
+        "tahoe": {
+          "checkpoint": 3360,
+          "memory": true,
+          "crystal": true,
+          "score": 789,
+          "nest": false,
+          "cores": [
+            1,
+            2,
+            2
+          ]
+        },
+        "alaska": {
+          "checkpoint": 2450,
+          "relay": 0,
+          "shard": true,
+          "score": 654
+        }
+      },
+      "team": null,
+      "audio": {
+        "music": true,
+        "sfx": true,
+        "musicVolume": 0.21,
+        "sfxVolume": 0.37,
+        "mute": true
+      },
+      "quotaBlocked": true,
+      "offlineWorlds": 3
+    },
+    {
+      "active": "socal",
+      "survival": true,
+      "before": {
+        "release": {
+          "version": "3.4.1",
+          "cacheRevision": "build4-candidate-1"
+        },
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Quest",
+          "short_name": "1Quest",
+          "description": "A colorful platform adventure starring Will, Daniel, Caleb, Rigsby, and Zoey.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        }
+      },
+      "after": {
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1",
+          "3dudes1quest-3.4.1-visual-evolution-phase2-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Life: The Quest",
+          "short_name": "3Dudes1Life",
+          "description": "Three Dudes. Five Worlds. One Adventure. Southern California, Lake Tahoe and Alaska are playable; two future destinations await.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        },
+        "sentinel": "retain-me"
+      },
+      "expected": {
+        "socal": {
+          "card": true,
+          "cards": 1,
+          "score": 321
+        },
+        "tahoe": {
+          "checkpoint": 3360,
+          "memory": true,
+          "crystal": true,
+          "score": 789,
+          "nest": false,
+          "cores": [
+            1,
+            2,
+            2
+          ]
+        },
+        "alaska": {
+          "checkpoint": 2450,
+          "relay": 0,
+          "shard": true,
+          "score": 654
+        }
+      },
+      "team": {
+        "id": "mxeywfpo",
+        "hp": [
+          3,
+          0,
+          4
+        ],
+        "contributions": [
+          true,
+          false,
+          false
+        ],
+        "charge": 5
+      },
+      "audio": {
+        "music": true,
+        "sfx": true,
+        "musicVolume": 0.21,
+        "sfxVolume": 0.37,
+        "mute": true
+      },
+      "quotaBlocked": true,
+      "offlineWorlds": 3
+    },
+    {
+      "active": "tahoe",
+      "survival": true,
+      "before": {
+        "release": {
+          "version": "3.4.1",
+          "cacheRevision": "build4-candidate-1"
+        },
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Quest",
+          "short_name": "1Quest",
+          "description": "A colorful platform adventure starring Will, Daniel, Caleb, Rigsby, and Zoey.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        }
+      },
+      "after": {
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1",
+          "3dudes1quest-3.4.1-visual-evolution-phase2-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Life: The Quest",
+          "short_name": "3Dudes1Life",
+          "description": "Three Dudes. Five Worlds. One Adventure. Southern California, Lake Tahoe and Alaska are playable; two future destinations await.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        },
+        "sentinel": "retain-me"
+      },
+      "expected": {
+        "socal": {
+          "card": true,
+          "cards": 1,
+          "score": 321
+        },
+        "tahoe": {
+          "checkpoint": 3360,
+          "memory": true,
+          "crystal": true,
+          "score": 789,
+          "nest": false,
+          "cores": [
+            1,
+            2,
+            2
+          ]
+        },
+        "alaska": {
+          "checkpoint": 2450,
+          "relay": 0,
+          "shard": true,
+          "score": 654
+        }
+      },
+      "team": {
+        "id": "mxeywpcr",
+        "hp": [
+          3,
+          0,
+          4
+        ],
+        "contributions": [
+          true,
+          false,
+          false
+        ],
+        "charge": 5
+      },
+      "audio": {
+        "music": true,
+        "sfx": true,
+        "musicVolume": 0.21,
+        "sfxVolume": 0.37,
+        "mute": true
+      },
+      "quotaBlocked": true,
+      "offlineWorlds": 3
+    },
+    {
+      "active": "alaska",
+      "survival": true,
+      "before": {
+        "release": {
+          "version": "3.4.1",
+          "cacheRevision": "build4-candidate-1"
+        },
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Quest",
+          "short_name": "1Quest",
+          "description": "A colorful platform adventure starring Will, Daniel, Caleb, Rigsby, and Zoey.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        }
+      },
+      "after": {
+        "cacheNames": [
+          "3dudes1quest-3.4.1-build4-candidate-1",
+          "3dudes1quest-3.4.1-visual-evolution-phase2-1"
+        ],
+        "manifest": {
+          "name": "3Dudes1Life: The Quest",
+          "short_name": "3Dudes1Life",
+          "description": "Three Dudes. Five Worlds. One Adventure. Southern California, Lake Tahoe and Alaska are playable; two future destinations await.",
+          "id": "./",
+          "start_url": "./index.html?source=pwa",
+          "scope": "./",
+          "display": "fullscreen",
+          "orientation": "landscape",
+          "background_color": "#071321",
+          "theme_color": "#15102f",
+          "categories": [
+            "games",
+            "entertainment"
+          ],
+          "icons": [
+            {
+              "src": "icons/icon-192.png",
+              "sizes": "192x192",
+              "type": "image/png",
+              "purpose": "any maskable"
+            },
+            {
+              "src": "icons/icon-512.png",
+              "sizes": "512x512",
+              "type": "image/png",
+              "purpose": "any maskable"
+            }
+          ],
+          "shortcuts": [
+            {
+              "name": "Play Lake Tahoe",
+              "short_name": "Tahoe",
+              "url": "./tahoe.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            },
+            {
+              "name": "Play Alaska",
+              "short_name": "Alaska",
+              "url": "./alaska.html?source=shortcut",
+              "icons": [
+                {
+                  "src": "icons/icon-192.png",
+                  "sizes": "192x192"
+                }
+              ]
+            }
+          ],
+          "share_target": {
+            "action": "./index.html",
+            "method": "GET",
+            "params": {
+              "title": "title",
+              "text": "text",
+              "url": "url"
+            }
+          }
+        },
+        "sentinel": "retain-me"
+      },
+      "expected": {
+        "socal": {
+          "card": true,
+          "cards": 1,
+          "score": 321
+        },
+        "tahoe": {
+          "checkpoint": 3360,
+          "memory": true,
+          "crystal": true,
+          "score": 789,
+          "nest": false,
+          "cores": [
+            1,
+            2,
+            2
+          ]
+        },
+        "alaska": {
+          "checkpoint": 2450,
+          "relay": 0,
+          "shard": true,
+          "score": 654
+        }
+      },
+      "team": {
+        "id": "mxeywytl",
+        "hp": [
+          3,
+          0,
+          4
+        ],
+        "contributions": [
+          true,
+          false,
+          false
+        ],
+        "charge": 5
+      },
+      "audio": {
+        "music": true,
+        "sfx": true,
+        "musicVolume": 0.21,
+        "sfxVolume": 0.37,
+        "mute": true
+      },
+      "quotaBlocked": true,
+      "offlineWorlds": 3
+    }
+  ]
+}
