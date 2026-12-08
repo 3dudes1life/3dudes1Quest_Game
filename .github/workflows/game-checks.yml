@@ -11,12 +11,13 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: git fetch --no-tags --depth=1 origin 0ca1a2bc79246a08e567dfc92f28052b611a2c81 871dfcd91d52793ff29fd08246201921aaa51a2a
+      - run: git fetch --no-tags --depth=1 origin 0ca1a2bc79246a08e567dfc92f28052b611a2c81 871dfcd91d52793ff29fd08246201921aaa51a2a 8af6ba1625f0dd0c6687c34c173f2f610ab9eda6
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
       - run: npm install --ignore-scripts
       - run: npx playwright install --with-deps chromium
+      - run: node scripts/verify-release400.cjs
       - run: npm test
       - run: node --test tests/release-preview.test.cjs
       - run: node tests/production-upgrade.cjs
