@@ -14,7 +14,7 @@
   const boss={x:world.bossX,y:world.floor-168,w:130,h:168,hp:12,inv:0,timer:100,windup:0,attack:0,phase:1,shield:0};
   function makeEnemies(){return world.enemies.map((e,i)=>({...e,id:i,origin:e.x,y:e.type==='owl'?470:590,w:e.type==='owl'?46:50,h:e.type==='owl'?40:30,vy:0,ground:e.y||world.floor,alive:true,hp:e.type==='owl'?2:1,dir:i%2?1:-1,timer:100+i*17,windup:0,flash:0}))}
   s.enemies=makeEnemies();
-  function message(text){$('adventureMessage').textContent=text;clearTimeout(messageTimer);messageTimer=setTimeout(()=>$('adventureMessage').textContent='',3500)}
+  function message(text){$('adventureMessage').dataset.openingHint=String(text.startsWith('Restore the relays'));$('adventureMessage').textContent=text;clearTimeout(messageTimer);messageTimer=setTimeout(()=>$('adventureMessage').textContent='',3500)}
   function objective(){
    const pipe=s.encounters.pipeline;if(pipe.stage>0&&!pipe.complete){$('objectiveTitle').textContent=pipe.stage===1?'PIPELINE MELTDOWN · '+valves.filter(v=>v.hp>0).length+' valves left':pipe.stage===2?'GLACIER BREAKING · climb the blue ice':'RISING RIVER · reach high ground →';$('objectiveText').textContent='Use any power on red valves. Follow the blue ice ledges; completed valves survive death and reload.';return;}
    const left=s.relays.filter(r=>r.hp>0).length;
@@ -62,7 +62,7 @@
    }
   }
   function drawPipeline(){const p=s.encounters.pipeline;if(player.x<2400||player.x>6200)return;
-   ctx.fillStyle='#252d37';ctx.fillRect(3320,520,1080,32);ctx.fillStyle='#91adba';ctx.fillRect(3320,520,1080,6);for(let x=3340;x<4400;x+=100){ctx.fillStyle='#536a77';ctx.fillRect(x,520,12,100)}
+   QuestMaterials.slab(ctx,3320,520,1080,32,'steel');for(let x=3340;x<4400;x+=100){ctx.fillStyle='#536a77';ctx.fillRect(x,520,12,100)}
    for(const v of valves){ctx.fillStyle=v.hp?'#b82b58':'#2ca878';ctx.fillRect(v.x,v.y,v.w,v.h);ctx.strokeStyle='#ffe7a7';ctx.lineWidth=6;ctx.strokeRect(v.x+10,v.y+12,40,40);label(v.hp?'VALVE '+v.hp+'/2':'SEALED',v.x+30,v.y-16,16,v.hp?'#ffdda0':'#96ffc0');}
    if(p.stage===1){ctx.fillStyle='#171c30';for(let i=0;i<8;i++)ctx.fillRect(3580+i*4,552+(s.tick+i*11)%68,8,18);label('OIL LEAK · SHUTOFF VALVES →',3890,470,21,'#ffe3a0');}
    if(p.stage===2)label('GLACIER BREAKING · GET ON THE BLUE LEDGES!',s.camera+640,170,22,'#ffe3a0');
@@ -159,7 +159,7 @@
   function draw(time){
    ctx.clearRect(0,0,1280,720);ctx.drawImage(backdrop,-Math.round(s.camera*.14)%1280,0);ctx.drawImage(backdrop,1280-Math.round(s.camera*.14)%1280,0);
    QuestMasterArt.background(ctx,s.bossDefeated?5:s.encounters.pipeline.complete&&player.x<6200?5:s.encounters.pipeline.stage>=2&&!s.encounters.pipeline.complete?3:s.encounters.pipeline.stage===1?2:player.x<2400?0:player.x<6200?1:4,s.camera,1280,720);
-   if(s.bossDefeated||player.x>5800){for(let i=0;i<6;i++){ctx.globalAlpha=s.bossDefeated?.65:.28;ctx.fillStyle=(s.bossDefeated?['#ff5fa2','#ffae50','#ffe66d','#54e7b2','#76d3de','#977bde']:['#54e7b2','#76d3de','#977bde'])[s.bossDefeated?i:i%3];for(let x=0;x<1280;x+=12)ctx.fillRect(x,80+i*16+Math.round(Math.sin(x*.007+time*.0004+i)*25),12,12)}ctx.globalAlpha=1}
+   QuestMaterials.aurora(ctx,time,s.bossDefeated,s.bossDefeated||player.x>5800);
    ctx.save();ctx.translate(-Math.round(s.camera),0);
    QuestMasterArt.prop(ctx,6,4620,620,160);QuestMasterArt.prop(ctx,6,5410,620,185);
    // Distinct landmarks sit behind the collision surfaces and actors.
@@ -168,9 +168,9 @@
    ctx.strokeStyle='#4e86a5';ctx.lineWidth=5;for(let i=0;i<5;i++){ctx.beginPath();ctx.moveTo(4560+i*120,420);ctx.lineTo(4500+i*120,520);ctx.lineTo(4570+i*120,595);ctx.stroke()}
    if(s.camera<600){ctx.fillStyle='#294252';ctx.fillRect(90,420,330,200);ctx.fillStyle='#8f6c65';ctx.fillRect(100,430,310,184);for(let y=440;y<605;y+=23){ctx.fillStyle='#5a4c52';ctx.fillRect(100,y,310,3)}ctx.fillStyle='#152d46';ctx.beginPath();ctx.moveTo(70,425);ctx.lineTo(255,325);ctx.lineTo(440,425);ctx.fill();ctx.fillStyle='#f1f6eb';ctx.beginPath();ctx.moveTo(85,411);ctx.lineTo(255,325);ctx.lineTo(425,411);ctx.lineTo(410,407);ctx.lineTo(255,347);ctx.lineTo(99,420);ctx.fill();ctx.fillStyle='#243b4e';ctx.fillRect(215,492,70,128);ctx.fillStyle='#fff0b3';ctx.fillRect(126,469,58,55);ctx.fillRect(320,469,58,55);ctx.fillStyle='#407084';ctx.fillRect(152,469,5,55);ctx.fillRect(126,493,58,5);ctx.fillRect(346,469,5,55);ctx.fillRect(320,493,58,5);label('TRAIL STATION',255,457,18,'#fff2c5')}
    for(let i=Math.floor(s.camera/160);i<Math.ceil((s.camera+1280)/160);i++)if(i*160+40<80||i*160+40>450)tree(i*160+40,620);
-   ctx.fillStyle='#476479';ctx.fillRect(s.camera,world.floor,1280,100);ctx.fillStyle='#b8d6e1';ctx.fillRect(s.camera,world.floor,1280,16);ctx.fillStyle='#f0f8ff';ctx.fillRect(s.camera,world.floor,1280,6);
-   for(const r of world.ice){ctx.fillStyle='#49abc6';ctx.fillRect(r.x,world.floor,r.w,35);ctx.fillStyle='#164961';for(let x=r.x+12;x<r.x+r.w;x+=38){ctx.fillRect(x,world.floor+5,20,3);ctx.fillRect(x+15,world.floor+8,3,10)}label('THIN ICE',r.x+r.w/2,world.floor-12,18,'#ffe887')}
-   for(const p of routePlatforms){ctx.fillStyle='#243e5d';ctx.fillRect(p.x-2,p.y,p.w+4,24);ctx.fillStyle='#7ec4d2';ctx.fillRect(p.x,p.y+4,p.w,14);ctx.fillStyle='#effbff';ctx.fillRect(p.x,p.y,p.w,6);ctx.fillStyle='#437f9e';for(let x=p.x+18;x<p.x+p.w;x+=32)ctx.fillRect(x,p.y+12,12,3)}
+   QuestMaterials.districtGround(ctx,Math.floor(s.camera/64)*64,world.floor,1408,100,'snow');
+   for(const r of world.ice){if(r.x+r.w<s.camera-100||r.x>s.camera+1380)continue;QuestMaterials.thinIce(ctx,r.x,world.floor,r.w,35);label('THIN ICE',r.x+r.w/2,world.floor-12,18,'#ffe887')}
+   for(const p of routePlatforms){if(p.x+p.w<s.camera-100||p.x>s.camera+1380)continue;QuestMaterials.slab(ctx,p.x,p.y,p.w,24,'ice')}
    for(const cp of world.checkpoints){ctx.fillStyle='#223d51';ctx.fillRect(cp.x,460,8,160);ctx.fillStyle=s.checkpoint>=cp.x?'#7cffc6':'#ffd384';ctx.fillRect(cp.x+8,466,64,35);label(cp.name,cp.x+40,450)}
    const section=world.sections.findLast(z=>player.x>=z.x);label(section.name,s.camera+640,45,24,'#d1f4ff');
    drawPipeline();
@@ -189,7 +189,7 @@
     if(boss.shield){ctx.strokeStyle='#b3f6ff';ctx.lineWidth=7;ctx.strokeRect(x-12,y-20,154,195);label('ICE SHIELD '+boss.shield,x+65,y-42,20,'#ccf9ff')}
     ctx.restore();if(boss.windup){label(boss.phase===1?'SNOWBALLS + SALMON!':'BLIZZARD + ICICLES!',boss.x+60,boss.y-25,21,'#ffe887');if(boss.phase>=2)for(const x of boss.markers||[]){ctx.fillStyle='#ffe66d';ctx.fillRect(x,110,18,8);label('↓',x+9,95,24,'#ffe66d')}}
    }
-   for(const ice of s.icePatches){ctx.fillStyle='#78dae9';ctx.fillRect(ice.x,ice.y,ice.w,ice.h);ctx.fillStyle='#eefaff';ctx.fillRect(ice.x,ice.y,ice.w,3)}
+   for(const ice of s.icePatches)QuestMaterials.thinIce(ctx,ice.x,ice.y,ice.w,ice.h);
    QuestCore.drawPositiveFields(ctx,s.fields,time);QuestCore.drawHeroShots(ctx,s.shots,time);QuestCore.drawCookieBombs(ctx,s.cookies,time);
    for(const q of s.hostile){ctx.fillStyle='#152e53';ctx.fillRect(q.x-3,q.y-3,q.w+6,q.h+6);ctx.fillStyle=q.wave?'#8ae7fa':'#f1faff';ctx.fillRect(q.x,q.y,q.w,q.h);ctx.fillStyle='#70bfdc';ctx.fillRect(q.x+4,q.y+q.h-6,q.w-8,4)}
    for(const p of s.particles){ctx.globalAlpha=p.life/25;ctx.fillStyle=p.color;ctx.fillRect(p.x,p.y,4,4)}ctx.globalAlpha=1;

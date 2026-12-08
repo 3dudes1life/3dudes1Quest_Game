@@ -11,9 +11,9 @@
   {at:40,title:'06 · FIVE WORLDS. ONE FAMILY.',music:'storyQuest',beats:[[40,'Rigsby and Zoey joined the quest. Did someone pack the cookies?'],[44,'Southern California → Tahoe → Alaska → Hawaii → Costa Rica. Their retirement dream, together.']]},
   {at:49,title:'07 · WELCOME HOME',music:'storyQuest',beats:[[49,'Southern California. Home Base. Three dudes. One life. One quest. Let’s go!']]}
  ];
- const dialog=document.createElement('dialog');dialog.id='originStory';dialog.setAttribute('aria-label','Our Story — Three dudes. One life. One quest.');
+ const dialog=document.createElement('dialog');dialog.id='originStory';dialog.setAttribute('aria-label','3Dudes1Life: The Quest — Our Story');
  dialog.innerHTML='<div class="storyStage"><canvas id="storyCanvas" width="640" height="360" aria-hidden="true"></canvas><h2 class="storyScene"></h2><p id="storyCaption" class="storyCaption" aria-live="polite" aria-atomic="true"></p><div id="storyNotice" role="status" hidden>Story paused. Resume when you’re ready.</div></div><div id="storyProgress" role="progressbar" aria-label="Story progress" aria-valuemin="0" aria-valuemax="55"><span></span></div><div class="storyControls"><button id="storyPause" type="button">Pause story</button><button id="storyMute" type="button">Mute sound</button><span class="storyTime" aria-hidden="true"></span><button id="storySkip" type="button">Skip Intro</button></div>';
- document.body.append(dialog);
+ document.body.append(dialog);const brand=document.createElement('span');brand.className='storyBrand';brand.textContent='3Dudes1Life: The Quest';dialog.querySelector('.storyControls').append(brand);
  const canvas=dialog.querySelector('canvas'),ctx=canvas.getContext('2d'),caption=dialog.querySelector('.storyCaption'),heading=dialog.querySelector('h2'),pauseButton=dialog.querySelector('#storyPause'),muteButton=dialog.querySelector('#storyMute'),notice=dialog.querySelector('#storyNotice');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)'),colors=['#f151b6','#ffb25d','#f9df7a','#67dfae','#58cdf2','#a691ed'];
  let images={};let scenery,sceneryPromise,preparing=false,sceneryUnavailable=false;let renderedCast=[],renderLayers=[]; // Reuse the game's decoded strips instead of allocating another cast.

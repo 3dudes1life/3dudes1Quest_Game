@@ -1,0 +1,33 @@
+{
+  "baseline": "913298cfb774b25b11efe871b89f0d45b0f90879",
+  "approvedAssets": 176,
+  "allApprovedAssetHashesMatch": true,
+  "ownerGuardScriptsChecked": 5,
+  "ownerGuardScriptsUnchanged": true,
+  "pwaIdentityKeysUnchanged": [
+    "id",
+    "start_url",
+    "scope",
+    "icons",
+    "shortcuts",
+    "share_target"
+  ],
+  "unchangedCoreFiles": [
+    "CNAME",
+    "package.json",
+    "VERSION.txt",
+    "js/core/quest-runtime.js",
+    "js/core/quest-core.js",
+    "js/core/quest-audio.js",
+    "js/core/quest-score.js",
+    "js/core/quest-journey.js",
+    "js/core/quest-interface.js",
+    "js/core/quest-queen-showcase.js",
+    "js/world-alaska.js"
+  ],
+  "storyTimingTextDrawingAndMusicUnchanged": true,
+  "allOriginalAssetAudioFilesUnchanged": 174,
+  "domain": "3dudes1quest.com",
+  "origin": "https://github.com/3dudes1life/3dudes1Quest_Game.git",
+  "runtimeReview": "Rendering and DOM/layout/brand changes only. No camera, collision, movement, combat value, save schema or progression changes; native regression tests remain required."
+}
