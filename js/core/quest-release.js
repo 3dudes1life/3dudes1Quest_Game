@@ -1,6 +1,6 @@
 // Authoritative release metadata. VERSION.txt and package.json are checked mirrors.
 (() => {
-  const release = Object.freeze({version: '3.4.1', cacheRevision: 'brand-bloom-polish-1'});
+  const release = Object.freeze({version: '3.4.1', cacheRevision: 'visual-evolution-1992-1'});
   (typeof window !== 'undefined' ? window : self).QuestRelease = release;
   if (typeof document !== 'undefined') document.addEventListener('DOMContentLoaded', () => {
     // A shared owner credit belongs to menus, endings and story controls, never the playfield.

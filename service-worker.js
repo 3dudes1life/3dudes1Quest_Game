@@ -2,6 +2,7 @@ importScripts('./js/core/quest-release.js');
 const VERSION=self.QuestRelease.version;
 const CACHE=`3dudes1quest-${VERSION}-${self.QuestRelease.cacheRevision}`;
 const CORE=[
+  "./js/core/quest-materials.js",
   "./js/core/quest-queen-showcase.js",
   "./css/queen-showcase.css",
   "./js/core/quest-interface.js",
