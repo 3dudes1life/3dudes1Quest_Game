@@ -48,6 +48,7 @@ jobs:
             test-results/hour-polish
             test-results/brand-bloom
             test-results/visual-evolution-1992
+            test-results/evolution-phase2
 
   queen-normal-route:
     runs-on: ubuntu-24.04

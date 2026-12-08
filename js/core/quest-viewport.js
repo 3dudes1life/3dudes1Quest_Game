@@ -95,16 +95,18 @@
     const width = Math.max(1, w - safe[1] - safe[3]), height = Math.max(1, h - safe[0] - safe[2]);
     // Narrow landscapes can wrap a boss warning onto a second line. Reserve it
     // before sizing the world and controls, without observing per-frame HUD mutations.
-    const top = (touch ? (portrait ? 118 : 76) : 64) + (window.QuestSurvival?.enabled() ? (width < 650 ? 64 : 36) : 0) + (touch && !portrait && width < 800 ? 16 : 0);
+    const dense=touch&&!portrait&&height<=300&&width>=680;
+    root.classList.toggle('quest-dense',dense);
+    const top = dense ? (window.QuestSurvival?.enabled()?76:54) : (touch ? (portrait ? 118 : 76) : 64) + (window.QuestSurvival?.enabled() ? (width < 650 ? 64 : 36) : 0) + (touch && !portrait && width < 800 ? 16 : 0);
     const rails = touch && !portrait;
     const actionRows=rails&&height<top+154?2:3;
     root.classList.toggle('quest-short-controls',rails&&actionRows===2);
     const button = Math.min({small:48,standard:58,large:70}[preferences.size], Math.max(44, (width - 48) / 5), rails?Math.max(44,(height-top-22)/actionRows):70);
     const horizontalRoom=rails?32:Math.max(0,(width-button*5-48)/2);
     const moveX=Math.min(preferences.moveX,horizontalRoom),actionX=Math.min(preferences.actionX,horizontalRoom);
-    const moveY=Math.min(preferences.moveY,Math.max(0,height-top-button-12));
+    const moveY=Math.min(preferences.moveY,Math.max(0,height-top-button-(dense?76:12)));
     const actionY=Math.min(preferences.actionY,Math.max(0,height-top-(rails?button*actionRows+16:button+6)-6));
-    const bottom = rails ? 26 : button + 18;
+    const bottom = rails ? (dense?4:26) : button + 18;
     const rail = rails ? button * 2 + 18 + Math.max(moveX,actionX) : 0;
     const scale = Math.max(.01, Math.min(Math.max(1, width - rail * 2) / 1280, Math.max(1, height - top - bottom) / 720));
     const values = {

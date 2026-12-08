@@ -7,3 +7,69 @@
 .quest-layout .bootLogo{width:min(480px,80vw);margin:16px auto!important}
 .questOwnership{font-family:ui-monospace,monospace}.storyBrand{color:#a6e0e4;font:700 11px/1.3 ui-monospace,monospace;white-space:nowrap}
 @media(max-height:450px){.quest-layout #titleScreen .questGameTitle{width:245px}.quest-layout .questTagline{font-size:11px;margin:3px 0 6px}.quest-layout .bootLogo{width:240px}.storyBrand{display:none}}
+
+/* Only the opening tip moves; live hazard messages and full objectives are retained. */
+.quest-layout.quest-rails [data-world=alaska] #adventureMessage[data-opening-hint=true]{left:8px;top:calc(var(--world-y) + 4px);max-width:calc(var(--world-x) - 20px);font:11px/1.35 ui-monospace,monospace;padding:4px;background:#152538}
+
+/* Short-landscape prototype: two compact information rows; keep44px touch targets. */
+.quest-layout.quest-dense #photoBtn{display:none} /* Photo remains in Adventure Menu. */
+.quest-layout.quest-dense :is(#hud,#tahoeHud){top:3px;right:112px;height:24px;gap:2px}
+.quest-layout.quest-dense :is(#hud .chip,.tahoeChip){font-size:10px;height:22px;min-height:22px;padding:1px 4px;gap:2px}
+.quest-layout.quest-dense :is(#objectiveCard,#objective){top:28px;width:calc((var(--view-w) - 120px)*.55);height:22px;padding:2px 4px}
+.quest-layout.quest-dense :is(#objectiveCard strong,#objective strong){font:700 10px/18px ui-monospace,monospace;white-space:nowrap}
+.quest-layout.quest-dense :is(#bossHud,#bossPhase){top:28px;right:112px;width:calc((var(--view-w) - 120px)*.45 - 8px);height:22px;padding:1px 4px;font-size:10px}
+.quest-layout.quest-dense #bossHud #bossPhase{position:static;width:auto;height:auto;padding:0}
+.quest-layout.quest-dense #bossHud :is(small,b){font-size:10px;line-height:18px}
+.quest-layout.quest-dense #survivalHud{top:2px;left:8px;right:auto;width:326px;height:44px;gap:2px;box-sizing:border-box;flex-wrap:nowrap}
+.quest-layout.quest-dense .survivor{min-width:0;gap:1px}.quest-layout.quest-dense .survivor img{width:22px;height:22px}
+.quest-layout.quest-dense .survivor span{font-size:0}.quest-layout.quest-dense .survivor::after{content:attr(data-health) '/4';font:700 11px/1 ui-monospace,monospace;white-space:nowrap}
+.quest-layout.quest-dense .survivor[data-contributed=true]::after{content:attr(data-health) '/4 ✓'}.quest-layout.quest-dense .survivor[data-out=true]::after{content:'OUT'}
+.quest-layout.quest-dense #teamPower{min-width:120px;width:120px;max-width:120px;min-height:44px;height:44px;font:700 10px/10px ui-monospace,monospace;padding:2px;overflow-wrap:normal}
+.quest-layout.quest-dense.survival :is(#hud,#tahoeHud){left:342px;top:2px;height:44px;align-content:center}
+.quest-layout.quest-dense.survival :is(#objectiveCard,#objective,#bossHud,#bossPhase){top:50px}
+.quest-layout.quest-dense #bossHud #bossPhase{top:auto}
+.quest-layout.quest-dense #triangleUltimateBtn,.quest-layout.quest-dense.queen-showcase-active.quest-rails #triangleUltimateBtn{position:absolute;top:58px!important;bottom:auto!important;left:8px;right:auto;width:124px;height:44px;min-height:44px;transform:none}
+.quest-layout.quest-dense.survival #triangleUltimateBtn{top:80px!important}
+.quest-layout.quest-dense[data-control-hand=left] #triangleUltimateBtn{left:auto;right:8px}
+
+/* Secondary live notices retain their full accessible/menu copy instead of covering the short playfield. */
+.quest-layout.quest-dense #survivalStatus{width:1px;height:1px;max-width:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
+.quest-layout.quest-dense .cinematicZoneCard{visibility:hidden}
+.quest-layout.quest-dense #powerCharge{--power-readout-width:min(100px,calc(var(--world-x) - var(--control-size) - 32px));width:var(--power-readout-width);left:calc(var(--world-x) + var(--world-w) + 12px);top:calc(var(--world-y) + 4px);bottom:auto;transform:none;font-size:10px}
+.quest-layout.quest-dense[data-control-hand=left] #powerCharge{left:calc(var(--world-x) - var(--power-readout-width) - 12px)}
+.quest-layout.quest-rails[data-control-hand=left] [data-world=alaska] #adventureMessage[data-opening-hint=true]{left:auto;right:8px}
+
+.quest-layout.quest-dense.queen-showcase-active.quest-rails[data-control-hand=left] #triangleUltimateBtn{left:auto;right:8px}
+
+/* Keep the identity and approved crew side by side on wide screens; secondary help still scrolls. */
+@media(min-width:680px){
+.quest-layout #titleScreen .titleMenuCard{display:grid;grid-template-columns:minmax(250px,.95fr) minmax(300px,1.05fr);column-gap:16px;align-items:start}
+.quest-layout .titleMenuCard>.eyebrow{grid-column:1;grid-row:1;font-size:11px;letter-spacing:1px}
+.quest-layout .titleMenuCard>.releaseBadge{grid-column:1;grid-row:2;justify-self:center;font-size:10px}
+.quest-layout #titleScreen .questGameTitle{grid-column:1;grid-row:3;width:min(330px,100%)}
+.quest-layout .titleMenuCard>.questTagline{grid-column:1;grid-row:4;align-self:start;margin:4px 0!important;font-size:11px}
+.quest-layout .titleMenuCard>h2{grid-column:1;grid-row:4;margin-top:34px!important;font-size:18px}
+.quest-layout .titleMenuCard>p:not(.questTagline):not(.firstQuestTip){grid-column:1;grid-row:4;margin-top:70px!important;font-size:12px;line-height:1.4}
+.quest-layout .titleMenuCard>.startingDudePicker{grid-column:2;grid-row:1/4;margin:0!important}
+.quest-layout .titleMenuCard>.survivalMenu{grid-column:2;grid-row:4;margin:4px 0;padding:6px}
+.quest-layout .titleMenuCard>.survivalMenu p{font-size:11px!important;line-height:1.3!important}
+.quest-layout .titleMenuCard>.survivalMenu button{font-size:11px;padding:4px;margin:3px;min-height:44px}
+.quest-layout .titleMenuCard>#startBtn{grid-column:2;grid-row:5;margin:4px 0;min-height:44px}
+.quest-layout .titleMenuCard>#continueBtn{grid-column:2;grid-row:6;margin:4px 0;min-height:44px}
+.quest-layout .titleMenuCard>#saveStatus{grid-column:2;grid-row:7}
+.quest-layout .titleMenuCard>#helpBtn{grid-column:1;grid-row:5}.quest-layout .titleMenuCard>#ourStoryBtn{grid-column:1;grid-row:6}
+.quest-layout .titleMenuCard>.tahoePreviewLaunch{grid-column:1;grid-row:7}
+.quest-layout .titleMenuCard>.firstQuestTip,.quest-layout .titleMenuCard>.questOwnership,.quest-layout .titleMenuCard>small{grid-column:1/-1}
+}
+
+/* Restore the approved character portraits that the older8-bit skin suppressed. */
+.quest-layout #titleScreen .dudeSelectCard{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.quest-layout #titleScreen .dudePortraitWrap{display:block;width:58px;height:70px;flex-shrink:0}
+.quest-layout #titleScreen .dudeSelectCopy{text-align:center}
+@media(max-height:450px){
+.quest-layout #titleScreen .dudePortraitWrap{width:36px;height:44px}
+.quest-layout #titleScreen .dudeSelectCard{min-height:72px!important;padding:4px;gap:2px}
+.quest-layout #titleScreen .dudeSelectCopy small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.quest-layout #titleScreen .dudeSelectCopy b{font-size:12px}
+.quest-layout #titleScreen .selectedDudeSummary{font-size:10px;line-height:1.3}
+}
