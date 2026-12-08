@@ -28,9 +28,9 @@
 .quest-layout.quest-dense.survival :is(#hud,#tahoeHud){left:342px;top:2px;height:44px;align-content:center}
 .quest-layout.quest-dense.survival :is(#objectiveCard,#objective,#bossHud,#bossPhase){top:50px}
 .quest-layout.quest-dense #bossHud #bossPhase{top:auto}
-.quest-layout.quest-dense #triangleUltimateBtn,.quest-layout.quest-dense.queen-showcase-active.quest-rails #triangleUltimateBtn{position:absolute;top:58px!important;bottom:auto!important;left:8px;right:auto;width:124px;height:44px;min-height:44px;transform:none}
-.quest-layout.quest-dense.survival #triangleUltimateBtn{top:80px!important}
-.quest-layout.quest-dense[data-control-hand=left] #triangleUltimateBtn{left:auto;right:8px}
+.quest-layout.quest-dense #triangleUltimateBtn,.quest-layout.quest-dense.queen-showcase-active.quest-rails #triangleUltimateBtn{position:fixed;top:calc(var(--view-y) + 58px)!important;bottom:auto!important;left:calc(var(--view-x) + 8px);right:auto;width:124px;height:44px;min-height:44px;transform:none}
+.quest-layout.quest-dense.survival #triangleUltimateBtn{top:calc(var(--view-y) + 80px)!important}
+.quest-layout.quest-dense[data-control-hand=left] #triangleUltimateBtn{left:auto;right:calc(100vw - var(--view-x) - var(--view-w) + 8px)}
 
 /* Secondary live notices retain their full accessible/menu copy instead of covering the short playfield. */
 .quest-layout.quest-dense #survivalStatus{width:1px;height:1px;max-width:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
@@ -39,7 +39,7 @@
 .quest-layout.quest-dense[data-control-hand=left] #powerCharge{left:calc(var(--world-x) - var(--power-readout-width) - 12px)}
 .quest-layout.quest-rails[data-control-hand=left] [data-world=alaska] #adventureMessage[data-opening-hint=true]{left:auto;right:8px}
 
-.quest-layout.quest-dense.queen-showcase-active.quest-rails[data-control-hand=left] #triangleUltimateBtn{left:auto;right:8px}
+.quest-layout.quest-dense.queen-showcase-active.quest-rails[data-control-hand=left] #triangleUltimateBtn{left:auto;right:calc(100vw - var(--view-x) - var(--view-w) + 8px)}
 
 /* Keep the identity and approved crew side by side on wide screens; secondary help still scrolls. */
 @media(min-width:680px){
@@ -73,3 +73,18 @@
 .quest-layout #titleScreen .dudeSelectCopy b{font-size:12px}
 .quest-layout #titleScreen .selectedDudeSummary{font-size:10px;line-height:1.3}
 }
+
+/* Queen contribution labels share the reserved two-row roster cells. */
+.quest-layout.quest-dense.queen-showcase-active .survivor{grid-template-columns:22px auto;padding-left:1px;column-gap:1px}
+.quest-layout.quest-dense.queen-showcase-active .survivor::before{display:none}
+.quest-layout.quest-dense.queen-showcase-active .survivor::after{grid-column:2;grid-row:1}
+.quest-layout.quest-dense.queen-showcase-active .queenContribution{font:700 9px/10px ui-monospace,monospace}
+
+.quest-layout.quest-dense.queen-showcase-active #survivalHud{width:350px}
+.quest-layout.quest-dense.queen-showcase-active.survival #hud{left:366px}
+
+/* Outer shells must never scroll when WebKit reveals a focused menu control.
+   Actual menu/dialog content keeps its own existing overflow:auto scroller. */
+.quest-layout #app,.quest-layout #tahoeApp,.quest-layout #gameScreen{overflow:clip}
+
+.quest-layout.queen-showcase-active.quest-rails:not(.quest-dense) #triangleUltimateBtn{bottom:calc(100vh - var(--view-y) - var(--view-h) + var(--control-size) + 22px - var(--move-shift-y,0px))}

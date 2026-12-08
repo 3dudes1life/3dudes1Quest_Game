@@ -8,7 +8,7 @@
     async function prepare(){
       start.disabled=resume.disabled=enter.disabled=true;status.textContent='LOADING YOUR ADVENTURE…';fill.style.width='35%';
       const report=await QuestCore.preloadCastImages(window.__questGame.images);
-      try{await QuestMasterArt.ready}catch(error){report.ready=false;console.warn(error.message)}
+      try{await QuestMasterArt.ready;await Promise.all([...document.querySelectorAll('.questGameTitle img,.bootLogo img')].map(im=>im.decode()))}catch(error){report.ready=false;console.warn(error.message)}
       if(report.ready){
         fill.style.width='100%';status.textContent='ADVENTURE READY';start.disabled=resume.disabled=false;document.getElementById('ourStoryBtn').disabled=false;
         boot.classList.add('isHidden');boot.style.pointerEvents='none';setTimeout(()=>boot.style.display='none',550);
