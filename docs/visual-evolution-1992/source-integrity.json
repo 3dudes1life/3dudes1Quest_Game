@@ -1,0 +1,13 @@
+{
+  "baseline": "cb079662251bd655face82f51f6ad7962e8bf740",
+  "socalAllNonRenderMethodsByteIdentical": true,
+  "socalOnlyMethodsChanged": [
+    "drawWorld",
+    "drawGround",
+    "drawLosAngeles"
+  ],
+  "tahoeAllCodeOutsideDrawByteIdentical": true,
+  "alaskaUnchanged": true,
+  "geometryAndSaveDefinitionsUnchanged": true,
+  "method": "Byte comparison after removing existing render-method spans; all immutable source boundaries match, including constructors/platform definitions and all simulation/save code."
+}

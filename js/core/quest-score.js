@@ -40,6 +40,14 @@
   // [wave, start Hz, end Hz, duration seconds, delay seconds, amplitude]
   const tone=(wave,from,to,duration,delay=0,amp=.15)=>[wave,from,to,duration,delay,amp];
   const effects = {
+    queenIntro:[tone('pulse',147,147,.10,0,.07),tone('triangle',196,196,.10,.11,.07),tone('pulse',294,294,.16,.22,.06)],
+    queenWave:[tone('pulse',784,1175,.065,0,.06),tone('triangle',1175,784,.06,.06,.05)],
+    queenHeart:[tone('triangle',659,988,.09,0,.06),tone('pulse',1318,988,.07,.08,.04)],
+    queenCookie:[tone('noise',600,160,.055,0,.05),tone('triangle',392,784,.08,.05,.06)],
+    queenReady:[tone('triangle',523,523,.07,0,.06),tone('triangle',659,659,.07,.08,.06),tone('pulse',784,1046,.12,.16,.05)],
+    queenSolo:[tone('pulse',523,1046,.18,0,.06),tone('triangle',784,1046,.16,.08,.06)],
+    queenDuo:[tone('triangle',523,784,.12,0,.06),tone('pulse',659,988,.14,.12,.06)],
+    queenVictory:[tone('triangle',523,523,.09,0,.07),tone('triangle',659,659,.09,.10,.07),tone('pulse',784,784,.09,.20,.06),tone('triangle',1046,1046,.22,.30,.06)],
     throuple:[tone('pulse',262,1048,.20,0,.08),tone('triangle',659,1318,.24,.08,.08),tone('square',784,1568,.18,.20,.06)],
     salmon:[tone('triangle',160,400,.09,0,.09),tone('noise',900,300,.06,.06,.05)],
     ice:[tone('noise',2200,700,.07,0,.06),tone('triangle',1200,600,.08,0,.06)],

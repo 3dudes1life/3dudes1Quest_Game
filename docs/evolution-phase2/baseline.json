@@ -1,0 +1,86 @@
+{
+  "baseline": "913298cfb774b25b11efe871b89f0d45b0f90879",
+  "draftStack": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "ownerAuthorization": "Phase1 approved for continued development only; no merge/deploy",
+  "account": "williamzakrajshek",
+  "ownerModifications": {
+    "/Volumes/OutAt Mac Mini/Development & Production/ChatGPT Projects/3dudes1Quest/scripts/measure-master-art.cjs": "e45cf19e9b1daf20fa9c2dcd32c14307af79b577da48fb4571a44ea765655bd3",
+    "/Volumes/OutAt Mac Mini/Development & Production/ChatGPT Projects/3dudes1Quest/scripts/measure-build4.cjs": "3b152d179d69318bd407ad26482d605783b97ff03181edf6cff07d0812131604",
+    "/Volumes/OutAt Mac Mini/Development & Production/ChatGPT Projects/3dudes1Quest/scripts/measure-survival.cjs": "21313bda50b8969382c59f01eeef1246206ae341c5d291ea05e5549bb3fd6c3c",
+    "/Volumes/OutAt Mac Mini/Development & Production/ChatGPT Projects/3dudes1Quest/scripts/measure-gameplay-polish.cjs": "8c7699a55e70660f19a8e798a23d031d69243452c3c205b12ca46920efde8de3",
+    "/Volumes/OutAt Mac Mini/Development & Production/ChatGPT Projects/3dudes1Quest/scripts/serve-comparison45.cjs": "3840267492e1e0d419184f883b3f1b8a3b37d395c947bd17b1c337bee425d27f"
+  },
+  "preservedManifest": {
+    "name": "3Dudes1Quest",
+    "short_name": "1Quest",
+    "description": "A colorful platform adventure starring Will, Daniel, Caleb, Rigsby, and Zoey.",
+    "id": "./",
+    "start_url": "./index.html?source=pwa",
+    "scope": "./",
+    "display": "fullscreen",
+    "orientation": "landscape",
+    "background_color": "#071321",
+    "theme_color": "#15102f",
+    "categories": [
+      "games",
+      "entertainment"
+    ],
+    "icons": [
+      {
+        "src": "icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any maskable"
+      },
+      {
+        "src": "icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ],
+    "shortcuts": [
+      {
+        "name": "Play Lake Tahoe",
+        "short_name": "Tahoe",
+        "url": "./tahoe.html?source=shortcut",
+        "icons": [
+          {
+            "src": "icons/icon-192.png",
+            "sizes": "192x192"
+          }
+        ]
+      },
+      {
+        "name": "Play Alaska",
+        "short_name": "Alaska",
+        "url": "./alaska.html?source=shortcut",
+        "icons": [
+          {
+            "src": "icons/icon-192.png",
+            "sizes": "192x192"
+          }
+        ]
+      }
+    ],
+    "share_target": {
+      "action": "./index.html",
+      "method": "GET",
+      "params": {
+        "title": "title",
+        "text": "text",
+        "url": "url"
+      }
+    }
+  },
+  "sourceRoots": {
+    "baseline": "/Volumes/OutAt Mac Mini/Codex Data/worktrees/visual-evolution-1992/3dudes1Quest",
+    "candidate": "/Volumes/OutAt Mac Mini/Codex Data/worktrees/visual-evolution-phase2/3dudes1Quest"
+  }
+}

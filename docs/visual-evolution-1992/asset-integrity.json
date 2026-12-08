@@ -1,0 +1,711 @@
+{
+  "baseline": "cb079662251bd655face82f51f6ad7962e8bf740",
+  "allAssetsUnchanged": true,
+  "count": 176,
+  "assets": [
+    {
+      "file": "assets/caleb.png",
+      "sha256": "f8e4015bce9e32495a6ba21a139fc936e70b56912b37edd957b9067d2fd5c9d3"
+    },
+    {
+      "file": "assets/cast340/alaska.png",
+      "sha256": "8f51445ab3af41025335e69091bd88c42a426c4a2bcef3e18ae51f85dd80cce9"
+    },
+    {
+      "file": "assets/cast340/socal.png",
+      "sha256": "e1a66fdd1e0eff005382a6352b746b62df1286b2a0c9e18802b872a903fc64c7"
+    },
+    {
+      "file": "assets/cast340/tahoe.png",
+      "sha256": "70c4e1bdf5030a26f4df066f1fed8059705fb8817c2331c843e0698297c9b0f7"
+    },
+    {
+      "file": "assets/cast341/caleb.png",
+      "sha256": "a9b3e72959fcf8eabf0c4b0e4f0b6a7fa38c61d066cfec9cc5f425d6873d809b"
+    },
+    {
+      "file": "assets/cast341/daniel.png",
+      "sha256": "ca214509e4f72ff7a4f7f3fc7f193a4b160cd88bae014bf07486d0bd536a933a"
+    },
+    {
+      "file": "assets/cast341/will.png",
+      "sha256": "d3bc28d91762fb570678e196517a6b56641d43fcc511fe53aee46a9d91f61b8d"
+    },
+    {
+      "file": "assets/daniel.png",
+      "sha256": "0bcdee0618edcd5005467df868011e650207db5b22d609bf172378d2a7c256b5"
+    },
+    {
+      "file": "assets/effects/beige_bloom.png",
+      "sha256": "a029bc2ccd36ca3f83c8c6e6fcdf649f44ed592adbd9724825ebb952afe3840c"
+    },
+    {
+      "file": "assets/effects/cookie_bloom.png",
+      "sha256": "fcd575a7540c60c0757fe759b6d9b2ca1c83b3f61d22f7f7c87f658800d0a3b8"
+    },
+    {
+      "file": "assets/effects/prism_bloom.png",
+      "sha256": "a1714889c5ad4c7494c23ab0710e01db9e2b76ed68453b530e3c0471c68f927d"
+    },
+    {
+      "file": "assets/effects/rainbow_bloom.png",
+      "sha256": "cea2f693affe606b315c9e3a113c2184e588f6bed61628bc589ae8d043a00dce"
+    },
+    {
+      "file": "assets/effects/shield_bloom.png",
+      "sha256": "9d7e1a6cc603b17ab67ebd64e295ef3fd54bd281fdd8a912485c6eacc6a2fba7"
+    },
+    {
+      "file": "assets/environments/hillcrest_fg.png",
+      "sha256": "d0071baa337a6db93ade1b3d75721c919099bd17b287e9e81faa3fcb552359ff"
+    },
+    {
+      "file": "assets/environments/hillcrest_hd.png",
+      "sha256": "1be3f46ce05b13ef06f9631c638fc15b89fd699de07604c62c93dc689db87f7c"
+    },
+    {
+      "file": "assets/environments/hoa_arena_fg.png",
+      "sha256": "71d047f1cb2e5f0f335f6901af8fbeb2b547693de3153451e66d986cf84604d9"
+    },
+    {
+      "file": "assets/environments/hoa_arena_hd.png",
+      "sha256": "5213f5a826926e3bd54af60601495f4de50ffc652cd818538820408998f64fee"
+    },
+    {
+      "file": "assets/environments/home_base_fg.png",
+      "sha256": "40cd612ccbacc789cdcd521b2be51b16d93e2eb2e65dd79e4ee02a9e9a0ae8f7"
+    },
+    {
+      "file": "assets/environments/home_base_hd.png",
+      "sha256": "79848d80551cb09aaeef27e16e3695367799c7724696b923d9131891c1d2a297"
+    },
+    {
+      "file": "assets/environments/home_base_remastered.svg",
+      "sha256": "132c171f9931f26190b236f3ea5fd3acc2d1216b9506318a298602fda0f89da2"
+    },
+    {
+      "file": "assets/environments/los_angeles_fg.png",
+      "sha256": "ef0ab87a8db1165a45322b0507e99158e77679c0e2e21e7b8cd72c032e23cf4f"
+    },
+    {
+      "file": "assets/environments/los_angeles_hd.png",
+      "sha256": "ef083d8a23c911b238505f4e8fd1647e6d1fdbcf9553c647bcb475324b657c1b"
+    },
+    {
+      "file": "assets/environments/pch_fg.png",
+      "sha256": "91a0b56b76e1ced5792ff53f145535eb3ad234d60c2028fc948ffbe3e6700a85"
+    },
+    {
+      "file": "assets/environments/pch_hd.png",
+      "sha256": "523f0fb7134df036d38655bf9972360e9e6dbc1e33a65fa1f0c7c4aa31ede13e"
+    },
+    {
+      "file": "assets/hoa_queen.png",
+      "sha256": "75580c74b211e9f62e83425670a1787e4fc5f260b9d35688f77316ba122b4cf8"
+    },
+    {
+      "file": "assets/master-build/actors/alaskan-owl-actions.png",
+      "sha256": "a5ef345c33916a4e1424b78e6cc292cb4700fc325a480ad75af5eb3ed8c001ee"
+    },
+    {
+      "file": "assets/master-build/actors/alaskan-owl-actions.webp",
+      "sha256": "7dfb98ace64a990c2e43e1fa03b54b7c3b7322d17f186bd2dce6024e816fd2fe"
+    },
+    {
+      "file": "assets/master-build/actors/alaskan-owl.png",
+      "sha256": "db26313500d1075263e904ad715352cb685543abfb77f66e461b8bb4f946f5e5"
+    },
+    {
+      "file": "assets/master-build/actors/alaskan-owl.webp",
+      "sha256": "6b109ac26ab77b360b5746c7dc5eb5d7820f6b2725513273853661fb7f8b9bee"
+    },
+    {
+      "file": "assets/master-build/actors/algae-slime-actions.png",
+      "sha256": "bc5c73556f8450e6e3a3bc1637b508f90c240e5a6068d9cb6ba56e152e599e88"
+    },
+    {
+      "file": "assets/master-build/actors/algae-slime-actions.webp",
+      "sha256": "040704320bd2da769d6d52a0a8e03276715344fc83dc3879d3e39d043aa38b4f"
+    },
+    {
+      "file": "assets/master-build/actors/algae-slime.png",
+      "sha256": "9d25e10d121dab6a88c78032e7c1c82950f7d77fb8d05f47433d858a5ca73c32"
+    },
+    {
+      "file": "assets/master-build/actors/algae-slime.webp",
+      "sha256": "1b5583d5b5dadd81658bf124b2770ea1ed0eee59aa5f072134eeca7799ef984a"
+    },
+    {
+      "file": "assets/master-build/actors/beige-bot-actions.png",
+      "sha256": "2a045dda0eec7fbcc4029db677d84717d201525c1d432115470ed070638f02f2"
+    },
+    {
+      "file": "assets/master-build/actors/beige-bot-actions.webp",
+      "sha256": "dd6923a4793c97b74334197ee6c430bc78e39c6a95f9e489d47b7e730795d795"
+    },
+    {
+      "file": "assets/master-build/actors/beige-bot.png",
+      "sha256": "ecfd98cadf57fbbfad9d31b398d0f38233e37f0a997e811fdbcba69e2b28c89c"
+    },
+    {
+      "file": "assets/master-build/actors/beige-bot.webp",
+      "sha256": "536bef1a6fc5cf3e0871a86f1c6bdc2bd6ba05aabc0179fa7e1c8b2bfd632fba"
+    },
+    {
+      "file": "assets/master-build/actors/court-judge-actions.png",
+      "sha256": "80734ab044af2f205860fb7b5b895e64545728be6771ae235e7b0a00004a739e"
+    },
+    {
+      "file": "assets/master-build/actors/court-judge-actions.webp",
+      "sha256": "8e861a80f44391fa54e0ac08d13abd64d286cce0df0ba08524734cc5c04309b8"
+    },
+    {
+      "file": "assets/master-build/actors/court-judge.png",
+      "sha256": "b46cbcc9317e6125f6bba580a175086274c38c557352a9fe8566440d3ee9de8d"
+    },
+    {
+      "file": "assets/master-build/actors/court-judge.webp",
+      "sha256": "d011d5aa0c992160a197237c47bbf39e3a9e83e7146e20b9260651f751eda57e"
+    },
+    {
+      "file": "assets/master-build/actors/flaming-law-actions.png",
+      "sha256": "7fab66811b058f988abb08aadc03ab048c3ecb1e82b49936a5ca7a0a5c66fa4c"
+    },
+    {
+      "file": "assets/master-build/actors/flaming-law-actions.webp",
+      "sha256": "3d67f286a41073f7765df944d2b30bf944828411df2b57bff14c0292a97ddf66"
+    },
+    {
+      "file": "assets/master-build/actors/flaming-law.png",
+      "sha256": "0ffa265b7d768fe2ad67ed4f209086aa1ab31ff731ac6a564728d384f203b07d"
+    },
+    {
+      "file": "assets/master-build/actors/flaming-law.webp",
+      "sha256": "8a2cc6c58e1713361a0b687217240bef1d4d0d47b3c448adb562b758432081e6"
+    },
+    {
+      "file": "assets/master-build/actors/flying-beetle-actions.png",
+      "sha256": "db1c398761ba93dfadd1f5a241757d630abce995279d8498e2882abfa8fc3d77"
+    },
+    {
+      "file": "assets/master-build/actors/flying-beetle-actions.webp",
+      "sha256": "2c14fe6fc835706a614f4c6adcd68fee3d521321a3fdea9d786af8933e1b9489"
+    },
+    {
+      "file": "assets/master-build/actors/flying-beetle.png",
+      "sha256": "fc485c6be1cc8b0cb9e22ce62bf640ac4de2ee08e46b99dd266c10f91afa54d3"
+    },
+    {
+      "file": "assets/master-build/actors/flying-beetle.webp",
+      "sha256": "5c5b81278d5433ad96f51437d7ea101c75d55fc9375b6a9ce5a2425e136efc67"
+    },
+    {
+      "file": "assets/master-build/actors/frost-queen-actions.png",
+      "sha256": "852a90837a7967a50330d4ebe0855024757d7d79930f00d28a7a3747edeabcd9"
+    },
+    {
+      "file": "assets/master-build/actors/frost-queen-actions.webp",
+      "sha256": "fa11f0caa205bce4a1380367e54770ba0b8559eb3f666c21e6e7013530afb582"
+    },
+    {
+      "file": "assets/master-build/actors/frost-queen.png",
+      "sha256": "df8ee5f2795c9a504729b5cf18a24e01bb7e12e61f013630ed6d13bcca8df33b"
+    },
+    {
+      "file": "assets/master-build/actors/frost-queen.webp",
+      "sha256": "6ef7fb18f42c14d1d77f7c22e4ea7fc83c7a6d7dc127c2ba71e9d2b1be5167de"
+    },
+    {
+      "file": "assets/master-build/actors/hoa-drone-actions.png",
+      "sha256": "77f1b2dba30a4594d2c2db960c1db0fdb00f288bd74f94bde82f3ac6b779883c"
+    },
+    {
+      "file": "assets/master-build/actors/hoa-drone-actions.webp",
+      "sha256": "4bb6de1086ee179089df910b68db5eb5eaddaa3d595d69357901d6aae543d04b"
+    },
+    {
+      "file": "assets/master-build/actors/hoa-drone.png",
+      "sha256": "31eaff20a780f2658dcd378d37c8a48824390a634c4951dc03b85343b0ef8736"
+    },
+    {
+      "file": "assets/master-build/actors/hoa-drone.webp",
+      "sha256": "712e8a67d2bd7a350f61a32adc4ca901d89cf754300cecc5f2d5150aa2c05cc2"
+    },
+    {
+      "file": "assets/master-build/actors/larva-actions.png",
+      "sha256": "c4eeb6f7131c743d46ddea725cd736a5b045f0d4fe58d1d92b01c6032a65113a"
+    },
+    {
+      "file": "assets/master-build/actors/larva-actions.webp",
+      "sha256": "c370ec57e1ca41c546dd3a4f9dfb5136749fa478eae7033ef97f99f890ee04c9"
+    },
+    {
+      "file": "assets/master-build/actors/larva.png",
+      "sha256": "cc4eec4eb3c5b2df384d773fd37e7a79b7b06c9e130a2086be639bd3e7eec81c"
+    },
+    {
+      "file": "assets/master-build/actors/larva.webp",
+      "sha256": "7c781a024691d9b7b758d36d37cf9f06b58f09146e20774b362318bc06adfeba"
+    },
+    {
+      "file": "assets/master-build/actors/machinery-actions.png",
+      "sha256": "a2995433e8b757221d5f9f778b922999afa6e102f63bda6749fdd8950cef6735"
+    },
+    {
+      "file": "assets/master-build/actors/machinery-actions.webp",
+      "sha256": "f5a09f80c88fea45696742afa9a82ab3ed067f8cd4886f1416a175c6fa41f98a"
+    },
+    {
+      "file": "assets/master-build/actors/machinery.png",
+      "sha256": "d42587dd613afa4c21150422bf3b03d0a208f1454f6af33d4a98afb5c711d8e0"
+    },
+    {
+      "file": "assets/master-build/actors/machinery.webp",
+      "sha256": "3fefc27f9ca6c366e036b45a1298f73a3ae6c6309020a56ee6595935eef8993c"
+    },
+    {
+      "file": "assets/master-build/actors/oil-slime-actions.png",
+      "sha256": "957bd2dc4dc1abe23d85b4238f1f73314e96c992addb27de1a93f467ef253d5e"
+    },
+    {
+      "file": "assets/master-build/actors/oil-slime-actions.webp",
+      "sha256": "7fdaf7d5b74294a09d8931d4a1851fd1f85f633a112466b61a212ea2a4a332e6"
+    },
+    {
+      "file": "assets/master-build/actors/oil-slime.png",
+      "sha256": "d390c7b50e82ccee24c83311c4e8d28c398ee4d3bbde51577e1424037702da9c"
+    },
+    {
+      "file": "assets/master-build/actors/oil-slime.webp",
+      "sha256": "98dbbc737cfad3e772b9f888dcb6a5013b15de35cf3e3a43d33870bfe473ba83"
+    },
+    {
+      "file": "assets/master-build/actors/pine-beetle-actions.png",
+      "sha256": "c321ad282559b83441b273796c17d7f6f2a4647f4f7c2a9cb9bce803c15dc816"
+    },
+    {
+      "file": "assets/master-build/actors/pine-beetle-actions.webp",
+      "sha256": "4a968b9a31bbd05cd1de4309e6d85750cf86acf1ebbb0b546b8c310451943906"
+    },
+    {
+      "file": "assets/master-build/actors/pine-beetle.png",
+      "sha256": "8727556908679db79063c2d4219b3c17cdf70016fe214bb8a257509bddab8cfb"
+    },
+    {
+      "file": "assets/master-build/actors/pine-beetle.webp",
+      "sha256": "f196b034294befdcb4b584e8c07b02781d0d429582a67abd92d18d0361e5321d"
+    },
+    {
+      "file": "assets/master-build/actors/pine-queen-actions.png",
+      "sha256": "6e944ac1e77e58e63125878edca2f3715cda1a8e77752f84f368cd7940ed5ecb"
+    },
+    {
+      "file": "assets/master-build/actors/pine-queen-actions.webp",
+      "sha256": "77a2b47a1217edef01c17ad748082f6d81a5e3d3678d6ce2aa82ac8b1e446a95"
+    },
+    {
+      "file": "assets/master-build/actors/pine-queen.png",
+      "sha256": "8a86b08863ba45de18456fad147a470437a498f30953b1193477b7e1bb8bea39"
+    },
+    {
+      "file": "assets/master-build/actors/pine-queen.webp",
+      "sha256": "14e205dd0f98178868685e9b85a16bd5cb6ae7d68dd4734ad45be359447ca99b"
+    },
+    {
+      "file": "assets/master-build/actors/pipeline-worker-actions.png",
+      "sha256": "e8e45a7cceec9bf82e9f8e1bd35970c95b7163638349e5f7a5f7d26341817162"
+    },
+    {
+      "file": "assets/master-build/actors/pipeline-worker-actions.webp",
+      "sha256": "df06afac6843597e6f403a54f8946a0ede3328e6ffc39534abafa3f61c1c7787"
+    },
+    {
+      "file": "assets/master-build/actors/pipeline-worker.png",
+      "sha256": "125995ba61df8da789f60c2bdf3762d154da1220e81c820549cbab068add4aec"
+    },
+    {
+      "file": "assets/master-build/actors/pipeline-worker.webp",
+      "sha256": "49cb597f9d39eaf1f03a29265dc1b48555679d24d4f8b470eb92325040d75f86"
+    },
+    {
+      "file": "assets/master-build/actors/queen-beige-actions.png",
+      "sha256": "86c3eabf94879624b585551c21e86bd0f486792badacbeffcc89d3659eabe39f"
+    },
+    {
+      "file": "assets/master-build/actors/queen-beige-actions.webp",
+      "sha256": "2f25a344fac58924b10fc76f1a19fa1c98841648dde1b73ce26fef37e401e57b"
+    },
+    {
+      "file": "assets/master-build/actors/queen-beige.png",
+      "sha256": "69c3230fa674b9493c937b1cc895b4d5067e20180381a62427aa6793ba6dbc81"
+    },
+    {
+      "file": "assets/master-build/actors/queen-beige.webp",
+      "sha256": "32c17be862aeaf400dbaf1134ab68dae4a3a55cf61cd93cb183fab81bbdcad85"
+    },
+    {
+      "file": "assets/master-build/actors/security-turret-actions.png",
+      "sha256": "6b45d77609c348d852398b58fe10df06ba2ada00c15c144df5b111f54918ee92"
+    },
+    {
+      "file": "assets/master-build/actors/security-turret-actions.webp",
+      "sha256": "86bf31dfe18163d199fc40f3ef8b887a6e51b92fdb513a0c595df01a551ca561"
+    },
+    {
+      "file": "assets/master-build/actors/security-turret.png",
+      "sha256": "0aad37480fcb40b8d9827b9ae0cd5c2a82fbef57e806ccc2779f48302cb4850d"
+    },
+    {
+      "file": "assets/master-build/actors/security-turret.webp",
+      "sha256": "7d973ae472b842518416c175a2c8646140b2ef32ec627a48501618ee7dba0521"
+    },
+    {
+      "file": "assets/master-build/actors/surveillance-drone-actions.png",
+      "sha256": "87794eb14c801531a210f32d149f283fac2c04a3da24350d35781fd7452d3f51"
+    },
+    {
+      "file": "assets/master-build/actors/surveillance-drone-actions.webp",
+      "sha256": "304109648e69f7c76107a0c1a33bc857bdc7490c977cbd03aa8051cb24213795"
+    },
+    {
+      "file": "assets/master-build/actors/surveillance-drone.png",
+      "sha256": "21e0174e66e926f14c3c7b12de36b1a8262349912c548c464d8dc0f241afd9f7"
+    },
+    {
+      "file": "assets/master-build/actors/surveillance-drone.webp",
+      "sha256": "eae8feb635792a2442fe36db4545316974419eb9cf1eedd88773ede33ae8752c"
+    },
+    {
+      "file": "assets/master-build/actors/toxic-bloom-actions.png",
+      "sha256": "f00cd4e30413459ffc958b473b8ed2c7c5db39bf9d1d70a77c0927c25f978287"
+    },
+    {
+      "file": "assets/master-build/actors/toxic-bloom-actions.webp",
+      "sha256": "fc9390dc658dda43b3520cb77dc6ccac7d27dc62c8532023151d16fda3d20d77"
+    },
+    {
+      "file": "assets/master-build/actors/toxic-bloom.png",
+      "sha256": "330aa7d589d5ffbe68f79ee0aa9d084de84fd392b8ecfd54c3a1f409b479673b"
+    },
+    {
+      "file": "assets/master-build/actors/toxic-bloom.webp",
+      "sha256": "70d13f51d1c0a0a571f18f06cc0e2f3bae013327b799343587912da82a976444"
+    },
+    {
+      "file": "assets/master-build/actors/zombie-salmon-actions.png",
+      "sha256": "6ba5cee9201d0ad449d4b7adbe3221aed7f996d3ea194c23ef09583633cb95d4"
+    },
+    {
+      "file": "assets/master-build/actors/zombie-salmon-actions.webp",
+      "sha256": "276eff020fa13d7eb79e75b613ce623d1a3a9882a8d3257f78dc1d148054266e"
+    },
+    {
+      "file": "assets/master-build/actors/zombie-salmon.png",
+      "sha256": "6cd70fbe45faed7739903707a658dd0c8ed1fe3045cbbd35bdd063b594892241"
+    },
+    {
+      "file": "assets/master-build/actors/zombie-salmon.webp",
+      "sha256": "ee91725c95fde2ad61ed041521f8559ef9ad7dac70114e66ee224ed2e3751461"
+    },
+    {
+      "file": "assets/master-build/alaska-scenes.png",
+      "sha256": "58ddebb326a24e2f25102a6b0b076d9dde5156f80dd755b89d5177f7493da37b"
+    },
+    {
+      "file": "assets/master-build/alaska-scenes.webp",
+      "sha256": "2340fd0a37510f391d908e6b976683c0752844160c374a4e4892dc1fa73467d1"
+    },
+    {
+      "file": "assets/master-build/foreground.png",
+      "sha256": "d89588de3406dd66eb3240e3dddb9a1fe808b71094676ac8184527e057c71f57"
+    },
+    {
+      "file": "assets/master-build/foreground.webp",
+      "sha256": "c9947ca63532c289f0239c23b7d28ab835eb24ac1280864e93473234d074f8ac"
+    },
+    {
+      "file": "assets/master-build/manifest.json",
+      "sha256": "9880f02953ee59b5dae45f7e17279650e783f2e1dea134d43f05ed2213d08a0f"
+    },
+    {
+      "file": "assets/master-build/socal-scenes.png",
+      "sha256": "d38f0d140e8c9c35c97ccdd2b15b5b6a8ca39541511faf2b4207f94faf88a00b"
+    },
+    {
+      "file": "assets/master-build/socal-scenes.webp",
+      "sha256": "794ada0bfb49a1e3a7a8f570a5ce38cde04510e7068520aee037d473fa21015a"
+    },
+    {
+      "file": "assets/master-build/tahoe-scenes.png",
+      "sha256": "80bf0ba991a76131b63511aea2b86725be526daf70ad349a76d36965bd98588b"
+    },
+    {
+      "file": "assets/master-build/tahoe-scenes.webp",
+      "sha256": "2095c1d42d677f191b3c0a9ee0f58dad2350e4cd5ed5fd680a7a8923d5bb644a"
+    },
+    {
+      "file": "assets/npc_pride.png",
+      "sha256": "dd698f6bd3b49f833f8282b06996df777f7615ef91da0e39f111c780d6276fe6"
+    },
+    {
+      "file": "assets/portraits/cafe_regular.png",
+      "sha256": "7c06f73eecb9e5733d8eac11c50edd574c447d17e3b6498e3d7221830ce53f55"
+    },
+    {
+      "file": "assets/portraits/cafe\u2560\u00fc regular.png",
+      "sha256": "7c06f73eecb9e5733d8eac11c50edd574c447d17e3b6498e3d7221830ce53f55"
+    },
+    {
+      "file": "assets/portraits/caf\u00e9 regular.png",
+      "sha256": "7c06f73eecb9e5733d8eac11c50edd574c447d17e3b6498e3d7221830ce53f55"
+    },
+    {
+      "file": "assets/portraits/caleb.png",
+      "sha256": "54db949f7fe7dc3d296b8d9ed158d0aa34e85e3b3723eb77dd659aefeb3d1c95"
+    },
+    {
+      "file": "assets/portraits/coastal local.png",
+      "sha256": "7c16be35d62978cd9c12aba88aad0d410379f2334b233fd710f83ad64353ee33"
+    },
+    {
+      "file": "assets/portraits/coastal_local.png",
+      "sha256": "7c16be35d62978cd9c12aba88aad0d410379f2334b233fd710f83ad64353ee33"
+    },
+    {
+      "file": "assets/portraits/daniel.png",
+      "sha256": "ac9ee4161ad46a6a2281ed51abb1034be8886d63c0127f3c5a0dfb873816b93a"
+    },
+    {
+      "file": "assets/portraits/hillcrest local.png",
+      "sha256": "00dac08da89d35ae92ffebb564e07d7cf6cb59e90d937f31112d16e9a4f40144"
+    },
+    {
+      "file": "assets/portraits/hillcrest_local.png",
+      "sha256": "00dac08da89d35ae92ffebb564e07d7cf6cb59e90d937f31112d16e9a4f40144"
+    },
+    {
+      "file": "assets/portraits/hoa queen.png",
+      "sha256": "da452d1a2ad8a31bdbc21bdfeef4096a602cb61360b128e8f45b151b66e8079a"
+    },
+    {
+      "file": "assets/portraits/hoa_queen.png",
+      "sha256": "da452d1a2ad8a31bdbc21bdfeef4096a602cb61360b128e8f45b151b66e8079a"
+    },
+    {
+      "file": "assets/portraits/la local.png",
+      "sha256": "2b25cb277b7715f0daf799c83b7f78391fd1e89cbc3d35a075cb02c0b544294d"
+    },
+    {
+      "file": "assets/portraits/la_local.png",
+      "sha256": "2b25cb277b7715f0daf799c83b7f78391fd1e89cbc3d35a075cb02c0b544294d"
+    },
+    {
+      "file": "assets/portraits/neighbor.png",
+      "sha256": "1c9bc9b06b88e0f2e20be3c730fa2ceb89c69a454ee637f6a143c5d71d60a7ed"
+    },
+    {
+      "file": "assets/portraits/will.png",
+      "sha256": "7c1449bbde56b0d8f70b63780c97c92a80ef4d69d980bd556f7dc096b10530d7"
+    },
+    {
+      "file": "assets/share-card.jpg",
+      "sha256": "7b71fd70f8bbfa5dfb127a7642405863d5404a6d1b0aad8d917461178849f232"
+    },
+    {
+      "file": "assets/sprites/caleb_walk.png",
+      "sha256": "7199c9d17226a0e5f3c0f372cf44d34218cd441f19f7c3a533f3de3ff0a7e754"
+    },
+    {
+      "file": "assets/sprites/daniel_walk.png",
+      "sha256": "9f095cfc2fde2ac87e2605c94eff541bfe3f4bbb4a8514eb83448b1c8480573e"
+    },
+    {
+      "file": "assets/sprites/enemy_beigeBot.png",
+      "sha256": "6586979831e04f623c5a8c57fa02f26a43674d3e6ca50698d8fdddb0e980e79c"
+    },
+    {
+      "file": "assets/sprites/enemy_hoaDrone.png",
+      "sha256": "4ca97dc1225548756c9643a523b0ecfada625a840f6742fb4fa9170c6c0d2542"
+    },
+    {
+      "file": "assets/sprites/enemy_scooter.png",
+      "sha256": "d992ef5ccec81c7fe7eb0e8ac8cf8bed2ff9f4b379fed9ec7ee400345359714c"
+    },
+    {
+      "file": "assets/sprites/enemy_troll.png",
+      "sha256": "03928fca89173067554ea654017887c68d8bf16efd5e0198a688aba2f32451fd"
+    },
+    {
+      "file": "assets/sprites/hoa_queen_boss.png",
+      "sha256": "9ed18d15fa4ba020e6cdd91f664ebea9c2374ca3b847735fac3cd74a6f62f656"
+    },
+    {
+      "file": "assets/sprites/npc_cafe.png",
+      "sha256": "673076571bd807f3c208cdf7142977febbb57705742d4f2310fe1bb04cba6ba1"
+    },
+    {
+      "file": "assets/sprites/npc_coastal.png",
+      "sha256": "01324b87c289ee88c4cee9c022d9ff8cc98fceb1ff50030fe55ae09c898b2bea"
+    },
+    {
+      "file": "assets/sprites/npc_hillcrest.png",
+      "sha256": "de934f6176776ff05d0bc190b6f43278297327082012a9a4f00746c323f1f46f"
+    },
+    {
+      "file": "assets/sprites/npc_la.png",
+      "sha256": "f3becc1ec4d0007a4969fc4cc737007681effb516f1bb81dfe777d7dc54c37d2"
+    },
+    {
+      "file": "assets/sprites/npc_neighbor.png",
+      "sha256": "e4ff1eebcc757e4214a04c498f13e6b903da707ae98d7b891604737f669695b7"
+    },
+    {
+      "file": "assets/sprites/rigsby_walk.png",
+      "sha256": "b6feb62b8b0e9c9b67ecce7bedf28c2627790704d59b0a8e1f94659a12cea4bf"
+    },
+    {
+      "file": "assets/sprites/will_walk.png",
+      "sha256": "a1318abd20c6bb5254db9a27efc2ef051d80dc307596448eafe2edb768513f1e"
+    },
+    {
+      "file": "assets/sprites_hd/caleb_attack.png",
+      "sha256": "6e87721fc7520519e7f6354fd3a25361c4bc79a00ac475b032cc658d356b0a39"
+    },
+    {
+      "file": "assets/sprites_hd/caleb_celebrate.png",
+      "sha256": "bd4dee8f7680ace81106e4bb2cda320ababe44ec6ffb4c0cc6cc940c56a21af9"
+    },
+    {
+      "file": "assets/sprites_hd/caleb_hurt.png",
+      "sha256": "98bf232ae707f380a1fd76369cc9b58e66008560f2cee3d23e2993616747bab1"
+    },
+    {
+      "file": "assets/sprites_hd/caleb_idle.png",
+      "sha256": "6357f75abdef28d067a478c9076505bab0861cfcc54947a241b90ca144460c43"
+    },
+    {
+      "file": "assets/sprites_hd/caleb_jump.png",
+      "sha256": "9d1f2f93cc0b7223c77061878537e8432faeeb7ea1cf8cfc7b5c8f9d35f3f771"
+    },
+    {
+      "file": "assets/sprites_hd/caleb_walk.png",
+      "sha256": "f725d3a9288ccc7f0587854b5e114c0ff1bf64ffcc57e99dc6c892f0991cb3ab"
+    },
+    {
+      "file": "assets/sprites_hd/daniel_attack.png",
+      "sha256": "d0eae8ba8e346dbe0b6a7dc9dd7edde24c94ff5d18947633b8420c9a5e6423bf"
+    },
+    {
+      "file": "assets/sprites_hd/daniel_celebrate.png",
+      "sha256": "fd80b0dad1c65b3305b883b75af818ce0ea9a9483ff941cc0aedab4e6c4e45c9"
+    },
+    {
+      "file": "assets/sprites_hd/daniel_hurt.png",
+      "sha256": "cade6fa00702b4bbc0a281edb1d2335991957a6988160cc60a8ee4a0a7beb2f1"
+    },
+    {
+      "file": "assets/sprites_hd/daniel_idle.png",
+      "sha256": "a06d585e9e28ef5c554b9835a6d92114e09cbecfb25970852e285fa277bbef69"
+    },
+    {
+      "file": "assets/sprites_hd/daniel_jump.png",
+      "sha256": "1211bf7df835130741b944096b8f28eeaac4cbb7bc5c1d55eecf3b33b61f6b22"
+    },
+    {
+      "file": "assets/sprites_hd/daniel_walk.png",
+      "sha256": "52bde2ab8d81e4257d513fc707e4fb56c2dec90962eea652ab2f3d55c85a0f00"
+    },
+    {
+      "file": "assets/sprites_hd/hoa_queen_attack.png",
+      "sha256": "5495feb5f70ada06f7d6e4b2ecfbe9db55eb624ba7de604e44f48a9a32c6ec1f"
+    },
+    {
+      "file": "assets/sprites_hd/hoa_queen_defeat.png",
+      "sha256": "f87bf9da4d3af618a3644ea09482c56baf7baec1f63ebfd29ab1b4144bd750fd"
+    },
+    {
+      "file": "assets/sprites_hd/hoa_queen_idle.png",
+      "sha256": "d4a3fa5cb7aed6aa0f81fc80fceb92bfaaf0ab56bd0de0bd6243bc1a7ef4ef3c"
+    },
+    {
+      "file": "assets/sprites_hd/hoa_queen_rage.png",
+      "sha256": "dffcfe5f6afc0ea11a47f91e98e6200e1b8778c0093464c2bffe981c819c7522"
+    },
+    {
+      "file": "assets/sprites_hd/rigsby_bark.png",
+      "sha256": "f86f90db59e74c7ee3f2b8bb0412eeb54bd63fe550a79ed4f86e95c40690b444"
+    },
+    {
+      "file": "assets/sprites_hd/rigsby_idle.png",
+      "sha256": "405d803da8788cc454805d7cd06dc2eaa912cc60529cf41e53f5c499e1144127"
+    },
+    {
+      "file": "assets/sprites_hd/rigsby_rescue.png",
+      "sha256": "d3453d6f4e06ab5f800e7d3a0c61d234a2a90dc2ada33cb58cf943aa56c611f8"
+    },
+    {
+      "file": "assets/sprites_hd/rigsby_walk.png",
+      "sha256": "a7988dcc7764d2246d5cb2f79cc52771e738ff136f2a2266ddedec9e96fc5356"
+    },
+    {
+      "file": "assets/sprites_hd/will_attack.png",
+      "sha256": "0726a64509a80f94bdd4a6847760f327390c4c198c4d25f2ac27d8fb8201a93e"
+    },
+    {
+      "file": "assets/sprites_hd/will_celebrate.png",
+      "sha256": "d4cddd75242cfe1090e5795a06f4c8a3d2522ee43cd3c45bd12830fc3a17dc12"
+    },
+    {
+      "file": "assets/sprites_hd/will_hurt.png",
+      "sha256": "f315ec736d3a35d41f6c7db4bcd47657f8e20a28a7f388b972ad486a61da0aeb"
+    },
+    {
+      "file": "assets/sprites_hd/will_idle.png",
+      "sha256": "d65040ecd50f4b547bf91ac472681249e94fffe1f4d216c78f23d3638efaac17"
+    },
+    {
+      "file": "assets/sprites_hd/will_jump.png",
+      "sha256": "9e1b2e7132e522d2952f3ce85e69a7b795d2b2eee3cf35cb0a86166b18cb44c5"
+    },
+    {
+      "file": "assets/sprites_hd/will_walk.png",
+      "sha256": "51238648e29929c44d1c10f5bc29b3dc9544cb6fffc2f57b3573a239019704e7"
+    },
+    {
+      "file": "assets/sprites_hd/zoey_walk.png",
+      "sha256": "85fa7f86c20ab3cbf0220d65456f22201817fd9ae84cd08ffd3d8a9928da3cc6"
+    },
+    {
+      "file": "assets/story2/manifest.json",
+      "sha256": "d367327b69e35c7ac2a57685a5652dc4b812b8503706d9818957a5fdb7ee94ef"
+    },
+    {
+      "file": "assets/story2/scenes.webp",
+      "sha256": "e938bea98622f4c989c7599f1d56bad7f8e796eca448aab0c4aa9b70c5ad6be5"
+    },
+    {
+      "file": "assets/ui/dialogue_panel.png",
+      "sha256": "2fd8b23f9a3af81550b948388f03d65c2cd9e45682df5c04a9da7ad40e313a52"
+    },
+    {
+      "file": "assets/ui/hud_panel.png",
+      "sha256": "ac115354a9d00a1616a666f61fffdccf71d0850281e2bf8c60a5baaaa8eaf877"
+    },
+    {
+      "file": "assets/ui/journal_panel.png",
+      "sha256": "be50d9f2d63792762f2f4e1703b7c11c786ee6ace398f9446271630c21df57da"
+    },
+    {
+      "file": "assets/ui/objective_panel.png",
+      "sha256": "ea06728c6dd6c8a2d1370c82a8aaa63236ce8b27610f7019c7f12bb284e3dc22"
+    },
+    {
+      "file": "assets/ui/ui_icons.png",
+      "sha256": "b5b36bd01d8f6f7d8886039973c091463095212934c137a8ea7e14bc170174b7"
+    },
+    {
+      "file": "assets/will.png",
+      "sha256": "2f75c7df4bdfe73441392170059874b4007ed229854723e655c91f6f4fd5f0b3"
+    }
+  ]
+}

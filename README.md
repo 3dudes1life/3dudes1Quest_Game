@@ -1,4 +1,12 @@
-# 3Dudes1Quest 3.4.1 — Character Identity & Signature Powers
+# 3Dudes1Life: The Quest
+
+Three Dudes. Five Worlds. One Adventure.
+
+Developer: 3Dudes1Life Creative. Website: https://3dudes1quest.com/
+
+The three current playable adventures and installed-PWA/save identity remain unchanged. Phase2 is a draft review candidate, not a production release.
+
+## Character Identity & Signature Powers
 
 A browser platform adventure starring Will, Daniel, Caleb, Rigsby, and Zoey. Restore Southern California, protect Lake Tahoe, and restore Alaska’s aurora. Three adventures are playable; Costa Rica and Hawaii are Coming Soon.
 

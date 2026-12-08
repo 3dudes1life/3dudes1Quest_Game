@@ -1,7 +1,7 @@
 {
-  "name": "3Dudes1Quest",
-  "short_name": "1Quest",
-  "description": "A colorful platform adventure starring Will, Daniel, Caleb, Rigsby, and Zoey.",
+  "name": "3Dudes1Life: The Quest",
+  "short_name": "3Dudes1Life",
+  "description": "Three Dudes. Five Worlds. One Adventure. Southern California, Lake Tahoe and Alaska are playable; two future destinations await.",
   "id": "./",
   "start_url": "./index.html?source=pwa",
   "scope": "./",

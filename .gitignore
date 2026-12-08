@@ -2,3 +2,10 @@ node_modules/
 test-results/
 playwright-report/
 .DS_Store
+
+.artifacts/
+docs/queen-showcase/*/videos/
+
+docs/one-hour-polish/videos/
+
+docs/brand-bloom/*/videos/

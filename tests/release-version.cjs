@@ -34,7 +34,7 @@ module.exports=async function(browser,base){
    await ip.evaluate(async()=>{await (await navigator.serviceWorker.getRegistration()).update()});
    assert.equal(await ip.evaluate(()=>QuestRelease.cacheRevision),'import-update-test-old');oldMetadata=false;
    await ip.evaluate(async()=>{await (await navigator.serviceWorker.getRegistration()).update()});await ip.locator('#pwaUpdate').waitFor({timeout:60000});await ip.locator('#pwaUpdate').click();await ip.waitForFunction(()=>window.QuestRelease&&QuestRelease.cacheRevision!=='import-update-test-old');await ip.locator('#continueAdventure').click();assert.equal(await ip.evaluate(()=>__ADVENTURE_DEBUG__.state.checkpoint),160);
-   assert.equal(await ip.evaluate(()=>caches.has('3dudes1quest-3.4.1-import-update-test-old')),true);
+   assert.equal(await ip.evaluate(version=>caches.has('3dudes1quest-'+version+'-import-update-test-old'),expected),true);
   }finally{await imported.close();}
  }finally{await c.close();await new Promise(resolve=>server.close(resolve));}
  console.log('PASS release version in all adventures; old cached HTML updates only after pause/save approval, retains saves and caches, and repaired release works offline; unchanged worker source detects imported cache-revision updates');

@@ -1,0 +1,13 @@
+PASS Phase2 five-size geometry, both modes, handed/large shifted controls,14 material bounds and reduced-motion aurora
+PASS Phase2 branding, title wordmark, menu credits and retained installed-PWA identity
+PASS 1992 slice: native controls, powers, landing, slab bounds, context state, saves, three viewport sizes
+PASS Queen timing, compact warnings/roster, bounded distinct impacts, protected victory, saved independent midpoint and reduced motion
+PASS preserved completed taps; 6 world/mode touch, rotation, pause/audio and reload cases
+PASS brand signage/Hillcrest, Bloom unchanged timing, core statuses, compact HUD, damage/invulnerability, all-owner contributions, lake/save/replay
+PASS Phase2 five-size geometry, both modes, handed/large shifted controls,14 material bounds and reduced-motion aurora
+PASS Phase2 branding, title wordmark, menu credits and retained installed-PWA identity
+PASS 1992 slice: native controls, powers, landing, slab bounds, context state, saves, three viewport sizes
+PASS Queen timing, compact warnings/roster, bounded distinct impacts, protected victory, saved independent midpoint and reduced motion
+PASS preserved completed taps; 6 world/mode touch, rotation, pause/audio and reload cases
+PASS brand signage/Hillcrest, Bloom unchanged timing, core statuses, compact HUD, damage/invulnerability, all-owner contributions, lake/save/replay
+PASS cross-platform 18 world/profile cases; 1 explicitly blocked engine launches

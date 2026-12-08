@@ -1,0 +1,368 @@
+[
+  {
+    "label": "before",
+    "repeat": 0,
+    "rows": [
+      {
+        "kind": "roof",
+        "coldMs": 0.19999998807907104,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "pavement",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "stone",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "wood",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "earth",
+        "coldMs": 0.19999998807907104,
+        "warmMeanMs": 0
+      }
+    ],
+    "status": null,
+    "method": "Fresh helper module and empty tile cache in an isolated page; no game warm-up or simulation changes. First creation/draw versus30 warm draws per tile."
+  },
+  {
+    "label": "before",
+    "repeat": 1,
+    "rows": [
+      {
+        "kind": "roof",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0.0066666662693023685
+      },
+      {
+        "kind": "pavement",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "stone",
+        "coldMs": 0,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "wood",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "earth",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0
+      }
+    ],
+    "status": null,
+    "method": "Fresh helper module and empty tile cache in an isolated page; no game warm-up or simulation changes. First creation/draw versus30 warm draws per tile."
+  },
+  {
+    "label": "before",
+    "repeat": 2,
+    "rows": [
+      {
+        "kind": "roof",
+        "coldMs": 0.19999998807907104,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "pavement",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "stone",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "wood",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "earth",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      }
+    ],
+    "status": null,
+    "method": "Fresh helper module and empty tile cache in an isolated page; no game warm-up or simulation changes. First creation/draw versus30 warm draws per tile."
+  },
+  {
+    "label": "after",
+    "repeat": 0,
+    "rows": [
+      {
+        "kind": "roof",
+        "coldMs": 0.19999998807907104,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "pavement",
+        "coldMs": 0,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "stone",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "wood",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "earth",
+        "coldMs": 0,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "porch",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "walk",
+        "coldMs": 0.09999996423721313,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "coast",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "studio",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "rock",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "timber",
+        "coldMs": 0,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "ice",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "snow",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "steel",
+        "coldMs": 0.09999996423721313,
+        "warmMeanMs": 0.0033333341280619303
+      }
+    ],
+    "status": {
+      "cachedTiles": 14,
+      "maxTiles": 14,
+      "tilePixelBytes": 114688,
+      "reducedMotion": false,
+      "aurora": {
+        "visible": false,
+        "won": false,
+        "phase": 0,
+        "maxAlpha": 0
+      }
+    },
+    "method": "Fresh helper module and empty tile cache in an isolated page; no game warm-up or simulation changes. First creation/draw versus30 warm draws per tile."
+  },
+  {
+    "label": "after",
+    "repeat": 1,
+    "rows": [
+      {
+        "kind": "roof",
+        "coldMs": 0.19999998807907104,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "pavement",
+        "coldMs": 0.09999996423721313,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "stone",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "wood",
+        "coldMs": 0,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "earth",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "porch",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "walk",
+        "coldMs": 0.09999996423721313,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "coast",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "studio",
+        "coldMs": 0,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "rock",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "timber",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "ice",
+        "coldMs": 0.19999998807907104,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "snow",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "steel",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      }
+    ],
+    "status": {
+      "cachedTiles": 14,
+      "maxTiles": 14,
+      "tilePixelBytes": 114688,
+      "reducedMotion": false,
+      "aurora": {
+        "visible": false,
+        "won": false,
+        "phase": 0,
+        "maxAlpha": 0
+      }
+    },
+    "method": "Fresh helper module and empty tile cache in an isolated page; no game warm-up or simulation changes. First creation/draw versus30 warm draws per tile."
+  },
+  {
+    "label": "after",
+    "repeat": 2,
+    "rows": [
+      {
+        "kind": "roof",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "pavement",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "stone",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "wood",
+        "coldMs": 0,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "earth",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "porch",
+        "coldMs": 0.10000002384185791,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "walk",
+        "coldMs": 0,
+        "warmMeanMs": 0.0066666662693023685
+      },
+      {
+        "kind": "coast",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "studio",
+        "coldMs": 0,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "rock",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "timber",
+        "coldMs": 0.09999996423721313,
+        "warmMeanMs": 0.0033333341280619303
+      },
+      {
+        "kind": "ice",
+        "coldMs": 0,
+        "warmMeanMs": 0.003333332141240438
+      },
+      {
+        "kind": "snow",
+        "coldMs": 0,
+        "warmMeanMs": 0
+      },
+      {
+        "kind": "steel",
+        "coldMs": 0,
+        "warmMeanMs": 0.0066666682561238606
+      }
+    ],
+    "status": {
+      "cachedTiles": 14,
+      "maxTiles": 14,
+      "tilePixelBytes": 114688,
+      "reducedMotion": false,
+      "aurora": {
+        "visible": false,
+        "won": false,
+        "phase": 0,
+        "maxAlpha": 0
+      }
+    },
+    "method": "Fresh helper module and empty tile cache in an isolated page; no game warm-up or simulation changes. First creation/draw versus30 warm draws per tile."
+  }
+]

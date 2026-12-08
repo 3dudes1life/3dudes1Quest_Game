@@ -8,7 +8,7 @@
     async function prepare(){
       start.disabled=resume.disabled=enter.disabled=true;status.textContent='LOADING YOUR ADVENTURE…';fill.style.width='35%';
       const report=await QuestCore.preloadCastImages(window.__questGame.images);
-      try{await QuestMasterArt.ready}catch(error){report.ready=false;console.warn(error.message)}
+      try{await QuestMasterArt.ready;await Promise.all([...document.querySelectorAll('.questGameTitle img,.bootLogo img')].map(im=>im.decode()))}catch(error){report.ready=false;console.warn(error.message)}
       if(report.ready){
         fill.style.width='100%';status.textContent='ADVENTURE READY';start.disabled=resume.disabled=false;document.getElementById('ourStoryBtn').disabled=false;
         boot.classList.add('isHidden');boot.style.pointerEvents='none';setTimeout(()=>boot.style.display='none',550);
@@ -114,7 +114,7 @@ function createUI(){
   const screens={title:qs('titleScreen'),help:qs('helpScreen'),game:qs('gameScreen'),complete:qs('completeScreen'),portal:qs('portalScreen')};
   const refs={dude:qs('hudDude'),health:qs('hudHealth'),cards:qs('hudCards'),beacons:qs('hudBeacons'),triangle:qs('hudTriangle'),score:qs('hudScore'),routeFill:qs('routeProgressFill'),routeLabel:qs('routeLabel'),objectiveTitle:qs('objectiveTitle'),objectiveDetail:qs('objectiveDetail'),message:qs('message'),completeStats:qs('completeStats'),bossPhase:qs('bossPhase')};
   function show(name){Object.values(screens).forEach(s=>s.classList.remove('active'));screens[name].classList.add('active')}
-  function flash(text,{protectFor=0,routine=false}={}){const now=performance.now();if(routine&&now<(flash.protectedUntil||0))return;if(protectFor)flash.protectedUntil=now+protectFor;refs.message.textContent=text;refs.message.classList.add('show');clearTimeout(flash.t);flash.t=setTimeout(()=>refs.message.classList.remove('show'),Math.max(1800,protectFor))}
+  function flash(text,{protectFor=0,routine=false,channel="game"}={}){if(routine&&window.__questGame?.queenShowcase?.active)channel="queen";const now=performance.now();if(routine&&now<(flash.protectedUntil||0))return;if(protectFor)flash.protectedUntil=now+protectFor;refs.message.dataset.channel=channel;refs.message.textContent=text;refs.message.classList.add('show');clearTimeout(flash.t);flash.t=setTimeout(()=>refs.message.classList.remove('show'),Math.max(1800,protectFor))}
   function hud(game){for(const id of ['courtReplayBtn','courtReplayNote'])qs(id).hidden=Boolean(game.courtReplay)||!(game.encounters.pastMid||game.encounters.finalComplete||game.encounters.legacyAccess);qs('courtReturnBtn').hidden=!game.courtReplay;qs('queenReplayBtn').hidden=Boolean(game.courtReplay);const s=game.state,d=DUDES[s.dude],z=game.zone();refs.dude.textContent=d.name;QuestCast.setPortrait(qs("hudPortrait"),d.key);refs.health.textContent=s.health;refs.cards.textContent=s.cards;refs.beacons.textContent=s.beacons;refs.triangle.textContent=Math.floor(s.triangle);if(refs.score)refs.score.textContent=(s.score||0).toLocaleString();refs.routeFill.style.width=(game.player.x/(WORLD-100)*100)+'%';refs.routeLabel.textContent=z.name;refs.objectiveTitle.textContent=s.objective.title;refs.objectiveDetail.textContent=s.objective.detail;refs.bossPhase.classList.toggle('hidden',!game.boss.active&&!game.court?.active);if(game.court?.active){refs.bossPhase.textContent=`COURT OF SUPREMES · PHASE ${game.court.phase} · ${game.court.drain?'RIGHTS DRAIN':game.court.warning?'DRAIN WARNING':'POWERS READY'}`;refs.bossPhase.style.setProperty('--boss-health',`${game.enemies.filter(e=>e.type==='judge'&&e.alive).length/[1,3,9][game.court.phase-1]*100}%`);}if(game.boss.active){const hp=Math.max(0,game.boss.hp);refs.bossPhase.textContent=`QUEEN OF BEIGE  ${hp}/${game.boss.maxHp}`;refs.bossPhase.style.setProperty('--boss-health',`${hp/game.boss.maxHp*100}%`);refs.bossPhase.dataset.phase=String(game.boss.phase)}}
   return {show,flash,hud,refs,screens};
 }
@@ -140,6 +140,7 @@ class Adventure{
   load(key,src){const im=new Image();im.src=src;this.images[key]=im}
   loadAssets(){this.load('home','assets/environments/home_base_remastered.svg');Object.assign(this.images,QuestCore.loadCastImages())}
   reset(startingDude=0){
+    this.queenShowcase?.reset();
     QuestMasterArt.clearDeaths();this.encounters=QuestEncounters.read('socal');
     this.state={health:4,cards:0,beacons:0,score:0,dude:clamp(startingDude,0,2),triangle:0,paused:false,bossDefeated:false,zoeyUnlocked:false,adventureComplete:false,objective:{title:ZONES[0].objective,detail:ZONES[0].detail}};
     QuestSurvival.bindState(this.state);
@@ -382,6 +383,7 @@ class Adventure{
     }
     this.ambientSparkles=this.ambientSparkles.filter(s=>s.life>0);
 
+    this.queenShowcase?.update(t);
     this.updateObjective();
     this.state.triangle=clamp(this.state.triangle+.01*dt,0,100);
     qs('triangleUltimateBtn')?.classList.toggle('hidden',this.state.triangle<100||!this.boss.active||!this.boss.alive);
@@ -733,8 +735,8 @@ class Adventure{
 
     if(this.state.dude===0){
       this.shake=Math.max(this.shake,5);
-      this.burst(this.player.x+22,this.player.y+32,'#ffe66d',20);
-      this.burst(this.player.x+22,this.player.y+32,'#ff4fb8',16);
+      this.burst(this.player.x+22,this.player.y+32,this.queenShowcase?.active?'#55e6ff':'#ffe66d',20);
+      this.burst(this.player.x+22,this.player.y+32,this.queenShowcase?.active?'#b46cff':'#ff4fb8',16);
       this.sound(payload.sound);this.haptic(10);this.ui.flash(payload.feedback,{routine:true});return;
     }
     if(this.state.dude===1){
@@ -764,7 +766,7 @@ class Adventure{
     const dx=(target.x+target.w/2)-(from.x+from.w/2),dy=(target.y+target.h/2)-(from.y+from.h/2),len=Math.max(1,Math.hypot(dx,dy));
     shot.x=from.x+from.w/2-shot.w/2;shot.y=from.y+from.h/2-shot.h/2;
     shot.vx=dx/len*13.4;shot.vy=dy/len*13.4;shot.bounces--;shot.life=Math.max(shot.life,48);
-    this.burst(shot.x+shot.w/2,shot.y+shot.h/2,'#ffe66d',28);this.sound('ricochet');
+    this.burst(shot.x+shot.w/2,shot.y+shot.h/2,'#ffe66d',this.queenShowcase?.active?6:28);this.sound('ricochet');if(from===this.boss)this.queenShowcase?.ricochet();
     return true;
   }
 
@@ -804,10 +806,10 @@ class Adventure{
     if(target&&this.positiveFields.some(f=>f.target===target&&!f.detonated))return;
     this.positiveFields.push({x,y,target,isBoss,life:62,maxLife:62,age:0,radius:20,detonated:false,absorbed:0});
     if(target&&!isBoss){target.heartHeld=62;target.status='HEARTFIELD';target.stun=Math.max(target.stun||0,32);}
-    this.burst(x,y,'#ff79bd',38);
-    this.burst(x,y,'#3ce7d2',28);
+    this.burst(x,y,'#ff79bd',isBoss&&this.queenShowcase?.active?8:38);
+    this.burst(x,y,'#3ce7d2',isBoss&&this.queenShowcase?.active?4:28);
     this.shake=Math.max(this.shake,6);
-    this.ui.flash(isBoss?'Queen trapped in a Heartfield!':'HOA ghost trapped in a Heartfield!');
+    this.ui.flash(isBoss?'Queen trapped in a Heartfield!':'HOA ghost trapped in a Heartfield!',{routine:!!this.queenShowcase?.active,channel:this.queenShowcase?.active?'queen':'game'});
   }
 
   updatePositiveFields(dt){
@@ -832,9 +834,9 @@ class Adventure{
         f.detonated=true;
         this.shake=Math.max(this.shake,13);
         this.combatFlash=Math.max(this.combatFlash,22);
-        this.burst(f.x,f.y,'#ff4fb8',82);
-        this.burst(f.x,f.y,'#3ce7d2',58);
-        this.burst(f.x,f.y,'#ffe66d',35);
+        this.burst(f.x,f.y,'#ff4fb8',f.isBoss&&this.queenShowcase?.active?8:82);
+        this.burst(f.x,f.y,'#3ce7d2',f.isBoss&&this.queenShowcase?.active?4:58);
+        this.burst(f.x,f.y,'#ffe66d',f.isBoss&&this.queenShowcase?.active?3:35);
 
         let defeated=false;
         if(f.isBoss){
@@ -852,7 +854,7 @@ class Adventure{
           if(dx*dx+dy*dy<135*135)this.damageEnemy(e,1,'heart');
         }
         this.heartCombo++;
-        this.ui.flash(f.absorbed?`Heartfield burst • +${Math.min(6,f.absorbed*2)} Triangle!`:'Heartfield burst • Triangle charged!');this.sound('heartPop');
+        this.ui.flash(f.absorbed?`Heartfield burst • +${Math.min(6,f.absorbed*2)} Triangle!`:'Heartfield burst • Triangle charged!',{routine:!!this.queenShowcase?.active,channel:this.queenShowcase?.active?'queen':'game'});this.sound('heartPop');
       }
     }
     this.positiveFields=this.positiveFields.filter(f=>f.life>0);
@@ -875,16 +877,16 @@ class Adventure{
       if(target){
         b.stuck=true;b.target=target;b.vx=b.vy=0;b.fuse=34;
         if(target!==this.boss){target.status='COOKIE';target.stun=Math.max(target.stun||0,8)}
-        this.ui.flash('Cookie stuck!');this.burst(b.x,b.y,'#ffe66d',18);continue;
+        this.ui.flash('Cookie stuck!',{routine:!!this.queenShowcase?.active,channel:this.queenShowcase?.active?'queen':'game'});this.burst(b.x,b.y,'#ffe66d',18);continue;
       }
-      if(b.y+b.h>=FLOOR){b.y=FLOOR-b.h;b.vx=b.vy=0;b.stuck=true;b.fuse=30;this.ui.flash('Cookie armed!')}
+      if(b.y+b.h>=FLOOR){b.y=FLOOR-b.h;b.vx=b.vy=0;b.stuck=true;b.fuse=30;this.ui.flash('Cookie armed!',{routine:!!this.queenShowcase?.active,channel:this.queenShowcase?.active?'queen':'game'})}
       if(b.life<=0){b.life=0;this.explodeCookie(b.x+b.w/2,b.y+b.h/2)}
     }
     this.cookieBombs=this.cookieBombs.filter(b=>b.life>0);
   }
 
   explodeCookie(x,y){
-    this.shake=15;this.combatFlash=Math.max(this.combatFlash,20);this.burst(x,y,'#ff9a3c',82);this.burst(x,y,'#ffe66d',48);this.sound('cookie');this.haptic([25,20,55]);
+    this.shake=15;this.combatFlash=Math.max(this.combatFlash,20);this.burst(x,y,'#ff9a3c',this.queenShowcase?.active?10:82);this.burst(x,y,'#ffe66d',this.queenShowcase?.active?6:48);this.sound('cookie');this.haptic([25,20,55]);
     for(const e of this.enemies)if(e.alive&&Math.hypot(e.x-x,e.y-y)<220){e.status='';this.damageEnemy(e,2,'cookie')}
     if(this.boss.active&&this.boss.alive&&Math.hypot(this.boss.x-x,this.boss.y-y)<280)this.damageBoss(2,'Cookie explosion!');
   }
@@ -922,14 +924,17 @@ class Adventure{
 
   damageBoss(amount,message){
     if(!this.boss.active||!this.boss.alive)return;
-    this.sound('bossHit');this.bossHitFlash=12;this.boss.hp-=amount;this.shake=14;this.burst(this.boss.x+60,this.boss.y+65,'#ff4fb8',52);this.ui.flash(message);
-    QuestSurvival.hit('queen-beige',this.boss.hp+amount,Math.max(0,this.boss.hp),message.startsWith('Heartfield')?1:message.startsWith('Cookie')?2:0);
+    const owner=message.startsWith('Heartfield')?1:message.startsWith('Cookie')?2:0,before=this.boss.hp;
+    this.sound(this.queenShowcase?['queenWave','queenHeart','queenCookie'][owner]:'bossHit');this.bossHitFlash=12;this.boss.hp-=amount;this.shake=14;this.burst(this.boss.x+60,this.boss.y+65,this.queenShowcase?['#55e6ff','#ff72bd','#ffca68'][owner]:'#ff4fb8',this.queenShowcase?8:52);this.ui.flash(message,{routine:true,channel:'queen'});
+    QuestSurvival.hit('queen-beige',this.boss.hp+amount,Math.max(0,this.boss.hp),owner);
+    this.queenShowcase?.impact(owner,before,Math.max(0,this.boss.hp));
     if(this.boss.hp<=7)this.boss.phase=Math.max(this.boss.phase,2);
     if(this.boss.hp<=4)this.boss.phase=Math.max(this.boss.phase,3);
     if(this.boss.hp<=0)this.defeatBoss();
   }
 
   updateObjective(){
+    const queenObjective=this.queenShowcase?.objective();if(queenObjective){this.state.objective=queenObjective;return;}
     if(this.boss.active){this.state.objective={title:this.boss.x>7000?'Finish your saved Queen encounter':'Queen of Beige · PCH midpoint',detail:'Defeat the Queen to restore the coast, then continue toward Los Angeles.'};return;}if(this.zone().id!=='la')return;
     if(this.court.active){this.state.objective={title:`Court of Supremes — Phase ${this.court.phase}`,detail:this.court.drain?'Rights Drain ends in '+Math.ceil(this.court.drain/60)+' seconds. Keep moving and dodge scrolls.':'Defeat every judge with your power. Watch the yellow warning before Rights Drain.'};return;}
     const cards=6-this.state.cards,beacons=3-this.state.beacons;
@@ -999,7 +1004,7 @@ class Adventure{
     const midAllowed=this.encounters.queenComplete||this.encounters.pastMid;
     if(this.player.x>4270&&!this.encounters.queenComplete&&!this.encounters.pastMid){
       this.player.x=Math.min(this.player.x,4820);
-      if(!this.boss.active){this.boss.active=true;this.boss.cool=90;this.bossEntranceUntil=t+1000;this.ui.flash('QUEEN OF BEIGE · restore the coast!');this.sound('bossAppear');}
+      if(!this.boss.active){this.boss.active=true;this.boss.cool=90;this.bossEntranceUntil=t+1000;this.ui.flash('QUEEN OF BEIGE · restore the coast!',{channel:'queen'});this.sound(this.queenShowcase?'queenIntro':'bossAppear');}
     }
     const prereq=this.state.cards===6&&this.state.beacons===3&&midAllowed,arenaX=7980;
     if(this.player.x>arenaX&&!prereq){
@@ -1022,7 +1027,7 @@ class Adventure{
         2:'Your happiness exceeds city code.',
         3:'I am writing ALL THREE of you up!'
       };
-      this.ui.flash(phaseLines[phase]||'Absolutely not.');
+      this.ui.flash(phaseLines[phase]||'Absolutely not.',{routine:true,channel:'queen'});
       this.shake=18;
       this.tauntCooldown=130;
     }
@@ -1034,14 +1039,14 @@ class Adventure{
         'Absolutely not.',
         'This neighborhood was beige for a reason.'
       ];
-      this.ui.flash(taunts[Math.floor(Math.random()*taunts.length)]);
+      this.ui.flash(taunts[Math.floor(Math.random()*taunts.length)],{routine:true,channel:'queen'});
       this.tauntCooldown=150;
     }
     if(phase===3&&Math.random()<.006*dt){
       const oldX=this.boss.x;this.boss.x=origin+45+Math.random()*300;this.burst(oldX+60,this.boss.y+70,'#c8b99b',34);this.burst(this.boss.x+60,this.boss.y+70,'#ff4fb8',42);this.shake=11;
     }else{this.boss.x+=this.boss.dir*speed*dt;if(this.boss.x<origin||this.boss.x>origin+360)this.boss.dir*=-1;}
     this.boss.cool-=dt;
-    if(this.boss.cool<=18&&this.boss.cool>0&&!this.boss.warned){this.boss.warned=true;this.sound('warning');this.ui.flash('Queen attack incoming — jump clear!')}
+    if(this.boss.cool<=18&&this.boss.cool>0&&!this.boss.warned){this.boss.warned=true;this.sound('warning');this.ui.flash('Queen attack incoming — jump clear!',{channel:'queen'})}
     if(this.boss.cool<=0){
       this.boss.animUntil=t+300;this.boss.warned=false;
       this.boss.cool=phase===1?85:phase===2?58:42;
@@ -1053,7 +1058,7 @@ class Adventure{
         if(!this.boss.summoned){
           this.boss.summoned=true;
           this.enemies.push({x:4300,y:FLOOR-54,w:52,h:54,vx:1.4,min:4260,max:4460,alive:true},{x:4780,y:FLOOR-54,w:52,h:54,vx:-1.4,min:4700,max:4830,alive:true});
-          this.ui.flash('Phase 3: HOA reinforcements!');
+          this.ui.flash('Phase 3: HOA reinforcements!',{routine:true,channel:'queen'});
         }
       }
     }
@@ -1096,7 +1101,7 @@ class Adventure{
   defeatBoss(){
     if(this.encounters.queenComplete)return;
     QuestMasterArt.defeat('queen-beige',this.boss.x+60,this.boss.y+150,this.clock.time,176);this.encounters.queenComplete=true;if(this.courtReplay?.kind==='queen'){this.returnFromCourtReplay(true);return;}this.boss.hp=0;this.boss.alive=false;this.boss.active=false;this.enemyShots=[];this.state.health=4;QuestSurvival.objective('queen-beige',true);
-    this.zoneBanner={text:'COAST COLOR RESTORED!',until:this.clock.time+3000};this.sound('bossDefeat');this.ui.flash('Queen defeated! The coast is free. Continue to Los Angeles and the Court.',{protectFor:3000});
+    this.queenShowcase?.win();this.zoneBanner={text:'COAST COLOR RESTORED!',until:this.clock.time+3000};this.sound(this.queenShowcase?'queenVictory':'bossDefeat');this.ui.flash('Queen defeated! The coast is free. Continue to Los Angeles and the Court.',{protectFor:3000,channel:'queen'});
     this.state.objective={title:'Continue toward Los Angeles',detail:'Restore the final beacon and confront the Court of Supremes.'};if(this.encounters.finalComplete&&!this.encounters.legacyAccess)this.beginCourtRescue();persistQuest('queen-midpoint');
   }
   beginCourtRescue(){
@@ -1180,11 +1185,12 @@ class Adventure{
     }
   }
   draw(t){
+    this.queenShowcase?.update(t);
     const c=this.ctx;
     c.clearRect(0,0,W,H);
     c.save();
 
-    if(this.shake>0)c.translate((Math.random()-.5)*this.shake,(Math.random()-.5)*this.shake);
+    if(this.shake>0){const shake=this.queenShowcase?.active?(matchMedia("(prefers-reduced-motion: reduce)").matches?0:Math.min(3,this.shake)):this.shake;c.translate((Math.random()-.5)*shake,(Math.random()-.5)*shake);}
 
     const z=this.cameraZoom||1;
     c.translate(W/2,H/2);
@@ -1211,6 +1217,7 @@ class Adventure{
     this.drawPlayer(t);
     this.drawCombatReactions(t);
     this.drawParticles();
+    this.queenShowcase?.draw(c,t);
     c.restore();
 
     // Retro presentation keeps the scene evenly lit.
@@ -1355,8 +1362,15 @@ class Adventure{
       c.stroke();
     }
   }
-  drawWorld(t){for(const z of ZONES)this.drawZone(z,t);if(this.player.x>=5000&&this.player.x<5600){this.ctx.fillStyle='#27233e';this.ctx.fillRect(5060,340,235,35);this.ctx.fillStyle='#ffe5ae';this.ctx.font='bold 20px monospace';this.ctx.fillText('WEST HOLLYWOOD',5070,365)}this.drawGround();for(const p of this.platforms){this.ctx.fillStyle=p.x<3300?'#71405f':p.x<5000?'#3c8890':p.x<6600?'#8b5b9d':'#4a3c6d';this.ctx.beginPath();this.ctx.roundRect(p.x,p.y,p.w,p.h,10);this.ctx.fill();this.ctx.fillStyle='#f8d898';this.ctx.fillRect(p.x,p.y,p.w,4);this.ctx.fillStyle='#29273e';this.ctx.fillRect(p.x,p.y+p.h-3,p.w,3)}}
-  drawGround(){const c=this.ctx;for(const z of ZONES){const colors={home:['#a6603f','#61393a'],hillcrest:['#5d365f','#2f2444'],pch:['#b88959','#5f6d5e'],hollywood:['#76506c','#34283e'],la:['#4a405d','#211d32']}[z.id];const g=c.createLinearGradient(0,FLOOR,0,H);g.addColorStop(0,colors[0]);g.addColorStop(1,colors[1]);c.fillStyle=g;c.fillRect(z.start,FLOOR,z.end-z.start,100);c.strokeStyle='rgba(255,255,255,.12)';for(let x=z.start;x<z.end;x+=110){c.beginPath();c.moveTo(x,FLOOR);c.lineTo(x+55,H);c.stroke()}}}
+  drawWorld(t){
+    for(const z of ZONES)if(z.end>=this.camera-200&&z.start<=this.camera+W+200)this.drawZone(z,t);
+    if(this.player.x>=5000&&this.player.x<5600){this.ctx.fillStyle='#27233e';this.ctx.fillRect(5060,340,235,35);this.ctx.fillStyle='#ffe5ae';this.ctx.font='bold 20px monospace';this.ctx.fillText('WEST HOLLYWOOD',5070,365)}
+    this.drawGround();
+    for(const p of this.platforms){if(p.x+p.w<this.camera-160||p.x>this.camera+W+160)continue;QuestMaterials.slab(this.ctx,p.x,p.y,p.w,p.h,p.x>=6600?'roof':QuestMaterials.districtKind(p.x));}
+  }
+  drawGround(){
+    for(const z of ZONES){const left=Math.max(z.start,Math.floor((this.camera-160)/64)*64),right=Math.min(z.end,Math.ceil((this.camera+W+160)/64)*64);if(right>left)QuestMaterials.districtGround(this.ctx,left,FLOOR,right-left,H-FLOOR,QuestMaterials.districtKind(z.start));}
+  }
   drawZone(z,t){const c=this.ctx;if(z.id==='home'){const im=this.images.home;if(!QuestMasterArt.status().loaded){if(im?.complete&&im.naturalWidth)c.drawImage(im,0,0,1450,720);else this.house(150)}}else if(z.id==='hillcrest'){for(let x=z.start+80;x<z.end;x+=280)this.storefront(x,430,(x/280)%2?'#ff4fb8':'#3ce7d2');this.rainbowCrosswalk(2050);this.drawHillcrestSign()}else if(z.id==='pch'){c.fillStyle='#1aa8c7';c.fillRect(z.start,405,z.end-z.start,215);for(let x=z.start;x<z.end;x+=170){c.strokeStyle='rgba(255,255,255,.55)';c.lineWidth=5;c.beginPath();c.arc(x,470+Math.sin(t*.002+x)*18,90,3.5,5.9);c.stroke()}for(let x=z.start+180;x<z.end;x+=430)this.palm(x,520)}else if(z.id==='hollywood'){for(let x=z.start+100;x<z.end;x+=260)this.storefront(x,340,x<5600?'#c16caa':'#b99462',x<5600?'WEHO':'STUDIO');this.text('HOLLYWOOD',5580,290,42,'rgba(255,255,255,.8)','center')}else{this.drawLosAngeles(t,z)}}
   drawLosAngeles(t,z){
     const c=this.ctx;
@@ -1364,14 +1378,21 @@ class Adventure{
     for(const [x,y,w,h] of skyline){
       const g=c.createLinearGradient(x,y,x,y+h);g.addColorStop(0,'#30244e');g.addColorStop(1,'#15152e');c.fillStyle=g;c.fillRect(x,y,w,h);
       c.fillStyle='rgba(255,218,111,.60)';for(let wy=y+28;wy<y+h-25;wy+=38)for(let wx=x+22;wx<x+w-18;wx+=42)if((wx+wy)%3)c.fillRect(wx,wy,18,11);
+      if(x+w>=this.camera-160&&x<=this.camera+W+160)QuestMaterials.building(c,x,y,w,h);
     }
     c.fillStyle='#231c3e';c.fillRect(7340,112,190,55);c.beginPath();c.moveTo(7365,112);c.lineTo(7435,72);c.lineTo(7505,112);c.fill();
     c.fillStyle='#d9d4ca';c.fillRect(7970,285,185,335);c.fillStyle='#eee8dc';c.beginPath();c.moveTo(7995,285);c.lineTo(8062,205);c.lineTo(8130,285);c.fill();c.fillStyle='#887a70';c.fillRect(8022,330,82,290);
     c.fillStyle='#26243c';c.fillRect(6600,565,2600,55);c.fillStyle='#494765';c.fillRect(6600,590,2600,30);c.strokeStyle='rgba(255,255,255,.48)';c.lineWidth=5;c.setLineDash([55,35]);c.beginPath();c.moveTo(6600,604);c.lineTo(9200,604);c.stroke();c.setLineDash([]);
     const cars=['#ff4f72','#3ce7d2','#ffe66d','#8d5cff','#f7f7f7'];for(let i=0;i<9;i++){const x=6600+((i*390+t*(.12+i*.018))%2550),y=572+(i%2)*25;c.fillStyle=cars[i%cars.length];c.beginPath();c.roundRect(x,y,78,24,8);c.fill();c.fillStyle='rgba(255,255,255,.75)';c.fillRect(x+55,y+6,15,6)}
     for(let x=6720;x<7900;x+=310)this.palm(x,520);
-    c.fillStyle='#16132b';c.beginPath();c.roundRect(6810,360,300,95,14);c.fill();const rainbow=['#ff4b4b','#ff9f43','#ffe66d','#49d17d','#45a3ff','#a55cff'];rainbow.forEach((co,i)=>{c.fillStyle=co;c.fillRect(6830,378+i*9,260,9)});this.text('LOS ANGELES',6960,440,18,'#fff','center');
-    c.fillStyle='#f7f4ef';c.beginPath();c.roundRect(7440,330,270,100,12);c.fill();this.text('LA BLADE',7575,370,28,'#251c38','center');this.text('PRIDE LIVES HERE',7575,405,12,'#ff4fb8','center');
+    const rainbow=['#ff4b4b','#ff9f43','#ffe66d','#49d17d','#45a3ff','#a55cff'];
+    // Original geographic gateway; scenery only, with no collision or progression changes.
+    c.save();c.fillStyle='#111327';c.fillRect(6780,354,360,108);rainbow.forEach((co,i)=>{c.fillStyle=co;c.fillRect(6786,360+i*7,348,7)});
+    c.fillStyle='#111327';c.fillRect(6786,404,348,52);c.font='bold 29px monospace';c.textAlign='center';c.textBaseline='middle';c.fillStyle='#fff5cf';c.fillText('CITY OF ANGELS',6960,430);
+    c.fillStyle='#14162b';c.fillRect(7380,298,400,160);c.fillRect(7394,458,12,60);c.fillRect(7754,458,12,60);
+    c.strokeStyle='#56e5ea';c.lineWidth=4;c.strokeRect(7386,304,388,148);c.strokeStyle='#ff69bd';c.lineWidth=3;c.strokeRect(7394,312,372,132);
+    c.font='bold 48px monospace';c.fillStyle='#e4ffff';c.fillText('DOWNTOWN LA',7580,347);c.font='bold 34px monospace';c.fillStyle='#ff8dcc';c.fillText('PRIDE LIVES HERE',7580,389);
+    c.font='bold 14px monospace';c.fillStyle='#fff5cf';c.fillText('3Dudes1Life  > CITY HALL',7580,425);c.restore();
     c.fillStyle='rgba(18,13,35,.90)';c.beginPath();c.roundRect(7830,410,145,210,18);c.fill();rainbow.forEach((co,i)=>{c.fillStyle=co;c.fillRect(7850+i*18,438,14,142)});this.text(this.state.cards===6&&this.state.beacons===3?'CITY HALL OPEN':'RESTORE COLOR',7902,600,12,'#fff','center');
     // Remastered City Hall: layered stone, depth, windows, stairs and architectural trim.
     c.save();
@@ -1658,6 +1679,7 @@ class Adventure{
     for(const wx of [x+22,x+121]){c.fillStyle='#d9c5ad';c.fillRect(wx-3,y+52,76,87);c.fillStyle='#33687c';c.fillRect(wx,y+55,70,80);c.fillStyle='#70b8c5';c.fillRect(wx+4,y+59,62,24);c.fillStyle='#9fd1d2';c.fillRect(wx+8,y+61,4,53);c.fillRect(wx+14,y+61,3,32);c.fillStyle='#363450';c.fillRect(wx+34,y+55,4,80);c.fillRect(wx,y+92,70,4);}
     c.fillStyle='#cfa87f';c.fillRect(x+84,FLOOR-95,54,95);c.fillStyle='#241e36';c.fillRect(x+89,FLOOR-91,44,91);c.fillStyle='#92bac5';c.fillRect(x+94,FLOOR-85,34,47);c.fillStyle='#ffe1a4';c.fillRect(x+125,FLOOR-33,4,4);c.fillStyle='#d6b597';c.fillRect(x+78,FLOOR-6,66,6);
     c.fillStyle='#fff0da';c.font='bold 15px monospace';c.textAlign='center';c.fillText(label||(x%560?'CAFÉ':'PRIDE'),x+110,y+170);c.fillStyle='#29243d';c.fillRect(x+8,FLOOR-28,27,28);c.fillStyle='#427b63';for(let i=0;i<4;i++)c.fillRect(x+5+i*7,FLOOR-38-i%2*7,10,15);
+    QuestMaterials.facade(c,x,y,220,FLOOR-y,x<3300?'walk':'studio');
     c.fillStyle='#e5d2be';c.fillRect(x+203,y+43,3,68);['#ec5a77','#eda655','#eddb78','#6ac18a','#69a7ce','#aa7bc7'].forEach((co,i)=>{c.fillStyle=co;c.fillRect(x+168,y+45+i*5,35,5)});
   }
   // Original pixel interpretation of the suspended University/Fifth gateway sign.
@@ -1949,11 +1971,11 @@ class Adventure{
       }
     }
 
-    if(this.arenaPulse>0){
+    if(this.arenaPulse>0&&!(this.queenShowcase?.active&&matchMedia("(prefers-reduced-motion: reduce)").matches)){
       c.fillStyle=`rgba(255,79,184,${clamp(this.arenaPulse/90,0,.18)})`;
       c.fillRect(this.camera,0,W,H);
     }
-    if(this.combatFlash>0){
+    if(this.combatFlash>0&&!(this.queenShowcase?.active&&matchMedia("(prefers-reduced-motion: reduce)").matches)){
       c.globalCompositeOperation='screen';
       c.fillStyle=`rgba(255,230,109,${clamp(this.combatFlash/80,0,.15)})`;
       c.fillRect(this.camera,0,W,H);
@@ -1965,7 +1987,7 @@ class Adventure{
     this.drawCaptiveZoey(t);
     if(!this.boss.alive)return;
     const c=this.ctx,b=this.boss,phase=this.boss.phase;
-    if(QuestMasterArt.draw(c,'queen-beige',b.x+b.w/2,b.y+b.h,t,176,{moving:b.active,flip:b.warned||t<(b.animUntil||0)?true:b.dir<0,flash:this.bossHitFlash>0,pose:this.bossHitFlash>0?'hurt':t<(b.transformUntil||0)?'transform':b.warned?'prepare':t<(b.animUntil||0)?'attack':null})){if(b.warned)QuestMasterArt.warning(c,b.x+56,b.y-40);return;}
+    if(QuestMasterArt.draw(c,'queen-beige',b.x+b.w/2,b.y+b.h,t,176,{moving:b.active,flip:b.warned||t<(b.animUntil||0)?true:b.dir<0,flash:this.queenShowcase?.active?this.bossHitFlash>10:this.bossHitFlash>0,pose:this.queenShowcase?.pose(t)||(this.bossHitFlash>0?'hurt':t<(b.transformUntil||0)?'transform':b.warned?'prepare':t<(b.animUntil||0)?'attack':null)})){if(b.warned)QuestMasterArt.warning(c,b.x+56,b.y-40);return;}
     const entrance=this.bossEntranceUntil>t;
     const entranceProgress=entrance?clamp(1-(this.bossEntranceUntil-t)/1900,0,1):1;
     const strut=Math.sin(t*.012)*3;
@@ -2117,7 +2139,7 @@ class Adventure{
   drawPlayer(t){return QuestCore.drawDude(this.ctx,{images:this.images,dudeIndex:this.state.dude,player:this.player,time:t,groundY:FLOOR})}
   sprite(im,x,y,frame,fw,fh,w,h,flip){if(!im||!im.complete||!im.naturalWidth)return false;const count=Math.max(1,Math.floor(im.naturalWidth/fw));frame%=count;this.ctx.save();this.ctx.translate(x+(flip?w:0),y);this.ctx.scale(flip?-1:1,1);this.ctx.drawImage(im,frame*fw,0,fw,Math.min(fh,im.naturalHeight),0,0,w,h);this.ctx.restore();return true}
   fallbackHero(){const c=this.ctx,p=this.player,d=DUDES[this.state.dude];c.fillStyle='#b87855';c.beginPath();c.arc(p.x+22,p.y+15,15,0,Math.PI*2);c.fill();c.fillStyle=d.color;c.beginPath();c.roundRect(p.x+5,p.y+28,34,38,9);c.fill();c.fillStyle=d.accent;c.fillRect(p.x+18,p.y+31,7,30);c.fillStyle='#211a34';c.fillRect(p.x+8,p.y+63,11,17);c.fillRect(p.x+26,p.y+63,11,17)}
-  burst(x,y,color,n){for(let i=0;i<n;i++)this.particles.push({x,y,vx:(Math.random()-.5)*8,vy:(Math.random()-.8)*8,life:40+Math.random()*55,color,s:2+Math.random()*5})}
+  burst(x,y,color,n){if(this.queenShowcase?.active)n=Math.min(n,8);for(let i=0;i<n;i++)this.particles.push({x,y,vx:(Math.random()-.5)*8,vy:(Math.random()-.8)*8,life:40+Math.random()*55,color,s:2+Math.random()*5})}
   updateParticles(dt){for(const p of this.particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=.18*dt;p.life-=dt}this.particles=this.particles.filter(p=>p.life>0)}
   drawParticles(){
     const c=this.ctx;
@@ -2218,7 +2240,7 @@ class Adventure{
       ['Daniel: Sending love!','Daniel: Heartfield ready.'],
       ['Caleb: I brought snacks.','Caleb: Sticky cookie ready.']
     ];
-    const line=lines[this.state.dude][Math.floor(Math.random()*lines[this.state.dude].length)];this.ui.flash(line);this.powerFlash=this.state.dude===1?0:6;
+    const line=lines[this.state.dude][Math.floor(Math.random()*lines[this.state.dude].length)];this.ui.flash(line,{routine:!!this.queenShowcase?.active});this.powerFlash=this.state.dude===1?0:6;
     // Character-specific arrival effects. Daniel has no body-centered visual effect.
     if(this.state.dude===0)this.burst(this.player.x+22,this.player.y+34,'#ffe66d',12);
     else if(this.state.dude===2)this.burst(this.player.x+22,this.player.y+48,'#ff9a3c',10);
@@ -2650,7 +2672,7 @@ qs('passportClose').onclick=()=>closeFeatureOverlay('passportOverlay');
 qs('photoCapture').onclick=()=>{
   try{
     const link=document.createElement('a');
-    link.download=`3Dudes1Quest-SoCal-${Date.now()}.png`;
+    link.download=`3Dudes1Life-The-Quest-SoCal-${Date.now()}.png`;
     link.href=canvas.toDataURL('image/png');
     link.click();
     game.showPetMoment('Photo saved!','Your SoCal adventure moment is ready.','📸');

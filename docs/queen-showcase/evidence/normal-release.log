@@ -1,0 +1,6 @@
+PASS normal Queen route desktop-legacy team activation false
+PASS normal Queen route desktop-survival team activation true
+PASS normal Queen route mobile-legacy team activation false
+PASS normal Queen route mobile-survival team activation true
+PASS normal Queen route compact-legacy team activation false
+PASS normal Queen route compact-survival team activation true

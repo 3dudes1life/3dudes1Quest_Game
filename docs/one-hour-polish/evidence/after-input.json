@@ -1,0 +1,1710 @@
+{
+  "baseline": false,
+  "results": [
+    {
+      "world": "socal",
+      "survival": false,
+      "begin": {
+        "x": 150,
+        "y": 548,
+        "dude": 0,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "cards": 0,
+        "beacons": 0,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "socal",
+          "cursor": 2,
+          "playing": true,
+          "completed": false,
+          "voices": 5,
+          "musicVoices": 5,
+          "sfxVoices": 0,
+          "ahead": 0.29700000000000004,
+          "peakVoices": 7,
+          "scheduled": 10,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1
+          },
+          "signalPeak": 0.1084730252623558,
+          "rms": 0.045359868440621634
+        }
+      },
+      "moved": {
+        "x": 209.6599999999999,
+        "y": 431.52000000000015,
+        "dude": 1,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "cards": 0,
+        "beacons": 0,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "socal",
+          "cursor": 3,
+          "playing": true,
+          "completed": false,
+          "voices": 6,
+          "musicVoices": 4,
+          "sfxVoices": 2,
+          "ahead": 0.2440000000000001,
+          "peakVoices": 7,
+          "scheduled": 18,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1,
+            "jump": 1,
+            "ricochet": 1,
+            "switch": 1
+          },
+          "signalPeak": 0.12016253918409348,
+          "rms": 0.045703689834534225
+        }
+      },
+      "queues": {
+        "jump": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "power": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "cancelled": true,
+        "other": true,
+        "cleared": true
+      },
+      "bounds": [
+        {
+          "x": 11,
+          "y": 173,
+          "width": 58,
+          "height": 58,
+          "top": 173,
+          "right": 69,
+          "bottom": 231,
+          "left": 11
+        },
+        {
+          "x": 74,
+          "y": 173,
+          "width": 58,
+          "height": 58,
+          "top": 173,
+          "right": 132,
+          "bottom": 231,
+          "left": 74
+        },
+        {
+          "x": 608,
+          "y": 110,
+          "width": 58,
+          "height": 58,
+          "top": 110,
+          "right": 666,
+          "bottom": 168,
+          "left": 608
+        },
+        {
+          "x": 671,
+          "y": 110,
+          "width": 58,
+          "height": 58,
+          "top": 110,
+          "right": 729,
+          "bottom": 168,
+          "left": 671
+        },
+        {
+          "x": 608,
+          "y": 173,
+          "width": 58,
+          "height": 58,
+          "top": 173,
+          "right": 666,
+          "bottom": 231,
+          "left": 608
+        }
+      ],
+      "saved": {
+        "x": 245.50110867481118,
+        "y": 500.4000000000002,
+        "dude": 1,
+        "paused": true,
+        "health": 4,
+        "score": 0,
+        "cards": 0,
+        "beacons": 0,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "socal",
+          "cursor": 8,
+          "playing": true,
+          "completed": false,
+          "voices": 6,
+          "musicVoices": 5,
+          "sfxVoices": 1,
+          "ahead": 0.2809999999999997,
+          "peakVoices": 7,
+          "scheduled": 35,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 4,
+            "jump": 1,
+            "ricochet": 1,
+            "switch": 1
+          },
+          "signalPeak": 0.09523508697748184,
+          "rms": 0.04450944270440054
+        }
+      },
+      "restored": {
+        "x": 245.50110867481118,
+        "y": 502.56000000000023,
+        "dude": 1,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "cards": 0,
+        "beacons": 0,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "title",
+          "cursor": 1,
+          "playing": true,
+          "completed": false,
+          "voices": 4,
+          "musicVoices": 3,
+          "sfxVoices": 1,
+          "ahead": 0.24028735632183906,
+          "peakVoices": 4,
+          "scheduled": 4,
+          "dropped": 0,
+          "transitions": 1,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1
+          },
+          "signalPeak": 0.08270415663719177,
+          "rms": 0.022445415148511498
+        }
+      },
+      "method": "Native keyboard/CDP overlapping touches, switching, viewport rotation and menu/reload. Queue timing and window blur are separately controlled fixtures; not device background certification."
+    },
+    {
+      "world": "tahoe",
+      "survival": false,
+      "begin": {
+        "x": 250,
+        "y": 498,
+        "dude": 0,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 250,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "tahoe",
+          "cursor": 1,
+          "playing": true,
+          "completed": false,
+          "voices": 2,
+          "musicVoices": 2,
+          "sfxVoices": 0,
+          "ahead": 0.13976190476190478,
+          "peakVoices": 7,
+          "scheduled": 7,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1
+          },
+          "signalPeak": 0.09032082557678223,
+          "rms": 0.04545984755638875
+        }
+      },
+      "moved": {
+        "x": 315.35999999999996,
+        "y": 377.6000000000001,
+        "dude": 1,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 250,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "tahoe",
+          "cursor": 2,
+          "playing": true,
+          "completed": false,
+          "voices": 4,
+          "musicVoices": 2,
+          "sfxVoices": 2,
+          "ahead": 0.12185714285714283,
+          "peakVoices": 7,
+          "scheduled": 14,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1,
+            "jump": 1,
+            "ricochet": 1,
+            "switch": 1
+          },
+          "signalPeak": 0.165791317820549,
+          "rms": 0.06102264926043438
+        }
+      },
+      "queues": {
+        "jump": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "power": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "cancelled": true,
+        "other": true,
+        "cleared": true
+      },
+      "bounds": [
+        {
+          "x": 11,
+          "y": 173,
+          "width": 58,
+          "height": 58,
+          "top": 173,
+          "right": 69,
+          "bottom": 231,
+          "left": 11
+        },
+        {
+          "x": 74,
+          "y": 173,
+          "width": 58,
+          "height": 58,
+          "top": 173,
+          "right": 132,
+          "bottom": 231,
+          "left": 74
+        },
+        {
+          "x": 608,
+          "y": 110,
+          "width": 58,
+          "height": 58,
+          "top": 110,
+          "right": 666,
+          "bottom": 168,
+          "left": 608
+        },
+        {
+          "x": 671,
+          "y": 110,
+          "width": 58,
+          "height": 58,
+          "top": 110,
+          "right": 729,
+          "bottom": 168,
+          "left": 671
+        },
+        {
+          "x": 608,
+          "y": 173,
+          "width": 58,
+          "height": 58,
+          "top": 173,
+          "right": 666,
+          "bottom": 231,
+          "left": 608
+        }
+      ],
+      "saved": {
+        "x": 354.9836286748112,
+        "y": 461.60000000000014,
+        "dude": 1,
+        "paused": true,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 250,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "tahoe",
+          "cursor": 7,
+          "playing": true,
+          "completed": false,
+          "voices": 5,
+          "musicVoices": 4,
+          "sfxVoices": 1,
+          "ahead": 0.345857142857143,
+          "peakVoices": 9,
+          "scheduled": 32,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 4,
+            "jump": 1,
+            "ricochet": 1,
+            "switch": 1
+          },
+          "signalPeak": 0.044378191232681274,
+          "rms": 0.02141325293742958
+        }
+      },
+      "restored": {
+        "x": 250,
+        "y": 498,
+        "dude": 1,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 250,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "title",
+          "cursor": 1,
+          "playing": true,
+          "completed": false,
+          "voices": 4,
+          "musicVoices": 3,
+          "sfxVoices": 1,
+          "ahead": 0.2936206896551724,
+          "peakVoices": 4,
+          "scheduled": 4,
+          "dropped": 0,
+          "transitions": 1,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1
+          },
+          "signalPeak": 0,
+          "rms": 0
+        }
+      },
+      "method": "Native keyboard/CDP overlapping touches, switching, viewport rotation and menu/reload. Queue timing and window blur are separately controlled fixtures; not device background certification."
+    },
+    {
+      "world": "alaska",
+      "survival": false,
+      "begin": {
+        "x": 160,
+        "y": 548,
+        "dude": 0,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 160,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "alaska",
+          "cursor": 2,
+          "playing": true,
+          "completed": false,
+          "voices": 5,
+          "musicVoices": 4,
+          "sfxVoices": 1,
+          "ahead": 0.3348787878787879,
+          "peakVoices": 9,
+          "scheduled": 11,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "switch": 1,
+            "menu": 1
+          },
+          "signalPeak": 0.18100762367248535,
+          "rms": 0.07616703734682566
+        }
+      },
+      "moved": {
+        "x": 225.3599999999999,
+        "y": 427.60000000000014,
+        "dude": 1,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 160,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "alaska",
+          "cursor": 3,
+          "playing": true,
+          "completed": false,
+          "voices": 7,
+          "musicVoices": 5,
+          "sfxVoices": 2,
+          "ahead": 0.30615151515151523,
+          "peakVoices": 9,
+          "scheduled": 19,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "switch": 2,
+            "menu": 1,
+            "jump": 1,
+            "ricochet": 1
+          },
+          "signalPeak": 0.15971386432647705,
+          "rms": 0.05866206528889644
+        }
+      },
+      "queues": {
+        "jump": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "power": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "cancelled": true,
+        "other": true,
+        "cleared": true
+      },
+      "bounds": [
+        {
+          "x": 11,
+          "y": 173,
+          "width": 58,
+          "height": 58,
+          "top": 173,
+          "right": 69,
+          "bottom": 231,
+          "left": 11
+        },
+        {
+          "x": 74,
+          "y": 173,
+          "width": 58,
+          "height": 58,
+          "top": 173,
+          "right": 132,
+          "bottom": 231,
+          "left": 74
+        },
+        {
+          "x": 608,
+          "y": 110,
+          "width": 58,
+          "height": 58,
+          "top": 110,
+          "right": 666,
+          "bottom": 168,
+          "left": 608
+        },
+        {
+          "x": 671,
+          "y": 110,
+          "width": 58,
+          "height": 58,
+          "top": 110,
+          "right": 729,
+          "bottom": 168,
+          "left": 671
+        },
+        {
+          "x": 608,
+          "y": 173,
+          "width": 58,
+          "height": 58,
+          "top": 173,
+          "right": 666,
+          "bottom": 231,
+          "left": 608
+        }
+      ],
+      "saved": {
+        "x": 264.98362867481114,
+        "y": 511.6000000000002,
+        "dude": 1,
+        "paused": true,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 160,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "alaska",
+          "cursor": 8,
+          "playing": false,
+          "completed": false,
+          "voices": 5,
+          "musicVoices": 4,
+          "sfxVoices": 1,
+          "ahead": 0.3188787878787879,
+          "peakVoices": 9,
+          "scheduled": 36,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "switch": 2,
+            "menu": 4,
+            "jump": 1,
+            "ricochet": 1
+          },
+          "signalPeak": 0.09556490927934647,
+          "rms": 0.04427598575254859
+        }
+      },
+      "restored": {
+        "x": 160,
+        "y": 548,
+        "dude": 1,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 160,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": null,
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "alaska",
+          "cursor": 1,
+          "playing": true,
+          "completed": false,
+          "voices": 9,
+          "musicVoices": 6,
+          "sfxVoices": 3,
+          "ahead": 0.26227272727272727,
+          "peakVoices": 9,
+          "scheduled": 9,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "switch": 1,
+            "menu": 1
+          },
+          "signalPeak": 0,
+          "rms": 0
+        }
+      },
+      "method": "Native keyboard/CDP overlapping touches, switching, viewport rotation and menu/reload. Queue timing and window blur are separately controlled fixtures; not device background certification."
+    },
+    {
+      "world": "socal",
+      "survival": true,
+      "begin": {
+        "x": 150,
+        "y": 548,
+        "dude": 0,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "cards": 0,
+        "beacons": 0,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "socal",
+          "cursor": 2,
+          "playing": true,
+          "completed": false,
+          "voices": 5,
+          "musicVoices": 5,
+          "sfxVoices": 0,
+          "ahead": 0.29700000000000004,
+          "peakVoices": 6,
+          "scheduled": 10,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1
+          },
+          "signalPeak": 0.1084730252623558,
+          "rms": 0.045359868440621634
+        }
+      },
+      "moved": {
+        "x": 209.6599999999999,
+        "y": 431.52000000000015,
+        "dude": 1,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "cards": 0,
+        "beacons": 0,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "socal",
+          "cursor": 3,
+          "playing": true,
+          "completed": false,
+          "voices": 6,
+          "musicVoices": 4,
+          "sfxVoices": 2,
+          "ahead": 0.25466666666666676,
+          "peakVoices": 8,
+          "scheduled": 18,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1,
+            "jump": 1,
+            "ricochet": 1,
+            "switch": 1
+          },
+          "signalPeak": 0.12161385267972946,
+          "rms": 0.04908581402021736
+        }
+      },
+      "queues": {
+        "jump": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "power": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "cancelled": true,
+        "other": true,
+        "cleared": true
+      },
+      "bounds": [
+        {
+          "x": 11,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 56,
+          "bottom": 231,
+          "left": 11
+        },
+        {
+          "x": 61,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 106,
+          "bottom": 231,
+          "left": 61
+        },
+        {
+          "x": 634,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 679,
+          "bottom": 181,
+          "left": 634
+        },
+        {
+          "x": 684,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 729,
+          "bottom": 181,
+          "left": 684
+        },
+        {
+          "x": 634,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 679,
+          "bottom": 231,
+          "left": 634
+        }
+      ],
+      "saved": {
+        "x": 245.50110867481118,
+        "y": 500.4000000000002,
+        "dude": 1,
+        "paused": true,
+        "health": 4,
+        "score": 0,
+        "cards": 0,
+        "beacons": 0,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "socal",
+          "cursor": 8,
+          "playing": true,
+          "completed": false,
+          "voices": 6,
+          "musicVoices": 5,
+          "sfxVoices": 1,
+          "ahead": 0.2756666666666665,
+          "peakVoices": 8,
+          "scheduled": 35,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 4,
+            "jump": 1,
+            "ricochet": 1,
+            "switch": 1
+          },
+          "signalPeak": 0.09541614353656769,
+          "rms": 0.045068742720295395
+        }
+      },
+      "restored": {
+        "x": 245.50110867481118,
+        "y": 502.56000000000023,
+        "dude": 1,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "cards": 0,
+        "beacons": 0,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "socal",
+          "cursor": 1,
+          "playing": true,
+          "completed": false,
+          "voices": 7,
+          "musicVoices": 6,
+          "sfxVoices": 1,
+          "ahead": 0.24333333333333335,
+          "peakVoices": 7,
+          "scheduled": 7,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1
+          },
+          "signalPeak": 0.08270415663719177,
+          "rms": 0.022445415166917847
+        }
+      },
+      "method": "Native keyboard/CDP overlapping touches, switching, viewport rotation and menu/reload. Queue timing and window blur are separately controlled fixtures; not device background certification."
+    },
+    {
+      "world": "tahoe",
+      "survival": true,
+      "begin": {
+        "x": 250,
+        "y": 498,
+        "dude": 1,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 250,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "tahoe",
+          "cursor": 1,
+          "playing": true,
+          "completed": false,
+          "voices": 2,
+          "musicVoices": 2,
+          "sfxVoices": 0,
+          "ahead": 0.13976190476190478,
+          "peakVoices": 7,
+          "scheduled": 7,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1
+          },
+          "signalPeak": 0.09032082557678223,
+          "rms": 0.04545984752937846
+        }
+      },
+      "moved": {
+        "x": 313.2199999999999,
+        "y": 384.6000000000001,
+        "dude": 2,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 250,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "tahoe",
+          "cursor": 2,
+          "playing": true,
+          "completed": false,
+          "voices": 5,
+          "musicVoices": 2,
+          "sfxVoices": 3,
+          "ahead": 0.12185714285714283,
+          "peakVoices": 7,
+          "scheduled": 14,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1,
+            "jump": 1,
+            "heart": 1,
+            "switch": 1
+          },
+          "signalPeak": 0.18318869173526764,
+          "rms": 0.0615210404021825
+        }
+      },
+      "queues": {
+        "jump": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "power": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "cancelled": true,
+        "other": true,
+        "cleared": true
+      },
+      "bounds": [
+        {
+          "x": 11,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 56,
+          "bottom": 231,
+          "left": 11
+        },
+        {
+          "x": 61,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 106,
+          "bottom": 231,
+          "left": 61
+        },
+        {
+          "x": 634,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 679,
+          "bottom": 181,
+          "left": 634
+        },
+        {
+          "x": 684,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 729,
+          "bottom": 181,
+          "left": 684
+        },
+        {
+          "x": 634,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 679,
+          "bottom": 231,
+          "left": 634
+        }
+      ],
+      "saved": {
+        "x": 353.46972090901505,
+        "y": 479.10000000000014,
+        "dude": 2,
+        "paused": true,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 250,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "tahoe",
+          "cursor": 7,
+          "playing": true,
+          "completed": false,
+          "voices": 5,
+          "musicVoices": 4,
+          "sfxVoices": 1,
+          "ahead": 0.34052380952380956,
+          "peakVoices": 9,
+          "scheduled": 32,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 4,
+            "jump": 1,
+            "heart": 1,
+            "switch": 1
+          },
+          "signalPeak": 0.0424293577671051,
+          "rms": 0.021550615279687182
+        }
+      },
+      "restored": {
+        "x": 250,
+        "y": 498,
+        "dude": 2,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 250,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "title",
+          "cursor": 1,
+          "playing": true,
+          "completed": false,
+          "voices": 4,
+          "musicVoices": 3,
+          "sfxVoices": 1,
+          "ahead": 0.2936206896551724,
+          "peakVoices": 4,
+          "scheduled": 4,
+          "dropped": 0,
+          "transitions": 1,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "menu": 1
+          },
+          "signalPeak": 0,
+          "rms": 0
+        }
+      },
+      "method": "Native keyboard/CDP overlapping touches, switching, viewport rotation and menu/reload. Queue timing and window blur are separately controlled fixtures; not device background certification."
+    },
+    {
+      "world": "alaska",
+      "survival": true,
+      "begin": {
+        "x": 160,
+        "y": 548,
+        "dude": 2,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 160,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "alaska",
+          "cursor": 2,
+          "playing": true,
+          "completed": false,
+          "voices": 5,
+          "musicVoices": 4,
+          "sfxVoices": 1,
+          "ahead": 0.3348787878787879,
+          "peakVoices": 9,
+          "scheduled": 11,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "switch": 1,
+            "menu": 1
+          },
+          "signalPeak": 0.18100762367248535,
+          "rms": 0.07616703734682566
+        }
+      },
+      "moved": {
+        "x": 224.85999999999999,
+        "y": 441.6000000000001,
+        "dude": 0,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 160,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "alaska",
+          "cursor": 3,
+          "playing": true,
+          "completed": false,
+          "voices": 7,
+          "musicVoices": 5,
+          "sfxVoices": 2,
+          "ahead": 0.30615151515151523,
+          "peakVoices": 9,
+          "scheduled": 19,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "switch": 2,
+            "menu": 1,
+            "jump": 1,
+            "cookie": 1
+          },
+          "signalPeak": 0.15971386432647705,
+          "rms": 0.058667868751627814
+        }
+      },
+      "queues": {
+        "jump": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "power": {
+          "queued": true,
+          "once": true,
+          "right": true
+        },
+        "cancelled": true,
+        "other": true,
+        "cleared": true
+      },
+      "bounds": [
+        {
+          "x": 11,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 56,
+          "bottom": 231,
+          "left": 11
+        },
+        {
+          "x": 61,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 106,
+          "bottom": 231,
+          "left": 61
+        },
+        {
+          "x": 634,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 679,
+          "bottom": 181,
+          "left": 634
+        },
+        {
+          "x": 684,
+          "y": 136,
+          "width": 45,
+          "height": 45,
+          "top": 136,
+          "right": 729,
+          "bottom": 181,
+          "left": 684
+        },
+        {
+          "x": 634,
+          "y": 186,
+          "width": 45,
+          "height": 45,
+          "top": 186,
+          "right": 679,
+          "bottom": 231,
+          "left": 634
+        }
+      ],
+      "saved": {
+        "x": 265.98885926032096,
+        "y": 546.6000000000001,
+        "dude": 0,
+        "paused": true,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 160,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "alaska",
+          "cursor": 8,
+          "playing": false,
+          "completed": false,
+          "voices": 5,
+          "musicVoices": 4,
+          "sfxVoices": 1,
+          "ahead": 0.3188787878787879,
+          "peakVoices": 9,
+          "scheduled": 36,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "switch": 2,
+            "menu": 4,
+            "jump": 1,
+            "cookie": 1
+          },
+          "signalPeak": 0.09556490927934647,
+          "rms": 0.04427598575254859
+        }
+      },
+      "restored": {
+        "x": 160,
+        "y": 548,
+        "dude": 0,
+        "paused": false,
+        "health": 4,
+        "score": 0,
+        "checkpoint": 160,
+        "input": [
+          false,
+          false,
+          false
+        ],
+        "team": {
+          "hp": [
+            4,
+            4,
+            4
+          ],
+          "charge": 0,
+          "contributions": [
+            false,
+            false,
+            false
+          ]
+        },
+        "audio": {
+          "initialized": true,
+          "state": "running",
+          "blocked": false,
+          "track": "alaska",
+          "cursor": 1,
+          "playing": true,
+          "completed": false,
+          "voices": 9,
+          "musicVoices": 6,
+          "sfxVoices": 3,
+          "ahead": 0.26227272727272727,
+          "peakVoices": 9,
+          "scheduled": 9,
+          "dropped": 0,
+          "transitions": 2,
+          "schedulers": 1,
+          "settings": {
+            "music": true,
+            "sfx": true,
+            "musicVolume": 0.32,
+            "sfxVolume": 0.55,
+            "mute": false
+          },
+          "events": {
+            "switch": 1,
+            "menu": 1
+          },
+          "signalPeak": 0,
+          "rms": 0
+        }
+      },
+      "method": "Native keyboard/CDP overlapping touches, switching, viewport rotation and menu/reload. Queue timing and window blur are separately controlled fixtures; not device background certification."
+    }
+  ],
+  "physicalDevice": "NOT TESTED"
+}
