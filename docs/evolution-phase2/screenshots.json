@@ -1,0 +1,1391 @@
+{
+  "count": 198,
+  "screenshots": [
+    {
+      "file": "alaska-frost-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 571985,
+      "sha256": "26ff050e3adda942645dc269ea0edc2a2f0a03ead5c394ba568d4adf25b4e036"
+    },
+    {
+      "file": "alaska-frost-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 572221,
+      "sha256": "97a80b2248ab3f5f4259d56f853770c80110c0a7e518b84d3a44cdfc95d929d7"
+    },
+    {
+      "file": "alaska-frost-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 258817,
+      "sha256": "862a5365fb72ffd4b577e9b2bbcbf1aec9341e85724eae9a40a6fd226678de7b"
+    },
+    {
+      "file": "alaska-frost-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 243122,
+      "sha256": "c4dcf10b10efd3529e292689d0a77c3a1eac00dc990fb8214d4105e06b32167f"
+    },
+    {
+      "file": "alaska-glacier-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 448983,
+      "sha256": "06d9240679777015d801c5fa972b699b1c362f314551a72c334cf9e2470004bc"
+    },
+    {
+      "file": "alaska-glacier-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 447908,
+      "sha256": "3768a0b0809befcf79955482c3950230e6de6031d91f59ff5fc7f60f0a17ee31"
+    },
+    {
+      "file": "alaska-glacier-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 210182,
+      "sha256": "6908c93de6eb8ffcbab646a7ad7ae438f9948441b43c14ebef642ac8622f4273"
+    },
+    {
+      "file": "alaska-glacier-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 194794,
+      "sha256": "26e9d2168d2b5f283a702dcdac246186d1de6e9fb292c5e8f0302a1e6d7c5b8d"
+    },
+    {
+      "file": "alaska-ice-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 518487,
+      "sha256": "f76ce1b58edfa1a73d12572bf4e489371fc93e8f662fa2939c0b7975a24a7820"
+    },
+    {
+      "file": "alaska-ice-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 517794,
+      "sha256": "dbf71b0c28a8fb986780cc0b930b1dfb3d7661812386446400bda4348d0f2747"
+    },
+    {
+      "file": "alaska-ice-legacy-740x240-after.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 133529,
+      "sha256": "548150b376df76d79d8757c86884c355e968fc428d2aef48e0ac2b93d0d53f4e"
+    },
+    {
+      "file": "alaska-ice-legacy-740x240-before.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 57628,
+      "sha256": "b6fd53364cd364255b987b7e16da96ac8df9df16ec47608970a4d191b6c1904d"
+    },
+    {
+      "file": "alaska-ice-legacy-740x280-after.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 173770,
+      "sha256": "1b512cf2cfb0dabdd40d2fcbd8214f0ff4529b6246761da1421d1f5439827420"
+    },
+    {
+      "file": "alaska-ice-legacy-740x280-before.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 91764,
+      "sha256": "0656c015f283073f34a275aa3c25afddee1834f53ab7ae02612234c09f70fbf4"
+    },
+    {
+      "file": "alaska-ice-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 247564,
+      "sha256": "be126a8bd47d706e7d206d8767c33c58bbe9a4362926af28ae8385a8af87cc11"
+    },
+    {
+      "file": "alaska-ice-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 231811,
+      "sha256": "e872c2750ed2ae97e03aef32b99067c7f7b856acc8e785164a66d41efd29717f"
+    },
+    {
+      "file": "alaska-ice-legacy-932x430-after.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 301761,
+      "sha256": "8f81bda5b70ae0d6545f8d9de27b73118ae61e4cfd4583a2f3df7ceb0145d1a3"
+    },
+    {
+      "file": "alaska-ice-legacy-932x430-before.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 284996,
+      "sha256": "3004e6a853dbcb781e748b5fa1c16ef8190c6529799cb24ca7394ec86f3905c5"
+    },
+    {
+      "file": "alaska-ice-survival-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 510699,
+      "sha256": "43c4481574d16e7a28b694970ba84acb1f9b448cf6e2a5bb3b6bb52ba145547b"
+    },
+    {
+      "file": "alaska-ice-survival-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 509764,
+      "sha256": "64b82bcbf6172acb3190fec9f72f8d052a602b9293d6ed521345fa4c6ef54916"
+    },
+    {
+      "file": "alaska-ice-survival-740x240-after.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 115143,
+      "sha256": "409d4a1730d6f19c5190c96e8fbcbbebfb86ed5daa91ed01d1a30d4e3c7319cb"
+    },
+    {
+      "file": "alaska-ice-survival-740x240-before.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 47160,
+      "sha256": "f07edf3dfc55b08cfbdef3aab6fb81ebb21ca3bd039bb09f7718c74be1c4dc52"
+    },
+    {
+      "file": "alaska-ice-survival-740x280-after.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 155232,
+      "sha256": "254a7217fe306adb870c9782cc1a1bbdbec3b12a275f45d39e779b69733aff0d"
+    },
+    {
+      "file": "alaska-ice-survival-740x280-before.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 67971,
+      "sha256": "417c00ff6fd44f352019f53e202f17df904f8f65ca67ded4e83869131113f265"
+    },
+    {
+      "file": "alaska-ice-survival-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 216634,
+      "sha256": "f44ae77415187e429f9c52b9db3cc58f62a07fd97e8150f8652afbf22bf38ed7"
+    },
+    {
+      "file": "alaska-ice-survival-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 201059,
+      "sha256": "5de9a4f2f4e6ac625783c5e1e2751d6953cb2bf67d30c6fb3e74c469a18df00c"
+    },
+    {
+      "file": "alaska-ice-survival-932x430-after.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 261947,
+      "sha256": "eae5a558840d17e623b477be372f957a5cff04f73ba029d4372efac0eaa1768f"
+    },
+    {
+      "file": "alaska-ice-survival-932x430-before.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 248860,
+      "sha256": "f312de078e5f1d7737bac880d732ba5adeadb48152241b0a57e0ea095dbb263c"
+    },
+    {
+      "file": "alaska-opening-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 522568,
+      "sha256": "8f2f767c1ee353d2a9a30d175e97988fffb6d183d02957fd7ded603844268bbb"
+    },
+    {
+      "file": "alaska-opening-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 522115,
+      "sha256": "7907e8b1e5cd9823e0e25607be65886e3bae14826a124b5a73d340f9706ee6bc"
+    },
+    {
+      "file": "alaska-opening-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 253222,
+      "sha256": "1b8cff26b9b287985243fe17e272d8f5b671cb2260b8c200cbda9e4ad42ea134"
+    },
+    {
+      "file": "alaska-opening-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 236859,
+      "sha256": "2d96c6e3ddc17bccad4a40031dba5db73f68bdf6fc330f6dedf83226f70ce02b"
+    },
+    {
+      "file": "alaska-pipeline-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 504809,
+      "sha256": "9e77073206219410f6169d2bae19f1b8e0475f8b94d2f732a90ec158be93e20b"
+    },
+    {
+      "file": "alaska-pipeline-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 503524,
+      "sha256": "3e1954f5193782a884fd8b0e728b9b9642df0252d374929561f41065aa3c16ea"
+    },
+    {
+      "file": "alaska-pipeline-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 239935,
+      "sha256": "6013885819af9f2e597483dfc39dc400c575c19d3f9e0b0b31f017c0a48ab99e"
+    },
+    {
+      "file": "alaska-pipeline-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 224078,
+      "sha256": "108f7d5762caec928780916898d4d4642a389847d113beea31457e27408c534d"
+    },
+    {
+      "file": "alaska-victory-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 571179,
+      "sha256": "6435eb79f14434a1e088ebc2986aae73f371ca56ddb9425529aff7490e9d4208"
+    },
+    {
+      "file": "alaska-victory-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 565443,
+      "sha256": "9c7b684649a66ae0b57cf3d38b874e4a822a31e100dc276350426ccecb8261ae"
+    },
+    {
+      "file": "alaska-victory-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 267301,
+      "sha256": "1aecd919d1fec7219c48de83b62f53fe2d09dcbb7dfcd95315cbf40983bce056"
+    },
+    {
+      "file": "alaska-victory-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 250842,
+      "sha256": "a2ca4d956b1a7181c46990d9d55bbba94f3d1497814fd9579044b4c1bc6e7148"
+    },
+    {
+      "file": "boss-after-legacy-bloom-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 120871,
+      "sha256": "586491f1ec17fb43f73a3a0373b62f00ad3c99f6b20f9fbd6b9fe986d3331dee"
+    },
+    {
+      "file": "boss-after-legacy-court-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 89275,
+      "sha256": "7b5990d56096ae9a0ab83659982cdd34f16664610a71156c9f96ddfd966b9048"
+    },
+    {
+      "file": "boss-after-legacy-frost-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 120384,
+      "sha256": "04cf360969238e9f523bb356fbbb20cf378b42e508b97e2d3f4903157480eb43"
+    },
+    {
+      "file": "boss-after-legacy-pine-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 79286,
+      "sha256": "5cd83879256c8e34ce90c3f083d39875263a4dcd4dde57bf86e6bbfe56b317f2"
+    },
+    {
+      "file": "boss-after-legacy-pipeline-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 108110,
+      "sha256": "6e27ccd1841c90db71ef4fea23432251ae794082cba24c1c064573432cb4dbbf"
+    },
+    {
+      "file": "boss-after-legacy-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 123472,
+      "sha256": "b157dce221a5cfe2b6d9152cef028d2f8358ffd94d071ef8b1e127101dbea7ff"
+    },
+    {
+      "file": "boss-after-survival-bloom-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 102705,
+      "sha256": "4bb3a4285b4ba622c946015fd416c4c86f0b79352be8ff9f652eb040438f9f53"
+    },
+    {
+      "file": "boss-after-survival-court-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 79897,
+      "sha256": "a707ab1384f1f8b746d095c5b1afc759ef786ff89da72d75e4a0d3a7c9414fa6"
+    },
+    {
+      "file": "boss-after-survival-frost-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 102957,
+      "sha256": "81df4ef2887fe0c396cfad904916d1e8181044b145cec392dd76f278ca38aa1f"
+    },
+    {
+      "file": "boss-after-survival-pine-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 68687,
+      "sha256": "c34dfee2dbb38de7701e83fd57a74586d848abb9bd7176b1dc87bc1363aa8af5"
+    },
+    {
+      "file": "boss-after-survival-pipeline-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 93657,
+      "sha256": "91ebab0b0abe3dad5ba7e96de65b099bdee1f195ce2ec3f8c2b53d8ecf07ed0b"
+    },
+    {
+      "file": "boss-after-survival-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 110498,
+      "sha256": "19d29f6e988a7da4bb05ed34bd817c47cb61d00bef2b949644410a2821740ca5"
+    },
+    {
+      "file": "boss-before-legacy-bloom-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 67737,
+      "sha256": "2f8bda7ec38a27fb621ec4025f322cdbee231d96d64b120f2ae18d5d8deec2e7"
+    },
+    {
+      "file": "boss-before-legacy-court-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 66854,
+      "sha256": "4308fec4f64de450f049e143593ebdcb8fbc6a21b82e0fb28f2e93f33a143a64"
+    },
+    {
+      "file": "boss-before-legacy-frost-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 65731,
+      "sha256": "8e47e0e0b156de0865a8ff1dcbc57e0598a2038cdabca3948c160dca7ef9ab07"
+    },
+    {
+      "file": "boss-before-legacy-pine-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 42885,
+      "sha256": "1d9e75b424cc21ffac759fe88d7c74ab7ea002738e920376a80c7fd35af1edcc"
+    },
+    {
+      "file": "boss-before-legacy-pipeline-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 53804,
+      "sha256": "3de1349d1fabc8ba145ebfb95f8d72fc5d3c558aa4dddffdc2607e9c938d43d6"
+    },
+    {
+      "file": "boss-before-legacy-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 83615,
+      "sha256": "6bb6b5007400e123596f2235f6fe0aba03a9bf5d7fa6635cec0fe7abff1baf1e"
+    },
+    {
+      "file": "boss-before-survival-bloom-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 50193,
+      "sha256": "55bfe4b51b8b3400aa6d00fb4600e563ed970b000051cc3f8f5a076854f2b733"
+    },
+    {
+      "file": "boss-before-survival-court-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 58923,
+      "sha256": "8b05b381da00b046792e50d3f14d2744ade4d1f53b64f9ac8cdddd280a1614ac"
+    },
+    {
+      "file": "boss-before-survival-frost-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 54233,
+      "sha256": "f2446d723ad0a991aba26622b44c0eeaf2e8c751e529f36e9a425d345d17baf3"
+    },
+    {
+      "file": "boss-before-survival-pine-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 35119,
+      "sha256": "55ee58cab32473d073a8894e9efda4fcb6ad7f630487ed31166eec6d7fa77f1c"
+    },
+    {
+      "file": "boss-before-survival-pipeline-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 51156,
+      "sha256": "45e83d1c0a5ee33a3f597984dcdc7ce0bb0aa7e64d37516ec821733c6da0ac87"
+    },
+    {
+      "file": "boss-before-survival-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 68277,
+      "sha256": "c4edae6962eaa8dbacace2798d78b69bc7441aedd674765a0e3ba5e25f300145"
+    },
+    {
+      "file": "busy-compact-baseline-bloom-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 50148,
+      "sha256": "0df9bf4e593002e6486d98e41868aa7b50db1c24f960f41bb198261fa0637cd7"
+    },
+    {
+      "file": "busy-compact-baseline-court-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 57994,
+      "sha256": "3f6bfea9546b6bdff707b8866d9960d374482db2154aa5fdc255df60e9fb2ae0"
+    },
+    {
+      "file": "busy-compact-baseline-frost-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 53399,
+      "sha256": "ae1d0c16471612af1240567dd77db25bb438e2100ab9becb01f60229c1ff7a33"
+    },
+    {
+      "file": "busy-compact-baseline-pine-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 35762,
+      "sha256": "221b40842940d2d4950c25f698bbdf90d0a5dd4e8c0f5e741a82b52648cf90ac"
+    },
+    {
+      "file": "busy-compact-baseline-pipeline-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 48506,
+      "sha256": "52b5bc1024eb89c0d049f47ae2419159abb0710c9f32237645bc392223b5a8d4"
+    },
+    {
+      "file": "busy-compact-baseline-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 67415,
+      "sha256": "2d6a914b1a249f275b9f3750cafed97ebb76cde66b2a3d7d63e40535738a259f"
+    },
+    {
+      "file": "busy-compact-candidate-bloom-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 103212,
+      "sha256": "a1c7ff0f1f63585f89dcec4cd548446527f48364e52dc40596180bf8ff14c772"
+    },
+    {
+      "file": "busy-compact-candidate-court-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 76553,
+      "sha256": "749f367411ab1c9051eb09edb561a7acfa70e8dc8885397e3a7d4bb82d5ecbca"
+    },
+    {
+      "file": "busy-compact-candidate-frost-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 95735,
+      "sha256": "3f17967c66140894dbd196e172a82dce028e2c1f21e3d210379e44be613377a0"
+    },
+    {
+      "file": "busy-compact-candidate-pine-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 66740,
+      "sha256": "1c478ac9c5822f43b0126945f9903bf200fc601025e94223eeaff924bcc64dfb"
+    },
+    {
+      "file": "busy-compact-candidate-pipeline-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 85783,
+      "sha256": "1f9c2c9949cb44a64cf1a0ca3e301a5316ba09e9fb60e33d7e40fe2b67f2095f"
+    },
+    {
+      "file": "busy-compact-candidate-queen-mobile.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 107841,
+      "sha256": "783dcd5b47be7f4f64a682ebad047191a47a638a689854451944fdbddbe8418d"
+    },
+    {
+      "file": "busy-standard-baseline-bloom-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 650126,
+      "sha256": "08ecf5c0a61ae664636bd7e96cf3f3939abb4d1e5e37513cf1a7febb523a8349"
+    },
+    {
+      "file": "busy-standard-baseline-bloom-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 217645,
+      "sha256": "06f2ae43e032148fd3ca7f6978617a65e4385296ac255d4b4b888feb307563a8"
+    },
+    {
+      "file": "busy-standard-baseline-court-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 637007,
+      "sha256": "a84f42088044245c5fb5608df15c24dd5164643fc4e2cc130c6d987484214e3b"
+    },
+    {
+      "file": "busy-standard-baseline-court-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 177564,
+      "sha256": "4110b2f05c7e29ddc5e2677b86abcabe8ff58a8808b7f0cab92c182abf1874b6"
+    },
+    {
+      "file": "busy-standard-baseline-frost-queen-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 562716,
+      "sha256": "6e7ec2871ec32651f2efd5ecb304456744d41cdc45ec6f524eada38e64f32e04"
+    },
+    {
+      "file": "busy-standard-baseline-frost-queen-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 211394,
+      "sha256": "ddf6b805fc4e09eea1821ab42f757575e017da08bca5ce138ae3d01b7475e78f"
+    },
+    {
+      "file": "busy-standard-baseline-pine-queen-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 602550,
+      "sha256": "ef0500476a256af2282a0e0cda1094e4185354d6f692b0c0cee47364054376f0"
+    },
+    {
+      "file": "busy-standard-baseline-pine-queen-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 157272,
+      "sha256": "0d6fa5ecc9120163904395cd6d936e1907b26e0a9223930b3ebd4d192c469ef0"
+    },
+    {
+      "file": "busy-standard-baseline-pipeline-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 481211,
+      "sha256": "3116603db66e36b42eae1d9fa77855a38c4ffa958eed5736f9614097474f0bd6"
+    },
+    {
+      "file": "busy-standard-baseline-pipeline-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 163656,
+      "sha256": "de851eacf0cf07334de1b76928e1d46c79662a7c0d41378126d05af769b182fe"
+    },
+    {
+      "file": "busy-standard-baseline-queen-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 667028,
+      "sha256": "e6ada6567a62f58bf6dc867f7927db9561b4c663ec907fec369ab26b4ba3165e"
+    },
+    {
+      "file": "busy-standard-baseline-queen-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 204755,
+      "sha256": "25403251e965db7e21eefcddde4c99127156348c28fb363667861cc29fa5fd58"
+    },
+    {
+      "file": "busy-standard-candidate-bloom-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 650286,
+      "sha256": "71c23e769f105b16fc067792832566a3246c521896d86617309abc76c620a86b"
+    },
+    {
+      "file": "busy-standard-candidate-bloom-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 217984,
+      "sha256": "cea1e7a756ba308aef1f494516b484b7e1cf1d941dedd91527c33f76c91c9129"
+    },
+    {
+      "file": "busy-standard-candidate-court-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 635843,
+      "sha256": "3d584fdb62b1b58e21d5f415290aa9eb1f74f75f83898101c7fc06e325bdb6a7"
+    },
+    {
+      "file": "busy-standard-candidate-court-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 178080,
+      "sha256": "2bc3febbda94fcae0b21f2b8d7c6709139e681c573e0922353249d7538fb5bcf"
+    },
+    {
+      "file": "busy-standard-candidate-frost-queen-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 562623,
+      "sha256": "a0cf874b7a71656d408ada3594987bf1ca6a70515601de742858f87284127246"
+    },
+    {
+      "file": "busy-standard-candidate-frost-queen-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 211865,
+      "sha256": "92e55e608779e62d96989f3c3e374926ebc26c62ca8bb19d52aba13b8fef3c5e"
+    },
+    {
+      "file": "busy-standard-candidate-pine-queen-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 607157,
+      "sha256": "0a05421729d5b652f81d69d790a55fd9e5169dabe4cf456f18d75a0080d32f2c"
+    },
+    {
+      "file": "busy-standard-candidate-pine-queen-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 159281,
+      "sha256": "ec42084af3a0a879dc67ad613b7239234ed5fcc12a742cb334adbfceb0892584"
+    },
+    {
+      "file": "busy-standard-candidate-pipeline-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 482585,
+      "sha256": "64333ea12184778c55f94bd5375c19eef24160c292ae9581976b447216fbc8ae"
+    },
+    {
+      "file": "busy-standard-candidate-pipeline-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 164070,
+      "sha256": "d7c67b0bb6393b4b1fe29230eecaa29e3c5089185d41d08378e0f7196065915f"
+    },
+    {
+      "file": "busy-standard-candidate-queen-desktop.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 639385,
+      "sha256": "b8ac333c5eb0674a5e46f300a458b92c722119f86173525d7c2af7efa574dc07"
+    },
+    {
+      "file": "busy-standard-candidate-queen-mobile.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 201177,
+      "sha256": "6ab6a662556d8556f268a367d104e6892ad2fbd2adc31682c3a6fa878c4becc2"
+    },
+    {
+      "file": "socal-hillcrest-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 759665,
+      "sha256": "6aced69a63ef75de6640f39a2e94d1090989a98d7945392aa7029b5895b2dc12"
+    },
+    {
+      "file": "socal-hillcrest-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 764443,
+      "sha256": "be1708a769bdc466cca628ccd9ed7eb92dbb41e686cd618df1e0df1442d30c2a"
+    },
+    {
+      "file": "socal-hillcrest-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 241069,
+      "sha256": "16efa9a72b476dc232fc70f77140486cbcc3df0a32062e06d6a84a01ddb7744a"
+    },
+    {
+      "file": "socal-hillcrest-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 240814,
+      "sha256": "e7d1ea42339ece50b2fa8ee64491bd7150cf822517c68044098d35b82aca7217"
+    },
+    {
+      "file": "socal-hollywood-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 681904,
+      "sha256": "c06f5eabbfa161e3347eb1cbf76d523b766ded9e396a1522ad07b54c9a55e4ae"
+    },
+    {
+      "file": "socal-hollywood-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 686268,
+      "sha256": "398aea4a56b338b0476fb10ea954e76b92a9788e55281c5c6874e00b25d628e0"
+    },
+    {
+      "file": "socal-hollywood-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 214608,
+      "sha256": "41e2c9884f350d45faaa96737fb6b270a04d452beadf5c07156ee443aedb1bab"
+    },
+    {
+      "file": "socal-hollywood-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 214505,
+      "sha256": "f4159ef74a092be6525106729711f36fa4dc6e6d573ae12001d5b7ccf9e48193"
+    },
+    {
+      "file": "socal-home-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 885631,
+      "sha256": "d417ba3c9088f8fff44e5096c06fe8471d22c3b13a3d6908bf15431d4a4b0f49"
+    },
+    {
+      "file": "socal-home-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 893134,
+      "sha256": "4e439d85f9bf7956cc40690693c396f96dd4c69b9e1062f3fbe53bedb32d6634"
+    },
+    {
+      "file": "socal-home-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 285620,
+      "sha256": "d96696d1a5565be4eedf1ab77bb57b59bf141c6d8ccf5d5816be39bb53ce4c0a"
+    },
+    {
+      "file": "socal-home-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 286962,
+      "sha256": "6309c294a96bf5a342234991dd2c9ea8d5b1f442cac2225542a03dac4242d3ef"
+    },
+    {
+      "file": "socal-la-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 708107,
+      "sha256": "378b7002ff9f709375726f65e2403eda4932848b1da21971a70b63d361eb57bf"
+    },
+    {
+      "file": "socal-la-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 708058,
+      "sha256": "3dc1ea1672f9d9bd9c6d01f3158a01cf893c87990f9dd63ee3c08de74c44cbe6"
+    },
+    {
+      "file": "socal-la-legacy-740x240-after.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 113608,
+      "sha256": "d3a1e3b6f0da19911a3677ead0a0edb745fb50f53ce20796dfe56a8dd6a41d82"
+    },
+    {
+      "file": "socal-la-legacy-740x240-before.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 76595,
+      "sha256": "2e15f6440f7b8dc89b927ef9edeeef1c64f35b722777f31bbe70e22ce4280a59"
+    },
+    {
+      "file": "socal-la-legacy-740x280-after.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 154658,
+      "sha256": "7880485cd48e325a669e4a0bbc140cd2a6c43652c87c7085fae7e677882e8c3e"
+    },
+    {
+      "file": "socal-la-legacy-740x280-before.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 106426,
+      "sha256": "df225515a521ea8a7d381e896e0a9be5aee94929983adfcb8802b8277885b018"
+    },
+    {
+      "file": "socal-la-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 218041,
+      "sha256": "2ca6bc755494dada3a7c6903a92a2cac21db26a68a9e42f975c9748bbd047345"
+    },
+    {
+      "file": "socal-la-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 218042,
+      "sha256": "f2904ff8f2e1d1fc488df084721ad9125a52ea632a14c10eba5d5aad8d52b13d"
+    },
+    {
+      "file": "socal-la-legacy-932x430-after.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 272866,
+      "sha256": "9ba4b11ddb3eceffd5f28782ca00482bf8a7b0ccbf2a9e6c88366a1d4ec5d6fb"
+    },
+    {
+      "file": "socal-la-legacy-932x430-before.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 273019,
+      "sha256": "71b1b3ee3c7d32919bb69999e00b1aee6aa3e6260eb3093f3ab829b42ebf7b3b"
+    },
+    {
+      "file": "socal-la-survival-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 658133,
+      "sha256": "57ff368b5fabf5493fd3d0e4c180d58b97b026907bddee4584727f136da29669"
+    },
+    {
+      "file": "socal-la-survival-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 663083,
+      "sha256": "316f7310ed00f7d312598cb6e5329f3b1e5df162a47ccf835609e2a0bde759ae"
+    },
+    {
+      "file": "socal-la-survival-740x240-after.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 101792,
+      "sha256": "6864d41d8984c6748c4951942fb91772ccfd343adbd7a84269b4f03a9008350b"
+    },
+    {
+      "file": "socal-la-survival-740x240-before.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 59744,
+      "sha256": "22aa22376ac9f200d812348a83bb6ec9d3acfad0bba41182d94009d8405cfaea"
+    },
+    {
+      "file": "socal-la-survival-740x280-after.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 158093,
+      "sha256": "0214ef96cab5c6f681cae4dd82f46327f971830cd65720308ccc25905a4c2adb"
+    },
+    {
+      "file": "socal-la-survival-740x280-before.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 117565,
+      "sha256": "f4bf9531f4bd8ee5ccf56073f58bf4255abc41b5b8703fc411914011ab74ed46"
+    },
+    {
+      "file": "socal-la-survival-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 212226,
+      "sha256": "749eb1cfac7e9a0ac5d118f3b6c63c76649b7afba511ef6d60bf1eabb5a33fd5"
+    },
+    {
+      "file": "socal-la-survival-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 217654,
+      "sha256": "e43eb1e354efbe1d6ff8c3f3179c68765671ec01880d6ee2cc04b4909da947ca"
+    },
+    {
+      "file": "socal-la-survival-932x430-after.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 252588,
+      "sha256": "eac96595268965a5fa10733a847c9debaf4e0357c910ac12efd497d40ced573c"
+    },
+    {
+      "file": "socal-la-survival-932x430-before.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 259412,
+      "sha256": "8581699d68ed44f529e3f3f07f0febc020404a4441ed4c0f7ed595d7a02c9a0e"
+    },
+    {
+      "file": "socal-pch-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 687164,
+      "sha256": "4a64b2b468e1e2350473c74a2537ceac2f371e398fd7da6599ba55dacd1535e2"
+    },
+    {
+      "file": "socal-pch-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 711922,
+      "sha256": "96ec25fd0118dc065b72a9988291c6065143d8bf062ecff51ce7283809b6f7d8"
+    },
+    {
+      "file": "socal-pch-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 215990,
+      "sha256": "578ebc105a6c7ed4e1e2595e5abce0a125ac0276f20501705cf87821fe45be22"
+    },
+    {
+      "file": "socal-pch-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 219065,
+      "sha256": "f88a4365e8f58a402bccd3516db81cc380d5aa1d4c9d762e5c6f63477a069375"
+    },
+    {
+      "file": "socal-weho-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 684222,
+      "sha256": "25c48895466a26838f1bcf68d162b485bc0d0cf3d56ae3f8a06b25caecbc8e61"
+    },
+    {
+      "file": "socal-weho-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 690573,
+      "sha256": "d2fa4da9ca4d2f13cff7aaf9b0d064ce22a4d2cf014fb1583a1c985e4b53b3fa"
+    },
+    {
+      "file": "socal-weho-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 213767,
+      "sha256": "c0e0b0956a43cb483c18b54a19c3f8e6832b5c052b29f797aaa6fe64c4866285"
+    },
+    {
+      "file": "socal-weho-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 215409,
+      "sha256": "9b9b547bb1611c6481406fc8e066a9c5ca0eecf4df301327e754c14d77fb20a4"
+    },
+    {
+      "file": "tahoe-bloom-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 670170,
+      "sha256": "0a63617b066d0a9027db16bb50e4b7face1fca7d05558ac8b5ac93b6cebcdf34"
+    },
+    {
+      "file": "tahoe-bloom-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 669660,
+      "sha256": "baf63418d16d938193816bdd9072eb613644702c744940ab2e41b17a96a69c7e"
+    },
+    {
+      "file": "tahoe-bloom-legacy-740x240-after.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 122314,
+      "sha256": "3950288a598d63f2e20aba17bec32fcf40e7fb8041c5341fd902dcd72959bd63"
+    },
+    {
+      "file": "tahoe-bloom-legacy-740x240-before.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 69528,
+      "sha256": "3fd1ed6a8d14907591cd03f070fb1b0007c4c2bdb7ff48790494a916bce4b65e"
+    },
+    {
+      "file": "tahoe-bloom-legacy-740x280-after.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 166465,
+      "sha256": "7ada30c3dca202e441ccd69f6823940d95273244ef263ca84d99b7f031416925"
+    },
+    {
+      "file": "tahoe-bloom-legacy-740x280-before.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 105540,
+      "sha256": "ad8e98aeb23045d96b11688aeeebbdf99f1cd1b5668d5547fcb1cf086bec761a"
+    },
+    {
+      "file": "tahoe-bloom-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 263118,
+      "sha256": "7212562c61fd32b381a9ee1c044a4581287533ab9d2a6122ce3cefbc041c4957"
+    },
+    {
+      "file": "tahoe-bloom-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 262778,
+      "sha256": "c6242858bb18d0731d88dba6e1583ac749ae5755965dc8d99e9480a1e382a29e"
+    },
+    {
+      "file": "tahoe-bloom-legacy-932x430-after.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 329366,
+      "sha256": "da29db91220b4d92de9b4a97ef521108e1ed95b19e78f0842b4c9609838fc39f"
+    },
+    {
+      "file": "tahoe-bloom-legacy-932x430-before.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 328841,
+      "sha256": "6bed8ea08c23252c94bc5b5c1aba7696a44618638ac7b25940b155328a546eb8"
+    },
+    {
+      "file": "tahoe-bloom-survival-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 639739,
+      "sha256": "2fbee123152ac77157c4590a992134e326d0c0871d6613d92ed52403beedcbcd"
+    },
+    {
+      "file": "tahoe-bloom-survival-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 639843,
+      "sha256": "d4a70643782417d8616fe733f81e7f01c2aa1fc0b7f470aac77a9342a0734b44"
+    },
+    {
+      "file": "tahoe-bloom-survival-740x240-after.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 104013,
+      "sha256": "c8431aa45158b50b6c1e1a742cb528cd51fe8c6d5719b68e98b663908f795c73"
+    },
+    {
+      "file": "tahoe-bloom-survival-740x240-before.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 51965,
+      "sha256": "468ed89aded817b506ad66720dd7448d38ac63e31b2b9df1ec63a6951f405193"
+    },
+    {
+      "file": "tahoe-bloom-survival-740x280-after.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 147326,
+      "sha256": "56a71de1dd16b9cf8c6ca7471d494a43ca107e9aaf6a0daee35f4e48dc1d1cbf"
+    },
+    {
+      "file": "tahoe-bloom-survival-740x280-before.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 80022,
+      "sha256": "014592e8be63c008527cdb521adf7fd322c006f974bf2381a23dcd424e53c255"
+    },
+    {
+      "file": "tahoe-bloom-survival-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 217223,
+      "sha256": "66d2de9472e1fb40c5c0b65c14d831d12d986988ffa7661ff68e80b3f8636158"
+    },
+    {
+      "file": "tahoe-bloom-survival-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 216848,
+      "sha256": "bb12d5b2c5a6d1060fd654853c767f6d034e385e34434388edbdda1d0dd9ca92"
+    },
+    {
+      "file": "tahoe-bloom-survival-932x430-after.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 276965,
+      "sha256": "43c6f609ff9cd98fc7e3c3af9beb7131d94885014faf1534a21e5602913148df"
+    },
+    {
+      "file": "tahoe-bloom-survival-932x430-before.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 276548,
+      "sha256": "bd055b2d02e2268ec185b5225dd77cfcb9a477f340a34ec1c41783cc8cc3d02f"
+    },
+    {
+      "file": "tahoe-early-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 694593,
+      "sha256": "8b041c43fe9674f2ecec56c5d4dda0829c7b839331f508e97af04da395cbba01"
+    },
+    {
+      "file": "tahoe-early-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 692174,
+      "sha256": "ad854488be0acabc3f330f818f83f8006e79899c7b8c4eb9948bb22e38e29942"
+    },
+    {
+      "file": "tahoe-early-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 267285,
+      "sha256": "0c85de23b5147baef04a6544a49dbb53baf2731f072f8000c0df6eaf75b97128"
+    },
+    {
+      "file": "tahoe-early-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 266434,
+      "sha256": "646a660e829b41b9d9c26a7056ef1d455d05ec78daad692890845614b186109a"
+    },
+    {
+      "file": "tahoe-forest-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 601861,
+      "sha256": "c8bf112f8888150d6b6b284ba95576c25775a6f49817c1a80258baebe3b8abb6"
+    },
+    {
+      "file": "tahoe-forest-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 597156,
+      "sha256": "973160c7c5510e1bbd0c4f363eb67bdb6aed4a4a78da59debc48bf185183c38c"
+    },
+    {
+      "file": "tahoe-forest-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 227712,
+      "sha256": "f703ec77acc2dd04eac5a22b40688c3e6d413f360ba4fb59c3ea2474ed0903e8"
+    },
+    {
+      "file": "tahoe-forest-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 224785,
+      "sha256": "3d6aa867b3dcd09ccca88a5552534e14fbdcaed4d6b6dc83db76f4f4166dd1a7"
+    },
+    {
+      "file": "tahoe-forest-restored-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 565935,
+      "sha256": "cc73b950a1c9278f219ad39f5b4a7a166a30fea9eb4d5c331cd83ac58861e263"
+    },
+    {
+      "file": "tahoe-forest-restored-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 561336,
+      "sha256": "a6c97a71f27f2e8304ce8958f2a148206d64788b5ec87913c1b03d532ad267e1"
+    },
+    {
+      "file": "tahoe-forest-restored-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 213516,
+      "sha256": "7ccc3b124e8909e36d2f9763bc2be7fb13801649cf5bc49b31cf334eb193d6d4"
+    },
+    {
+      "file": "tahoe-forest-restored-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 210803,
+      "sha256": "081e9cadda59d2c336599e21b00a6548a08ba6f6d99a874136e794fc06a54309"
+    },
+    {
+      "file": "tahoe-lake-restored-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 698493,
+      "sha256": "53f841e8bde88cd28490f0a653be822232271cc0ef7c50c67e004b3738b66eb5"
+    },
+    {
+      "file": "tahoe-lake-restored-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 698033,
+      "sha256": "790f2e21f7bff8a55117b70fbb3b14edc08b9cdc1eb5aad12b276909f9cf85fc"
+    },
+    {
+      "file": "tahoe-lake-restored-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 270547,
+      "sha256": "83e531d4fc442643baa8fa9c010cc45163f42772a8efda1a8ebf168e6cb93393"
+    },
+    {
+      "file": "tahoe-lake-restored-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 270240,
+      "sha256": "4c091651139591a8058fc421300747e2f0dca9887de933a8f30126c4d5417a21"
+    },
+    {
+      "file": "tahoe-late-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 650297,
+      "sha256": "1b18d148cff633ca8c3e01b72b407c2f76f3305cdcb1a5e6cfa4ecf6699a5d87"
+    },
+    {
+      "file": "tahoe-late-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 642540,
+      "sha256": "4fb8f8a7bf59527ce0db4dbb14b7ead89e345776b055eb0e274b90585c5b780b"
+    },
+    {
+      "file": "tahoe-late-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 245667,
+      "sha256": "f9e503abd019c356ed56fab05baba5319508ff1f773ad424294682ffbc25d2ce"
+    },
+    {
+      "file": "tahoe-late-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 242975,
+      "sha256": "6c959f65a03c35a3733e0f9669272c5108e4cf3c03f7cfa9f894ddbe58e28f23"
+    },
+    {
+      "file": "tahoe-middle-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 673226,
+      "sha256": "96c32255e98061e2f7df420d062dd3d1ebb2c38b4a7c602a41d8f63c80493333"
+    },
+    {
+      "file": "tahoe-middle-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 669575,
+      "sha256": "b733ba949276f67422278c119ad514166923c9b2690f65d097d767f8810644d2"
+    },
+    {
+      "file": "tahoe-middle-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 263999,
+      "sha256": "89510d204f6f1d249b032a547ea5199b108e627a6ea07f868462c120191a7a5b"
+    },
+    {
+      "file": "tahoe-middle-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 261631,
+      "sha256": "7ed41a0597aa1a3001af2a3d2688a7716703958dcc766a77ea14ea2409215344"
+    },
+    {
+      "file": "tahoe-shore-legacy-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 730009,
+      "sha256": "1213e1a669f242404040a7703223d9c9a6569a810bf2f44e2fa531fefa1f7c56"
+    },
+    {
+      "file": "tahoe-shore-legacy-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 727634,
+      "sha256": "eae2caf03ff377d4762e0bc974b077dacd23d9e8a5ea0e5979d80558c7e2f25d"
+    },
+    {
+      "file": "tahoe-shore-legacy-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 295999,
+      "sha256": "c283649cb49190fec0d2099458333b0349a057acc9f0adf352f04ed3e959777b"
+    },
+    {
+      "file": "tahoe-shore-legacy-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 294212,
+      "sha256": "d219bd24b4fc4b6b5dedc170d3e6ee117ef4512a929b53fedcb31984cf669c65"
+    },
+    {
+      "file": "title-1280x800-after.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 309605,
+      "sha256": "34b39db9bb2a2a131778f7d54b7abba992bc1b11a625401702e9c541224af904"
+    },
+    {
+      "file": "title-1280x800-before.png",
+      "width": 1280,
+      "height": 800,
+      "bytes": 277567,
+      "sha256": "dbd3ac2dfaabb4f3ba4eff57f47a0c0b6ccdc3a66f94e07bc77476cd1fba3970"
+    },
+    {
+      "file": "title-740x240-after.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 44536,
+      "sha256": "3af065d5cebda62657ffb6419a93b672bd7ae6d0f059a56c53d1ca4208208656"
+    },
+    {
+      "file": "title-740x240-before.png",
+      "width": 740,
+      "height": 240,
+      "bytes": 42440,
+      "sha256": "34227410900f0b32aa1afed1ce3a557b0c6e29d5832bf995ee9c71cc29aecd49"
+    },
+    {
+      "file": "title-740x280-after.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 51409,
+      "sha256": "03b93cc7e9ac700dc5978f13b53dd27e45cb9b3585f6efe65121c9555a347e66"
+    },
+    {
+      "file": "title-740x280-before.png",
+      "width": 740,
+      "height": 280,
+      "bytes": 43337,
+      "sha256": "e834b66c3e358f08e8a5a513a14583cef49424467d91346295c695c250d984cc"
+    },
+    {
+      "file": "title-844x390-after.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 86444,
+      "sha256": "0da6287a383e7e2f6ae5ef4b99b864d602e5e8293157a2c6a765b6d29eafa05b"
+    },
+    {
+      "file": "title-844x390-before.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 63147,
+      "sha256": "3f839a8de5a924848e500251891ad69cff2729b1c0c4e398ba176393ec760a1e"
+    },
+    {
+      "file": "title-932x430-after.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 104115,
+      "sha256": "45ca5dcfc62549c0541ce21fcb3a6f43faa6ef1045e749cf27842b36c99895d4"
+    },
+    {
+      "file": "title-932x430-before.png",
+      "width": 932,
+      "height": 430,
+      "bytes": 84388,
+      "sha256": "9b2341f243d66151f9635b82a32cc7195eb4b3b1ec14a26f7cee29e688fd94fc"
+    }
+  ]
+}

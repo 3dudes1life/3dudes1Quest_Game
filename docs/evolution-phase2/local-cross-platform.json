@@ -1,0 +1,654 @@
+{
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "osRelease": "27.0.0",
+    "node": "v24.22.3"
+  },
+  "method": "Installed Chrome or Playwright browser engines; native keyboard and menu actions. Movement waits up to3s for an actual position change after asserting the remaining held alias; this is a functional gate, not latency measurement. Safe-area bounds wait for the actual scheduled layout CSS values; test-only QA overlays are closed before interaction/screenshots. Touch contexts use synthetic PointerEvent contacts here; trusted four-contact CDP is in build45.cjs. WebKit is not branded Safari; Firefox is a Playwright-patched build. Not physical-device certification. High DPI is an emulated backing ratio; browser zoom/system gestures remain owner checks.",
+  "results": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.4",
+      "profile": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 800,
+        "scale": 1
+      },
+      "world": "socal",
+      "movementObservedMs": 13,
+      "geometry": {
+        "rect": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.4",
+      "profile": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 800,
+        "scale": 1
+      },
+      "world": "tahoe",
+      "movementObservedMs": 23,
+      "geometry": {
+        "rect": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.4",
+      "profile": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 800,
+        "scale": 1
+      },
+      "world": "alaska",
+      "movementObservedMs": 40,
+      "geometry": {
+        "rect": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.4",
+      "profile": {
+        "name": "large-hidpi",
+        "width": 2560,
+        "height": 1440,
+        "scale": 2
+      },
+      "world": "socal",
+      "movementObservedMs": 9,
+      "geometry": {
+        "rect": {
+          "x": 156.4375,
+          "y": 100,
+          "width": 2247.109375,
+          "height": 1264,
+          "top": 100,
+          "right": 2403.546875,
+          "bottom": 1364,
+          "left": 156.4375
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.4",
+      "profile": {
+        "name": "large-hidpi",
+        "width": 2560,
+        "height": 1440,
+        "scale": 2
+      },
+      "world": "tahoe",
+      "movementObservedMs": 28,
+      "geometry": {
+        "rect": {
+          "x": 156.4375,
+          "y": 100,
+          "width": 2247.109375,
+          "height": 1264,
+          "top": 100,
+          "right": 2403.546875,
+          "bottom": 1364,
+          "left": 156.4375
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.4",
+      "profile": {
+        "name": "large-hidpi",
+        "width": 2560,
+        "height": 1440,
+        "scale": 2
+      },
+      "world": "alaska",
+      "movementObservedMs": 39,
+      "geometry": {
+        "rect": {
+          "x": 156.4375,
+          "y": 100,
+          "width": 2247.109375,
+          "height": 1264,
+          "top": 100,
+          "right": 2403.546875,
+          "bottom": 1364,
+          "left": 156.4375
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.4",
+      "profile": {
+        "name": "touch-landscape",
+        "width": 844,
+        "height": 390,
+        "scale": 3,
+        "touch": true
+      },
+      "world": "socal",
+      "movementObservedMs": 9,
+      "geometry": {
+        "rect": {
+          "x": 226.21875,
+          "y": 135,
+          "width": 387.546875,
+          "height": 218,
+          "top": 135,
+          "right": 613.765625,
+          "bottom": 353,
+          "left": 226.21875
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "not attempted on touch",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.4",
+      "profile": {
+        "name": "touch-landscape",
+        "width": 844,
+        "height": 390,
+        "scale": 3,
+        "touch": true
+      },
+      "world": "tahoe",
+      "movementObservedMs": 40,
+      "geometry": {
+        "rect": {
+          "x": 226.21875,
+          "y": 135,
+          "width": 387.546875,
+          "height": 218,
+          "top": 135,
+          "right": 613.765625,
+          "bottom": 353,
+          "left": 226.21875
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "not attempted on touch",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.4",
+      "profile": {
+        "name": "touch-landscape",
+        "width": 844,
+        "height": 390,
+        "scale": 3,
+        "touch": true
+      },
+      "world": "alaska",
+      "movementObservedMs": 41,
+      "geometry": {
+        "rect": {
+          "x": 226.21875,
+          "y": 135,
+          "width": 387.546875,
+          "height": 218,
+          "top": 135,
+          "right": 613.765625,
+          "bottom": 353,
+          "left": 226.21875
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "not attempted on touch",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "profile": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 800,
+        "scale": 1
+      },
+      "world": "socal",
+      "movementObservedMs": 19,
+      "geometry": {
+        "rect": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "profile": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 800,
+        "scale": 1
+      },
+      "world": "tahoe",
+      "movementObservedMs": 20,
+      "geometry": {
+        "rect": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "profile": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 800,
+        "scale": 1
+      },
+      "world": "alaska",
+      "movementObservedMs": 21,
+      "geometry": {
+        "rect": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "profile": {
+        "name": "large-hidpi",
+        "width": 2560,
+        "height": 1440,
+        "scale": 2
+      },
+      "world": "socal",
+      "movementObservedMs": 8,
+      "geometry": {
+        "rect": {
+          "x": 156.4375,
+          "y": 100,
+          "width": 2247.109375,
+          "height": 1264,
+          "top": 100,
+          "right": 2403.546875,
+          "bottom": 1364,
+          "left": 156.4375
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "profile": {
+        "name": "large-hidpi",
+        "width": 2560,
+        "height": 1440,
+        "scale": 2
+      },
+      "world": "tahoe",
+      "movementObservedMs": 18,
+      "geometry": {
+        "rect": {
+          "x": 156.4375,
+          "y": 100,
+          "width": 2247.109375,
+          "height": 1264,
+          "top": 100,
+          "right": 2403.546875,
+          "bottom": 1364,
+          "left": 156.4375
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "profile": {
+        "name": "large-hidpi",
+        "width": 2560,
+        "height": 1440,
+        "scale": 2
+      },
+      "world": "alaska",
+      "movementObservedMs": 22,
+      "geometry": {
+        "rect": {
+          "x": 156.4375,
+          "y": 100,
+          "width": 2247.109375,
+          "height": 1264,
+          "top": 100,
+          "right": 2403.546875,
+          "bottom": 1364,
+          "left": 156.4375
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "entered",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "profile": {
+        "name": "touch-landscape",
+        "width": 844,
+        "height": 390,
+        "scale": 3,
+        "touch": true
+      },
+      "world": "socal",
+      "movementObservedMs": 7,
+      "geometry": {
+        "rect": {
+          "x": 226.21875,
+          "y": 135,
+          "width": 387.546875,
+          "height": 218,
+          "top": 135,
+          "right": 613.765625,
+          "bottom": 353,
+          "left": 226.21875
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "not attempted on touch",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "profile": {
+        "name": "touch-landscape",
+        "width": 844,
+        "height": 390,
+        "scale": 3,
+        "touch": true
+      },
+      "world": "tahoe",
+      "movementObservedMs": 22,
+      "geometry": {
+        "rect": {
+          "x": 226.21875,
+          "y": 135,
+          "width": 387.546875,
+          "height": 218,
+          "top": 135,
+          "right": 613.765625,
+          "bottom": 353,
+          "left": 226.21875
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "not attempted on touch",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "profile": {
+        "name": "touch-landscape",
+        "width": 844,
+        "height": 390,
+        "scale": 3,
+        "touch": true
+      },
+      "world": "alaska",
+      "movementObservedMs": 24,
+      "geometry": {
+        "rect": {
+          "x": 226.21875,
+          "y": 135,
+          "width": 387.546875,
+          "height": 218,
+          "top": 135,
+          "right": 613.765625,
+          "bottom": 353,
+          "left": 226.21875
+        },
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "fullscreen": "not attempted on touch",
+      "gamepads": {
+        "api": true,
+        "connected": 0
+      },
+      "status": "PASS"
+    }
+  ],
+  "blocked": [
+    {
+      "engine": "firefox",
+      "status": "BLOCKED: local browser launch",
+      "message": "browserType.launch: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - <launching> <user>/Library/Caches/ms-playwright/firefox-1538/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile /Volumes/OutAt Mac Mini/Codex Data/worktrees/visual-evolution-phase2/3dudes1Quest/.artifacts/tmp/playwright_firefoxdev_profile-seDGYB -juggler-pipe -silent\u001b[22m\n\u001b[2m  - <launched> pid=27808\u001b[22m\n\u001b[2m  - [pid=27808][err] *** You are running in headless mode.\u001b[22m\n\u001b[2m  - [pid=27808][err] sandbox_extension_issue_file_to_process failed for <user>/Library/Caches/ms-playwright/firefox-1538/firefox/Nightly.app/Contents/MacOS/plugin-container.app: 1 (Operation not permitted)\u001b[22m\n\u001b[2m  - [pid=27808][out] Crash Annotation GraphicsCriticalError: |[0][GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt (t=2.09544) [GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt\u001b[22m\n"
+    }
+  ]
+}

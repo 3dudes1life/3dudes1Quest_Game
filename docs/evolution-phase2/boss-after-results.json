@@ -1,0 +1,409 @@
+{
+  "method": "Controlled arena/camera fixtures for visual review, damage protection and isolated prerequisites. Bloom/Pipeline use their native objective status instead of a separate boss bar. Queen/Bloom are defeated with real projectiles before the next scene; Frost prerequisites are fixtures. These screenshots do not claim natural-route completion. Native routes and 42-survivor victories are reported separately.",
+  "results": [
+    {
+      "world": "socal",
+      "mobile": true,
+      "survival": false,
+      "name": "queen",
+      "boss": {
+        "x": 357,
+        "y": 28,
+        "width": 271,
+        "height": 22,
+        "top": 28,
+        "right": 628,
+        "bottom": 50,
+        "left": 357
+      },
+      "objective": {
+        "x": 8,
+        "y": 28,
+        "width": 341,
+        "height": 22,
+        "top": 28,
+        "right": 349,
+        "bottom": 50,
+        "left": 8
+      },
+      "text": "QUEEN OF BEIGE 10/10",
+      "canvas": {
+        "x": 208.21875,
+        "y": 54,
+        "width": 323.546875,
+        "height": 182,
+        "top": 54,
+        "right": 531.765625,
+        "bottom": 236,
+        "left": 208.21875
+      }
+    },
+    {
+      "world": "socal",
+      "mobile": true,
+      "survival": false,
+      "name": "court",
+      "boss": {
+        "x": 357,
+        "y": 28,
+        "width": 271,
+        "height": 22,
+        "top": 28,
+        "right": 628,
+        "bottom": 50,
+        "left": 357
+      },
+      "objective": {
+        "x": 8,
+        "y": 28,
+        "width": 341,
+        "height": 22,
+        "top": 28,
+        "right": 349,
+        "bottom": 50,
+        "left": 8
+      },
+      "text": "COURT OF SUPREMES · PHASE 3 · DRAIN WARNING",
+      "canvas": {
+        "x": 208.21875,
+        "y": 54,
+        "width": 323.546875,
+        "height": 182,
+        "top": 54,
+        "right": 531.765625,
+        "bottom": 236,
+        "left": 208.21875
+      }
+    },
+    {
+      "world": "tahoe",
+      "mobile": true,
+      "survival": false,
+      "name": "bloom",
+      "objective": {
+        "x": 8,
+        "y": 28,
+        "width": 341,
+        "height": 22,
+        "top": 28,
+        "right": 349,
+        "bottom": 50,
+        "left": 8
+      },
+      "text": "TOXIC BLOOM · 3 cores remain",
+      "canvas": {
+        "x": 208.21875,
+        "y": 54,
+        "width": 323.546875,
+        "height": 182,
+        "top": 54,
+        "right": 531.765625,
+        "bottom": 236,
+        "left": 208.21875
+      }
+    },
+    {
+      "world": "tahoe",
+      "mobile": true,
+      "survival": false,
+      "name": "pine-queen",
+      "boss": {
+        "x": 357,
+        "y": 28,
+        "width": 271,
+        "height": 22,
+        "top": 28,
+        "right": 628,
+        "bottom": 50,
+        "left": 357
+      },
+      "objective": {
+        "x": 8,
+        "y": 28,
+        "width": 341,
+        "height": 22,
+        "top": 28,
+        "right": 349,
+        "bottom": 50,
+        "left": 8
+      },
+      "text": "PINE BEETLE QUEEN\nPHASE 1",
+      "canvas": {
+        "x": 208.21875,
+        "y": 54,
+        "width": 323.546875,
+        "height": 182,
+        "top": 54,
+        "right": 531.765625,
+        "bottom": 236,
+        "left": 208.21875
+      }
+    },
+    {
+      "world": "alaska",
+      "mobile": true,
+      "survival": false,
+      "name": "pipeline",
+      "objective": {
+        "x": 8,
+        "y": 28,
+        "width": 341,
+        "height": 22,
+        "top": 28,
+        "right": 349,
+        "bottom": 50,
+        "left": 8
+      },
+      "text": "PIPELINE MELTDOWN · 3 valves left",
+      "canvas": {
+        "x": 208.21875,
+        "y": 54,
+        "width": 323.546875,
+        "height": 182,
+        "top": 54,
+        "right": 531.765625,
+        "bottom": 236,
+        "left": 208.21875
+      }
+    },
+    {
+      "world": "alaska",
+      "mobile": true,
+      "survival": false,
+      "name": "frost-queen",
+      "boss": {
+        "x": 357,
+        "y": 28,
+        "width": 271,
+        "height": 22,
+        "top": 28,
+        "right": 628,
+        "bottom": 50,
+        "left": 357
+      },
+      "objective": {
+        "x": 8,
+        "y": 28,
+        "width": 341,
+        "height": 22,
+        "top": 28,
+        "right": 349,
+        "bottom": 50,
+        "left": 8
+      },
+      "text": "FROST QUEEN\nPHASE 1 · BLIZZARD",
+      "canvas": {
+        "x": 208.21875,
+        "y": 54,
+        "width": 323.546875,
+        "height": 182,
+        "top": 54,
+        "right": 531.765625,
+        "bottom": 236,
+        "left": 208.21875
+      }
+    },
+    {
+      "world": "socal",
+      "mobile": true,
+      "survival": true,
+      "name": "queen",
+      "boss": {
+        "x": 357,
+        "y": 50,
+        "width": 271,
+        "height": 22,
+        "top": 50,
+        "right": 628,
+        "bottom": 72,
+        "left": 357
+      },
+      "objective": {
+        "x": 8,
+        "y": 50,
+        "width": 341,
+        "height": 22,
+        "top": 50,
+        "right": 349,
+        "bottom": 72,
+        "left": 8
+      },
+      "text": "QUEEN OF BEIGE 10/10",
+      "canvas": {
+        "x": 227.765625,
+        "y": 76,
+        "width": 284.4375,
+        "height": 160,
+        "top": 76,
+        "right": 512.203125,
+        "bottom": 236,
+        "left": 227.765625
+      }
+    },
+    {
+      "world": "socal",
+      "mobile": true,
+      "survival": true,
+      "name": "court",
+      "boss": {
+        "x": 357,
+        "y": 50,
+        "width": 271,
+        "height": 22,
+        "top": 50,
+        "right": 628,
+        "bottom": 72,
+        "left": 357
+      },
+      "objective": {
+        "x": 8,
+        "y": 50,
+        "width": 341,
+        "height": 22,
+        "top": 50,
+        "right": 349,
+        "bottom": 72,
+        "left": 8
+      },
+      "text": "COURT OF SUPREMES · PHASE 3 · DRAIN WARNING",
+      "canvas": {
+        "x": 227.765625,
+        "y": 76,
+        "width": 284.4375,
+        "height": 160,
+        "top": 76,
+        "right": 512.203125,
+        "bottom": 236,
+        "left": 227.765625
+      }
+    },
+    {
+      "world": "tahoe",
+      "mobile": true,
+      "survival": true,
+      "name": "bloom",
+      "objective": {
+        "x": 8,
+        "y": 50,
+        "width": 341,
+        "height": 22,
+        "top": 50,
+        "right": 349,
+        "bottom": 72,
+        "left": 8
+      },
+      "text": "TOXIC BLOOM · 3 cores remain",
+      "canvas": {
+        "x": 227.765625,
+        "y": 76,
+        "width": 284.4375,
+        "height": 160,
+        "top": 76,
+        "right": 512.203125,
+        "bottom": 236,
+        "left": 227.765625
+      }
+    },
+    {
+      "world": "tahoe",
+      "mobile": true,
+      "survival": true,
+      "name": "pine-queen",
+      "boss": {
+        "x": 357,
+        "y": 50,
+        "width": 271,
+        "height": 22,
+        "top": 50,
+        "right": 628,
+        "bottom": 72,
+        "left": 357
+      },
+      "objective": {
+        "x": 8,
+        "y": 50,
+        "width": 341,
+        "height": 22,
+        "top": 50,
+        "right": 349,
+        "bottom": 72,
+        "left": 8
+      },
+      "text": "PINE BEETLE QUEEN\nPHASE 1",
+      "canvas": {
+        "x": 227.765625,
+        "y": 76,
+        "width": 284.4375,
+        "height": 160,
+        "top": 76,
+        "right": 512.203125,
+        "bottom": 236,
+        "left": 227.765625
+      }
+    },
+    {
+      "world": "alaska",
+      "mobile": true,
+      "survival": true,
+      "name": "pipeline",
+      "objective": {
+        "x": 8,
+        "y": 50,
+        "width": 341,
+        "height": 22,
+        "top": 50,
+        "right": 349,
+        "bottom": 72,
+        "left": 8
+      },
+      "text": "PIPELINE MELTDOWN · 3 valves left",
+      "canvas": {
+        "x": 227.765625,
+        "y": 76,
+        "width": 284.4375,
+        "height": 160,
+        "top": 76,
+        "right": 512.203125,
+        "bottom": 236,
+        "left": 227.765625
+      }
+    },
+    {
+      "world": "alaska",
+      "mobile": true,
+      "survival": true,
+      "name": "frost-queen",
+      "boss": {
+        "x": 357,
+        "y": 50,
+        "width": 271,
+        "height": 22,
+        "top": 50,
+        "right": 628,
+        "bottom": 72,
+        "left": 357
+      },
+      "objective": {
+        "x": 8,
+        "y": 50,
+        "width": 341,
+        "height": 22,
+        "top": 50,
+        "right": 349,
+        "bottom": 72,
+        "left": 8
+      },
+      "text": "FROST QUEEN\nPHASE 1 · BLIZZARD",
+      "canvas": {
+        "x": 227.765625,
+        "y": 76,
+        "width": 284.4375,
+        "height": 160,
+        "top": 76,
+        "right": 512.203125,
+        "bottom": 236,
+        "left": 227.765625
+      }
+    }
+  ]
+}

@@ -1,0 +1,7799 @@
+{
+  "baseline": "913298cfb774b25b11efe871b89f0d45b0f90879",
+  "method": "Fixed-camera/state and seeded initialization for matched visual fixtures. Completion/restoration states are controlled fixtures, not natural victory proof. Material observer wraps drawing only; whole-slice timing includes old scene/image/presentation work. Static180RAF draw samples are separate from busy encounter/native route evidence; heap is GC dependent.",
+  "results": [
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "home",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-home-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 0.5999999642372131,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 500,
+          "y": 548
+        },
+        "camera": 100,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "hillcrest",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-hillcrest-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 1,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2200,
+          "y": 548
+        },
+        "camera": 1800,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "pch",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-pch-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 1,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 4050,
+          "y": 548
+        },
+        "camera": 3650,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "weho",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-weho-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 1,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 5350,
+          "y": 548
+        },
+        "camera": 4950,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "hollywood",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-hollywood-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 1,
+        "firstSliceMaterialObserver": {
+          "calls": 3,
+          "ms": 0.19999998807907104
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 5900,
+          "y": 548
+        },
+        "camera": 5500,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-la-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 1.300000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.19999998807907104
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.5,
+          "p95": 0.6000000238418579,
+          "max": 0.7000000476837158
+        },
+        "rafMs": {
+          "median": 16.69999999999891,
+          "p95": 16.799999999999272,
+          "max": 16.80000000000109
+        },
+        "over33": 0,
+        "memoryBefore": 9181569,
+        "memoryAfter": 8091565,
+        "materials": null
+      }
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "shore",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-shore-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.19999998807907104,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 650,
+          "y": 498
+        },
+        "camera": 230,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "early",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-early-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 3.600000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.19999998807907104
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2200,
+          "y": 436.9287349594067
+        },
+        "camera": 1780,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-bloom-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 7.199999988079071,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.19999998807907104,
+          "p95": 0.30000001192092896,
+          "max": 0.40000003576278687
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.700000000000273,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 14935739,
+        "memoryAfter": 11029600,
+        "materials": null
+      }
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "lake-restored",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-lake-restored-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.40000003576278687,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.10000002384185791
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "middle",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-middle-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.19999998807907104,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 4900,
+          "y": 456.01738325712427
+        },
+        "camera": 4480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "late",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-late-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 7000,
+          "y": 361.82615321068414
+        },
+        "camera": 6580,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "forest",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-forest-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.10000002384185791,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 8660,
+          "y": 328.6087535467966
+        },
+        "camera": 8240,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "forest-restored",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-forest-restored-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.2999999523162842,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 8660,
+          "y": 328.6087535467966
+        },
+        "camera": 8240,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "opening",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-opening-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 0.20000004768371582,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 720,
+          "y": 548
+        },
+        "camera": 300,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-ice-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 0.3999999761581421,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.10000002384185791,
+          "p95": 0.20000004768371582,
+          "max": 0.30000001192092896
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999727,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 29275177,
+        "memoryAfter": 30454521,
+        "materials": null
+      }
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "glacier",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-glacier-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 0.19999998807907104,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 5000,
+          "y": 548
+        },
+        "camera": 4580,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "pipeline",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-pipeline-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 14.899999976158142,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 3940,
+          "y": 548
+        },
+        "camera": 3520,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "frost",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-frost-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 4.800000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 6800,
+          "y": 548
+        },
+        "camera": 6320,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "victory",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-victory-legacy-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 0.3999999761581421,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 7000,
+          "y": 548
+        },
+        "camera": 6320,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-la-survival-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 1.5,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.30000007152557373
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-bloom-survival-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 12.899999976158142,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.10000002384185791
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-ice-survival-1280x800-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "socal-la-legacy-932x430-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 11.599999964237213,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.5
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 174.4375,
+          "y": 76,
+          "width": 583.109375,
+          "height": 328,
+          "top": 76,
+          "right": 757.546875,
+          "bottom": 404,
+          "left": 174.4375
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "tahoe-bloom-legacy-932x430-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 11.100000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.09999996423721313
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 174.4375,
+          "y": 76,
+          "width": 583.109375,
+          "height": 328,
+          "top": 76,
+          "right": 757.546875,
+          "bottom": 404,
+          "left": 174.4375
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "alaska-ice-legacy-932x430-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 1.600000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 174.4375,
+          "y": 76,
+          "width": 583.109375,
+          "height": 328,
+          "top": 76,
+          "right": 757.546875,
+          "bottom": 404,
+          "left": 174.4375
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "socal-la-survival-932x430-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 11.299999952316284,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.30000007152557373
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 206.4375,
+          "y": 112,
+          "width": 519.109375,
+          "height": 292,
+          "top": 112,
+          "right": 725.546875,
+          "bottom": 404,
+          "left": 206.4375
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "tahoe-bloom-survival-932x430-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 9.800000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.20000004768371582
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 206.4375,
+          "y": 112,
+          "width": 519.109375,
+          "height": 292,
+          "top": 112,
+          "right": 725.546875,
+          "bottom": 404,
+          "left": 206.4375
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "alaska-ice-survival-932x430-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 1.600000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 206.4375,
+          "y": 112,
+          "width": 519.109375,
+          "height": 292,
+          "top": 112,
+          "right": 725.546875,
+          "bottom": 404,
+          "left": 206.4375
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "home",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-home-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 0.5,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 500,
+          "y": 548
+        },
+        "camera": 100,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "hillcrest",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-hillcrest-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 0.8999999761581421,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2200,
+          "y": 548
+        },
+        "camera": 1800,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "pch",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-pch-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 9.699999988079071,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 4050,
+          "y": 548
+        },
+        "camera": 3650,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "weho",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-weho-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 1.4000000357627869,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 5350,
+          "y": 548
+        },
+        "camera": 4950,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "hollywood",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-hollywood-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 1.100000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 3,
+          "ms": 0.20000004768371582
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 5900,
+          "y": 548
+        },
+        "camera": 5500,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-la-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 2.699999988079071,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.30000001192092896
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.7999999523162842,
+          "p95": 1.300000011920929,
+          "max": 1.600000023841858
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999727,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 9214675,
+        "memoryAfter": 9232059,
+        "materials": null
+      }
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "shore",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-shore-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 650,
+          "y": 498
+        },
+        "camera": 230,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "early",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-early-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 5.300000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.09999996423721313
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2200,
+          "y": 436.9287349594067
+        },
+        "camera": 1780,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-bloom-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 7.100000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.10000002384185791
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.5999999642372131,
+          "p95": 1.5,
+          "max": 1.600000023841858
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999727,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 10206583,
+        "memoryAfter": 10895852,
+        "materials": null
+      }
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "lake-restored",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-lake-restored-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.5999999642372131,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "middle",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-middle-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 1,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 4900,
+          "y": 456.01738325712427
+        },
+        "camera": 4480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "late",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-late-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.3999999761581421,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.10000002384185791
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 7000,
+          "y": 361.82615321068414
+        },
+        "camera": 6580,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "forest",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-forest-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.3999999761581421,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 8660,
+          "y": 328.6087535467966
+        },
+        "camera": 8240,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "forest-restored",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-forest-restored-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 8660,
+          "y": 328.6087535467966
+        },
+        "camera": 8240,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "opening",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-opening-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 720,
+          "y": 548
+        },
+        "camera": 300,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-ice-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 2,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.3999999761581421,
+          "p95": 1.199999988079071,
+          "max": 1.4000000357627869
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999955,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 10218369,
+        "memoryAfter": 11385657,
+        "materials": null
+      }
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "glacier",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-glacier-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 1.600000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 5000,
+          "y": 548
+        },
+        "camera": 4580,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "pipeline",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-pipeline-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 20.30000001192093,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 3940,
+          "y": 548
+        },
+        "camera": 3520,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "frost",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-frost-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 7,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 6800,
+          "y": 548
+        },
+        "camera": 6320,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "victory",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-victory-legacy-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 0.5999999642372131,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 7000,
+          "y": 548
+        },
+        "camera": 6320,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-la-survival-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 14,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.40000003576278687
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 198,
+          "y": 112,
+          "width": 448,
+          "height": 252,
+          "top": 112,
+          "right": 646,
+          "bottom": 364,
+          "left": 198
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-bloom-survival-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 14.899999976158142,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.30000001192092896
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 198,
+          "y": 112,
+          "width": 448,
+          "height": 252,
+          "top": 112,
+          "right": 646,
+          "bottom": 364,
+          "left": 198
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-ice-survival-844x390-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 2,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 198,
+          "y": 112,
+          "width": 448,
+          "height": 252,
+          "top": 112,
+          "right": 646,
+          "bottom": 364,
+          "left": 198
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "socal-la-legacy-740x280-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 16.80000001192093,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.5000000596046448
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 226,
+          "y": 92,
+          "width": 288,
+          "height": 162,
+          "top": 92,
+          "right": 514,
+          "bottom": 254,
+          "left": 226
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "tahoe-bloom-legacy-740x280-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 16.30000001192093,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.30000001192092896
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 226,
+          "y": 92,
+          "width": 288,
+          "height": 162,
+          "top": 92,
+          "right": 514,
+          "bottom": 254,
+          "left": 226
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "alaska-ice-legacy-740x280-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 2.600000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 226,
+          "y": 92,
+          "width": 288,
+          "height": 162,
+          "top": 92,
+          "right": 514,
+          "bottom": 254,
+          "left": 226
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "socal-la-survival-740x280-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 16.69999998807907,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.5999999642372131
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 258,
+          "y": 128,
+          "width": 224,
+          "height": 126,
+          "top": 128,
+          "right": 482,
+          "bottom": 254,
+          "left": 258
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "tahoe-bloom-survival-740x280-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 17.200000047683716,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.30000001192092896
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 258,
+          "y": 128,
+          "width": 224,
+          "height": 126,
+          "top": 128,
+          "right": 482,
+          "bottom": 254,
+          "left": 258
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "alaska-ice-survival-740x280-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 1.5999999642372131,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 258,
+          "y": 128,
+          "width": 224,
+          "height": 126,
+          "top": 128,
+          "right": 482,
+          "bottom": 254,
+          "left": 258
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "socal-la-legacy-740x240-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 17.19999998807907,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.3999999165534973
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 261.546875,
+          "y": 92,
+          "width": 216.875,
+          "height": 122,
+          "top": 92,
+          "right": 478.421875,
+          "bottom": 214,
+          "left": 261.546875
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 1.300000011920929,
+          "p95": 1.600000023841858,
+          "max": 1.800000011920929
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.700000000000273,
+          "max": 16.799999999999955
+        },
+        "over33": 0,
+        "memoryBefore": 19286218,
+        "memoryAfter": 8303332,
+        "materials": null
+      }
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "tahoe-bloom-legacy-740x240-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 15.900000035762787,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.09999996423721313
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 261.546875,
+          "y": 92,
+          "width": 216.875,
+          "height": 122,
+          "top": 92,
+          "right": 478.421875,
+          "bottom": 214,
+          "left": 261.546875
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.800000011920929,
+          "p95": 1.5,
+          "max": 2.099999964237213
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.700000000000273,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 10041656,
+        "memoryAfter": 10767749,
+        "materials": null
+      }
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "alaska-ice-legacy-740x240-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 2.899999976158142,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 261.546875,
+          "y": 92,
+          "width": 216.875,
+          "height": 122,
+          "top": 92,
+          "right": 478.421875,
+          "bottom": 214,
+          "left": 261.546875
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.6000000238418579,
+          "p95": 1.300000011920929,
+          "max": 1.4000000357627869
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999955,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 37752211,
+        "memoryAfter": 38930283,
+        "materials": null
+      }
+    },
+    {
+      "label": "before",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "socal-la-survival-740x240-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 11871975,
+          "encodedBodyBytes": 11856975,
+          "decodedBodyBytes": 11856975
+        },
+        "firstSliceDrawMs": 16,
+        "firstSliceMaterialObserver": {
+          "calls": 10,
+          "ms": 0.7000000476837158
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 293.546875,
+          "y": 128,
+          "width": 152.875,
+          "height": 86,
+          "top": 128,
+          "right": 446.421875,
+          "bottom": 214,
+          "left": 293.546875
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "tahoe-bloom-survival-740x240-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 44,
+          "transferBytes": 12006246,
+          "encodedBodyBytes": 11993046,
+          "decodedBodyBytes": 11993046
+        },
+        "firstSliceDrawMs": 15.5,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.19999998807907104
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 293.546875,
+          "y": 128,
+          "width": 152.875,
+          "height": 86,
+          "top": 128,
+          "right": 446.421875,
+          "bottom": 214,
+          "left": 293.546875
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "before",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "alaska-ice-survival-740x240-before.png",
+      "fixture": {
+        "transfer": {
+          "requests": 48,
+          "transferBytes": 12088251,
+          "encodedBodyBytes": 12073851,
+          "decodedBodyBytes": 12073851
+        },
+        "firstSliceDrawMs": 1.699999988079071,
+        "firstSliceMaterialObserver": {
+          "calls": 0,
+          "ms": 0
+        },
+        "before": null,
+        "after": null,
+        "canvas": {
+          "x": 293.546875,
+          "y": 128,
+          "width": 152.875,
+          "height": 86,
+          "top": 128,
+          "right": 446.421875,
+          "bottom": 214,
+          "left": 293.546875
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "home",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-home-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 51,
+          "transferBytes": 11892071,
+          "encodedBodyBytes": 11876771,
+          "decodedBodyBytes": 11876771
+        },
+        "firstSliceDrawMs": 0.5,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 500,
+          "y": 548
+        },
+        "camera": 100,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "hillcrest",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-hillcrest-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 51,
+          "transferBytes": 11892071,
+          "encodedBodyBytes": 11876771,
+          "decodedBodyBytes": 11876771
+        },
+        "firstSliceDrawMs": 0.7999999523162842,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2200,
+          "y": 548
+        },
+        "camera": 1800,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "pch",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-pch-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 1.399999976158142,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 4,
+          "maxTiles": 14,
+          "tilePixelBytes": 32768,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 4050,
+          "y": 548
+        },
+        "camera": 3650,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "weho",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-weho-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 1.100000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 6,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 4,
+          "maxTiles": 14,
+          "tilePixelBytes": 32768,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 4,
+          "maxTiles": 14,
+          "tilePixelBytes": 32768,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 5350,
+          "y": 548
+        },
+        "camera": 4950,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "hollywood",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-hollywood-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 2.199999988079071,
+        "firstSliceMaterialObserver": {
+          "calls": 8,
+          "ms": 0.30000001192092896
+        },
+        "before": {
+          "cachedTiles": 4,
+          "maxTiles": 14,
+          "tilePixelBytes": 32768,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 5900,
+          "y": 548
+        },
+        "camera": 5500,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-la-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 1.300000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 6,
+          "maxTiles": 14,
+          "tilePixelBytes": 49152,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.3999999761581421,
+          "p95": 0.5,
+          "max": 0.6000000238418579
+        },
+        "rafMs": {
+          "median": 16.69999999999891,
+          "p95": 16.799999999999272,
+          "max": 16.80000000000109
+        },
+        "over33": 0,
+        "memoryBefore": 9117049,
+        "memoryAfter": 8400181,
+        "materials": {
+          "cachedTiles": 6,
+          "maxTiles": 14,
+          "tilePixelBytes": 49152,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "shore",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-shore-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.09999996423721313
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 650,
+          "y": 498
+        },
+        "camera": 230,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "early",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-early-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 4.300000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 6,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2200,
+          "y": 436.9287349594067
+        },
+        "camera": 1780,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-bloom-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 7.299999952316284,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.5,
+          "p95": 1.100000023841858,
+          "max": 1.9000000357627869
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999955,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 10193687,
+        "memoryAfter": 10816184,
+        "materials": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "lake-restored",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-lake-restored-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 1.100000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "middle",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-middle-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 6,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 4900,
+          "y": 456.01738325712427
+        },
+        "camera": 4480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "late",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-late-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.20000004768371582,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 7000,
+          "y": 361.82615321068414
+        },
+        "camera": 6580,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "forest",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-forest-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 8660,
+          "y": 328.6087535467966
+        },
+        "camera": 8240,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "forest-restored",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-forest-restored-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 8660,
+          "y": 328.6087535467966
+        },
+        "camera": 8240,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "opening",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-opening-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 720,
+          "y": 548
+        },
+        "camera": 300,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-ice-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 0.6000000238418579,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.3999999761581421
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.5,
+          "p95": 1,
+          "max": 1.199999988079071
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999727,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 15553640,
+        "memoryAfter": 10698154,
+        "materials": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "glacier",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-glacier-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 0.40000003576278687,
+        "firstSliceMaterialObserver": {
+          "calls": 12,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 5000,
+          "y": 548
+        },
+        "camera": 4580,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "pipeline",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-pipeline-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 14.600000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 6,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 3940,
+          "y": 548
+        },
+        "camera": 3520,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "frost",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-frost-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 4.5,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": true,
+            "won": false,
+            "phase": 0.45,
+            "maxAlpha": 0.17
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 6800,
+          "y": 548
+        },
+        "camera": 6320,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "victory",
+      "survival": false,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-victory-legacy-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 0.40000003576278687,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": true,
+            "won": false,
+            "phase": 0.45,
+            "maxAlpha": 0.17
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": true,
+            "won": true,
+            "phase": 0.45,
+            "maxAlpha": 0.44
+          }
+        },
+        "canvas": {
+          "x": 53.328125,
+          "y": 64,
+          "width": 1173.328125,
+          "height": 660,
+          "top": 64,
+          "right": 1226.65625,
+          "bottom": 724,
+          "left": 53.328125
+        },
+        "player": {
+          "x": 7000,
+          "y": 548
+        },
+        "camera": 6320,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "socal-la-survival-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 3.600000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0.30000001192092896
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "tahoe-bloom-survival-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 15.5,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.19999998807907104
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "file": "alaska-ice-survival-1280x800-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 0.699999988079071,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.30000001192092896
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 85.328125,
+          "y": 100,
+          "width": 1109.328125,
+          "height": 624,
+          "top": 100,
+          "right": 1194.65625,
+          "bottom": 724,
+          "left": 85.328125
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "socal-la-legacy-932x430-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 19.100000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0.40000003576278687
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 174.4375,
+          "y": 76,
+          "width": 583.109375,
+          "height": 328,
+          "top": 76,
+          "right": 757.546875,
+          "bottom": 404,
+          "left": 174.4375
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "tahoe-bloom-legacy-932x430-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 11.800000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 174.4375,
+          "y": 76,
+          "width": 583.109375,
+          "height": 328,
+          "top": 76,
+          "right": 757.546875,
+          "bottom": 404,
+          "left": 174.4375
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "alaska-ice-legacy-932x430-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 3.5,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.30000001192092896
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 174.4375,
+          "y": 76,
+          "width": 583.109375,
+          "height": 328,
+          "top": 76,
+          "right": 757.546875,
+          "bottom": 404,
+          "left": 174.4375
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "socal-la-survival-932x430-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 16.69999998807907,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0.40000003576278687
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 206.4375,
+          "y": 112,
+          "width": 519.109375,
+          "height": 292,
+          "top": 112,
+          "right": 725.546875,
+          "bottom": 404,
+          "left": 206.4375
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "tahoe-bloom-survival-932x430-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 15.800000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.40000003576278687
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 206.4375,
+          "y": 112,
+          "width": 519.109375,
+          "height": 292,
+          "top": 112,
+          "right": 725.546875,
+          "bottom": 404,
+          "left": 206.4375
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "file": "alaska-ice-survival-932x430-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 1.9000000357627869,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.30000007152557373
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 206.4375,
+          "y": 112,
+          "width": 519.109375,
+          "height": 292,
+          "top": 112,
+          "right": 725.546875,
+          "bottom": 404,
+          "left": 206.4375
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "home",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-home-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 0.5,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 500,
+          "y": 548
+        },
+        "camera": 100,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "hillcrest",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-hillcrest-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 0.8999999761581421,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2200,
+          "y": 548
+        },
+        "camera": 1800,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "pch",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-pch-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 11.199999988079071,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.19999998807907104
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 4,
+          "maxTiles": 14,
+          "tilePixelBytes": 32768,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 4050,
+          "y": 548
+        },
+        "camera": 3650,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "weho",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-weho-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 1.5,
+        "firstSliceMaterialObserver": {
+          "calls": 6,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 4,
+          "maxTiles": 14,
+          "tilePixelBytes": 32768,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 4,
+          "maxTiles": 14,
+          "tilePixelBytes": 32768,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 5350,
+          "y": 548
+        },
+        "camera": 4950,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "hollywood",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-hollywood-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 2.600000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 8,
+          "ms": 0.19999998807907104
+        },
+        "before": {
+          "cachedTiles": 4,
+          "maxTiles": 14,
+          "tilePixelBytes": 32768,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 5900,
+          "y": 548
+        },
+        "camera": 5500,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-la-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 2.899999976158142,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0.19999998807907104
+        },
+        "before": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 6,
+          "maxTiles": 14,
+          "tilePixelBytes": 49152,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.9000000357627869,
+          "p95": 1.2000000476837158,
+          "max": 1.399999976158142
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999955,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 9162779,
+        "memoryAfter": 8527647,
+        "materials": {
+          "cachedTiles": 6,
+          "maxTiles": 14,
+          "tilePixelBytes": 49152,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "shore",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-shore-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.40000003576278687,
+        "firstSliceMaterialObserver": {
+          "calls": 4,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 650,
+          "y": 498
+        },
+        "camera": 230,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "early",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-early-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 5.899999976158142,
+        "firstSliceMaterialObserver": {
+          "calls": 6,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2200,
+          "y": 436.9287349594067
+        },
+        "camera": 1780,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-bloom-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 8.600000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.09999996423721313
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.6000000238418579,
+          "p95": 1.5999999642372131,
+          "max": 1.800000011920929
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999955,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 10279127,
+        "memoryAfter": 10898148,
+        "materials": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "lake-restored",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-lake-restored-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.5,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "middle",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-middle-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.8999999761581421,
+        "firstSliceMaterialObserver": {
+          "calls": 6,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 4900,
+          "y": 456.01738325712427
+        },
+        "camera": 4480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "late",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-late-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 7000,
+          "y": 361.82615321068414
+        },
+        "camera": 6580,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "forest",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-forest-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.20000004768371582,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 8660,
+          "y": 328.6087535467966
+        },
+        "camera": 8240,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "forest-restored",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-forest-restored-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 0.30000001192092896,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 8660,
+          "y": 328.6087535467966
+        },
+        "camera": 8240,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "opening",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-opening-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 0.3999999761581421,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 720,
+          "y": 548
+        },
+        "camera": 300,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-ice-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 2.300000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.19999998807907104
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.6000000238418579,
+          "p95": 1.399999976158142,
+          "max": 1.5
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999727,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 10975185,
+        "memoryAfter": 10468844,
+        "materials": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "glacier",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-glacier-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 2,
+        "firstSliceMaterialObserver": {
+          "calls": 12,
+          "ms": 0.30000001192092896
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 5000,
+          "y": 548
+        },
+        "camera": 4580,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "pipeline",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-pipeline-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 19.69999998807907,
+        "firstSliceMaterialObserver": {
+          "calls": 6,
+          "ms": 0
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 3940,
+          "y": 548
+        },
+        "camera": 3520,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "frost",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-frost-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 6.200000047683716,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0.30000001192092896
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": true,
+            "won": false,
+            "phase": 0.45,
+            "maxAlpha": 0.17
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 6800,
+          "y": 548
+        },
+        "camera": 6320,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "victory",
+      "survival": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-victory-legacy-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 0.7999999523162842,
+        "firstSliceMaterialObserver": {
+          "calls": 2,
+          "ms": 0.09999996423721313
+        },
+        "before": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": true,
+            "won": false,
+            "phase": 0.45,
+            "maxAlpha": 0.17
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": true,
+            "won": true,
+            "phase": 0.45,
+            "maxAlpha": 0.44
+          }
+        },
+        "canvas": {
+          "x": 166,
+          "y": 76,
+          "width": 512,
+          "height": 288,
+          "top": 76,
+          "right": 678,
+          "bottom": 364,
+          "left": 166
+        },
+        "player": {
+          "x": 7000,
+          "y": 548
+        },
+        "camera": 6320,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "socal-la-survival-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 15.599999964237213,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0.30000001192092896
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 198,
+          "y": 112,
+          "width": 448,
+          "height": 252,
+          "top": 112,
+          "right": 646,
+          "bottom": 364,
+          "left": 198
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "tahoe-bloom-survival-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 15.299999952316284,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.19999998807907104
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 198,
+          "y": 112,
+          "width": 448,
+          "height": 252,
+          "top": 112,
+          "right": 646,
+          "bottom": 364,
+          "left": 198
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "alaska-ice-survival-844x390-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 2.300000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.20000004768371582
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 198,
+          "y": 112,
+          "width": 448,
+          "height": 252,
+          "top": 112,
+          "right": 646,
+          "bottom": 364,
+          "left": 198
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "socal-la-legacy-740x280-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 19.30000001192093,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0.699999988079071
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 172.65625,
+          "y": 54,
+          "width": 394.65625,
+          "height": 222,
+          "top": 54,
+          "right": 567.3125,
+          "bottom": 276,
+          "left": 172.65625
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "tahoe-bloom-legacy-740x280-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 17.799999952316284,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.20000004768371582
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 172.65625,
+          "y": 54,
+          "width": 394.65625,
+          "height": 222,
+          "top": 54,
+          "right": 567.3125,
+          "bottom": 276,
+          "left": 172.65625
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "alaska-ice-legacy-740x280-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 3.199999988079071,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.40000003576278687
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 172.65625,
+          "y": 54,
+          "width": 394.65625,
+          "height": 222,
+          "top": 54,
+          "right": 567.3125,
+          "bottom": 276,
+          "left": 172.65625
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "socal-la-survival-740x280-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 16.400000035762787,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0.3999999761581421
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 192.21875,
+          "y": 76,
+          "width": 355.546875,
+          "height": 200,
+          "top": 76,
+          "right": 547.765625,
+          "bottom": 276,
+          "left": 192.21875
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "tahoe-bloom-survival-740x280-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 15.5,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.19999998807907104
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 192.21875,
+          "y": 76,
+          "width": 355.546875,
+          "height": 200,
+          "top": 76,
+          "right": 547.765625,
+          "bottom": 276,
+          "left": 192.21875
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 280
+      },
+      "file": "alaska-ice-survival-740x280-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 2.100000023841858,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.10000002384185791
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": false,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 192.21875,
+          "y": 76,
+          "width": 355.546875,
+          "height": 200,
+          "top": 76,
+          "right": 547.765625,
+          "bottom": 276,
+          "left": 192.21875
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "socal-la-legacy-740x240-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 19.799999952316284,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0.6000000834465027
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 208.21875,
+          "y": 54,
+          "width": 323.546875,
+          "height": 182,
+          "top": 54,
+          "right": 531.765625,
+          "bottom": 236,
+          "left": 208.21875
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 1.0999999642372131,
+          "p95": 2.100000023841858,
+          "max": 2.5
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.700000000000273,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 19198911,
+        "memoryAfter": 7944965,
+        "materials": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "tahoe-bloom-legacy-740x240-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 16.899999976158142,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.30000001192092896
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 208.21875,
+          "y": 54,
+          "width": 323.546875,
+          "height": 182,
+          "top": 54,
+          "right": 531.765625,
+          "bottom": 236,
+          "left": 208.21875
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.6000000238418579,
+          "p95": 1.699999988079071,
+          "max": 1.800000011920929
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.700000000000273,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 10046237,
+        "memoryAfter": 10841750,
+        "materials": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": false,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "alaska-ice-legacy-740x240-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 3.300000011920929,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.5
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 208.21875,
+          "y": 54,
+          "width": 323.546875,
+          "height": 182,
+          "top": 54,
+          "right": 531.765625,
+          "bottom": 236,
+          "left": 208.21875
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": {
+        "drawCpuMs": {
+          "median": 0.7999999523162842,
+          "p95": 1.4000000357627869,
+          "max": 1.899999976158142
+        },
+        "rafMs": {
+          "median": 16.699999999999818,
+          "p95": 16.799999999999955,
+          "max": 16.800000000000182
+        },
+        "over33": 0,
+        "memoryBefore": 30988726,
+        "memoryAfter": 32229586,
+        "materials": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "after",
+      "world": "socal",
+      "name": "la",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "socal-la-survival-740x240-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 52,
+          "transferBytes": 11907651,
+          "encodedBodyBytes": 11892051,
+          "decodedBodyBytes": 11892051
+        },
+        "firstSliceDrawMs": 19.69999998807907,
+        "firstSliceMaterialObserver": {
+          "calls": 11,
+          "ms": 0.5000000596046448
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 5,
+          "maxTiles": 14,
+          "tilePixelBytes": 40960,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 227.765625,
+          "y": 76,
+          "width": 284.4375,
+          "height": 160,
+          "top": 76,
+          "right": 512.203125,
+          "bottom": 236,
+          "left": 227.765625
+        },
+        "player": {
+          "x": 7120,
+          "y": 548
+        },
+        "camera": 6720,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "tahoe",
+      "name": "bloom",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "tahoe-bloom-survival-740x240-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 45,
+          "transferBytes": 12020044,
+          "encodedBodyBytes": 12006544,
+          "decodedBodyBytes": 12006544
+        },
+        "firstSliceDrawMs": 15.5,
+        "firstSliceMaterialObserver": {
+          "calls": 5,
+          "ms": 0.09999996423721313
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 227.765625,
+          "y": 76,
+          "width": 284.4375,
+          "height": 160,
+          "top": 76,
+          "right": 512.203125,
+          "bottom": 236,
+          "left": 227.765625
+        },
+        "player": {
+          "x": 2800,
+          "y": 407.3470318790181
+        },
+        "camera": 2380,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    },
+    {
+      "label": "after",
+      "world": "alaska",
+      "name": "ice",
+      "survival": true,
+      "viewport": {
+        "width": 740,
+        "height": 240
+      },
+      "file": "alaska-ice-survival-740x240-after.png",
+      "fixture": {
+        "transfer": {
+          "requests": 50,
+          "transferBytes": 12106711,
+          "encodedBodyBytes": 12091711,
+          "decodedBodyBytes": 12091711
+        },
+        "firstSliceDrawMs": 1.5999999642372131,
+        "firstSliceMaterialObserver": {
+          "calls": 7,
+          "ms": 0.09999996423721313
+        },
+        "before": {
+          "cachedTiles": 2,
+          "maxTiles": 14,
+          "tilePixelBytes": 16384,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "after": {
+          "cachedTiles": 3,
+          "maxTiles": 14,
+          "tilePixelBytes": 24576,
+          "reducedMotion": true,
+          "aurora": {
+            "visible": false,
+            "won": false,
+            "phase": 0,
+            "maxAlpha": 0
+          }
+        },
+        "canvas": {
+          "x": 227.765625,
+          "y": 76,
+          "width": 284.4375,
+          "height": 160,
+          "top": 76,
+          "right": 512.203125,
+          "bottom": 236,
+          "left": 227.765625
+        },
+        "player": {
+          "x": 2900,
+          "y": 548
+        },
+        "camera": 2480,
+        "logical": [
+          1280,
+          720
+        ],
+        "smoothing": false
+      },
+      "perf": null
+    }
+  ]
+}

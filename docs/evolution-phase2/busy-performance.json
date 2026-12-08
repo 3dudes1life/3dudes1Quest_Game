@@ -1,0 +1,4098 @@
+{
+  "baseline": "913298cfb774b25b11efe871b89f0d45b0f90879",
+  "method": "Sequential original demanding encounter probes, fixed initialization seed, native T activation after controlled full-charge setup. Includes actual simulation, particles and boss attacks. Local browser timing/heap observations; no physical phone, GPU-memory, sustained thermal or natural-victory certification.",
+  "runs": [
+    {
+      "compact": false,
+      "seed": 1992,
+      "sourceSha256": "4bc1f7371892cb7cf376e1c4b9655920d2455c78fbafbd615f0731244e44c2b3",
+      "probeChanges": "Existing probe assertions and mechanics retained. Added deterministic initialization seed; compact variant selects740x240 and strengthens its viewport bounds.",
+      "method": "Matched sequential Chrome desktop/touch profiles. Controlled existing encounter prerequisites: nine judges, Bloom with native minions, phase3 Pine Queen after native larvae/flyer updates, Pipeline flood, phase3 Frost with native salmon/blizzard. 179 real RAF intervals per scene, full team charge fixture followed by actual T at about1s. Warm scene pacing includes simulation and team effects; not GPU timing or a normal route.",
+      "results": [
+        {
+          "label": "baseline",
+          "world": "socal",
+          "mobile": false,
+          "name": "queen",
+          "boss": {
+            "x": 760,
+            "y": 80,
+            "width": 512,
+            "height": 23,
+            "top": 80,
+            "right": 1272,
+            "bottom": 103,
+            "left": 760
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "QUEEN OF BEIGE 10/10",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999272,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 22,
+              "playing": true,
+              "completed": false,
+              "voices": 7,
+              "musicVoices": 5,
+              "sfxVoices": 2,
+              "ahead": 0.21354263565891385,
+              "peakVoices": 15,
+              "scheduled": 107,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 1,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 2,
+                "throuple": 1,
+                "queenWave": 1,
+                "warning": 2,
+                "queenHeart": 1,
+                "heartPop": 1,
+                "cookie": 1,
+                "queenCookie": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.18633995950222015,
+              "rms": 0.10059276621456063
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 13,
+              "contourBytes": 1712152,
+              "contourBuilds": 13,
+              "draws": 244,
+              "backgrounds": 184,
+              "failed": [],
+              "poses": {
+                "walk": 141,
+                "idle": 2,
+                "hurt": 12,
+                "prepare": 36,
+                "attack": 24,
+                "transform": 29
+              },
+              "lastPanel": 2
+            },
+            "heap": 8624660,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "socal",
+          "mobile": false,
+          "name": "court",
+          "boss": {
+            "x": 760,
+            "y": 80,
+            "width": 512,
+            "height": 23,
+            "top": 80,
+            "right": 1272,
+            "bottom": 103,
+            "left": 760
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "COURT OF SUPREMES · PHASE 3 · POWERS READY",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "victory",
+              "cursor": 4,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.15475757575757676,
+              "peakVoices": 20,
+              "scheduled": 221,
+              "dropped": 0,
+              "transitions": 4,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 2,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 4,
+                "throuple": 2,
+                "queenWave": 2,
+                "warning": 3,
+                "queenHeart": 1,
+                "heartPop": 2,
+                "cookie": 2,
+                "queenCookie": 1,
+                "damage": 1,
+                "ricochet": 4,
+                "queenVictory": 1,
+                "bossAppear": 1,
+                "hit": 6,
+                "defeat": 6,
+                "bossDefeat": 1
+              },
+              "signalPeak": 0.09469303488731384,
+              "rms": 0.04663266554363914
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 20,
+              "contourBytes": 2673840,
+              "contourBuilds": 20,
+              "draws": 1641,
+              "backgrounds": 365,
+              "failed": [],
+              "poses": {
+                "walk": 606,
+                "idle": 2,
+                "hurt": 93,
+                "prepare": 36,
+                "attack": 24,
+                "transform": 371,
+                "defeat": 509
+              },
+              "lastPanel": 5
+            },
+            "heap": 9206441,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "tahoe",
+          "mobile": false,
+          "name": "bloom",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "TOXIC BLOOM · 3 cores remain",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999727,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.1969534883720927,
+              "peakVoices": 13,
+              "scheduled": 81,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 1,
+                "warning": 2,
+                "throuple": 1,
+                "bossHit": 3,
+                "hit": 1,
+                "defeat": 1
+              },
+              "signalPeak": 0.049035463482141495,
+              "rms": 0.014177485024044688
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 13,
+              "contourBytes": 1986584,
+              "contourBuilds": 13,
+              "draws": 692,
+              "backgrounds": 369,
+              "failed": [],
+              "poses": {
+                "walk": 384,
+                "attack": 35,
+                "idle": 104,
+                "hurt": 58,
+                "defeat": 104,
+                "prepare": 7
+              },
+              "lastPanel": 1
+            },
+            "heap": 10651248,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "tahoe",
+          "mobile": false,
+          "name": "pine-queen",
+          "boss": {
+            "x": 760,
+            "y": 80,
+            "width": 512,
+            "height": 31,
+            "top": 80,
+            "right": 1272,
+            "bottom": 111,
+            "left": 760
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "PINE BEETLE QUEEN\nPHASE 3",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 37,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.1151550387596938,
+              "peakVoices": 21,
+              "scheduled": 172,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 2,
+                "warning": 3,
+                "throuple": 2,
+                "bossHit": 6,
+                "hit": 4,
+                "defeat": 4,
+                "ricochet": 1,
+                "bossDefeat": 1,
+                "checkpoint": 1,
+                "damage": 2
+              },
+              "signalPeak": 0.10886865854263306,
+              "rms": 0.04493660510516096
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 26,
+              "contourBytes": 3855912,
+              "contourBuilds": 26,
+              "draws": 4018,
+              "backgrounds": 550,
+              "failed": [],
+              "poses": {
+                "walk": 455,
+                "attack": 2287,
+                "idle": 104,
+                "hurt": 281,
+                "defeat": 884,
+                "prepare": 7
+              },
+              "lastPanel": 3
+            },
+            "heap": 9816864,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "alaska",
+          "mobile": false,
+          "name": "pipeline",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "RISING RIVER · reach high ground →",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000273,
+            "max": 16.799999999999955,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 5,
+              "sfxVoices": 0,
+              "ahead": 0.24385714285714144,
+              "peakVoices": 16,
+              "scheduled": 85,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 1,
+                "land": 1,
+                "throuple": 1,
+                "heartPop": 2,
+                "ice": 2,
+                "cookie": 2
+              },
+              "signalPeak": 0.10592050850391388,
+              "rms": 0.04157643127174687
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 14,
+              "contourBytes": 331040,
+              "contourBuilds": 14,
+              "draws": 2978,
+              "backgrounds": 188,
+              "failed": [],
+              "poses": {
+                "walk": 2978
+              },
+              "lastPanel": 3
+            },
+            "heap": 10520954,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "alaska",
+          "mobile": false,
+          "name": "frost-queen",
+          "boss": {
+            "x": 760,
+            "y": 80,
+            "width": 512,
+            "height": 31,
+            "top": 80,
+            "right": 1272,
+            "bottom": 111,
+            "left": 760
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "FROST QUEEN\nPHASE 1 · BLIZZARD",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 37,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.20480952380952466,
+              "peakVoices": 16,
+              "scheduled": 168,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 2,
+                "land": 1,
+                "throuple": 2,
+                "heartPop": 4,
+                "ice": 3,
+                "cookie": 3,
+                "warning": 2,
+                "bossHit": 2,
+                "ricochet": 1,
+                "snow": 1,
+                "salmon": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.13648831844329834,
+              "rms": 0.0455226173572307
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 21,
+              "contourBytes": 2151872,
+              "contourBuilds": 21,
+              "draws": 6116,
+              "backgrounds": 370,
+              "failed": [],
+              "poses": {
+                "walk": 5948,
+                "transform": 38,
+                "hurt": 46,
+                "prepare": 49,
+                "attack": 35
+              },
+              "lastPanel": 4
+            },
+            "heap": 12100554,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "socal",
+          "mobile": true,
+          "name": "queen",
+          "boss": {
+            "x": 498.40625,
+            "y": 80,
+            "width": 337.59375,
+            "height": 23,
+            "top": 80,
+            "right": 836,
+            "bottom": 103,
+            "left": 498.40625
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "QUEEN OF BEIGE 10/10",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.800000000000182,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 6,
+              "musicVoices": 4,
+              "sfxVoices": 2,
+              "ahead": 0.2182868217054259,
+              "peakVoices": 14,
+              "scheduled": 98,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 1,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 2,
+                "throuple": 1,
+                "queenWave": 1,
+                "warning": 2,
+                "queenHeart": 1,
+                "heartPop": 1,
+                "cookie": 1,
+                "queenCookie": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.1878163069486618,
+              "rms": 0.0868475789885401
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 13,
+              "contourBytes": 1712152,
+              "contourBuilds": 13,
+              "draws": 291,
+              "backgrounds": 185,
+              "failed": [],
+              "poses": {
+                "walk": 187,
+                "idle": 4,
+                "hurt": 11,
+                "prepare": 37,
+                "attack": 23,
+                "transform": 29
+              },
+              "lastPanel": 2
+            },
+            "heap": 9128162,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "socal",
+          "mobile": true,
+          "name": "court",
+          "boss": {
+            "x": 498.40625,
+            "y": 80,
+            "width": 337.59375,
+            "height": 23,
+            "top": 80,
+            "right": 836,
+            "bottom": 103,
+            "left": 498.40625
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "COURT OF SUPREMES · PHASE 3 · POWERS READY",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999272,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "victory",
+              "cursor": 4,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.14942424242424313,
+              "peakVoices": 19,
+              "scheduled": 209,
+              "dropped": 0,
+              "transitions": 4,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 2,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 4,
+                "throuple": 2,
+                "queenWave": 2,
+                "warning": 3,
+                "queenHeart": 1,
+                "heartPop": 2,
+                "cookie": 2,
+                "queenCookie": 1,
+                "damage": 1,
+                "ricochet": 4,
+                "queenVictory": 1,
+                "bossAppear": 1,
+                "hit": 6,
+                "defeat": 6,
+                "bossDefeat": 1
+              },
+              "signalPeak": 0.09469303488731384,
+              "rms": 0.04602850868564951
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 20,
+              "contourBytes": 2673840,
+              "contourBuilds": 20,
+              "draws": 1688,
+              "backgrounds": 366,
+              "failed": [],
+              "poses": {
+                "walk": 643,
+                "idle": 4,
+                "hurt": 93,
+                "prepare": 37,
+                "attack": 23,
+                "transform": 380,
+                "defeat": 508
+              },
+              "lastPanel": 5
+            },
+            "heap": 8852887,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "tahoe",
+          "mobile": true,
+          "name": "bloom",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "TOXIC BLOOM · 3 cores remain",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000273,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 5,
+              "sfxVoices": 0,
+              "ahead": 0.24495348837209274,
+              "peakVoices": 14,
+              "scheduled": 81,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 1,
+                "warning": 2,
+                "throuple": 1,
+                "bossHit": 3,
+                "hit": 1,
+                "defeat": 1
+              },
+              "signalPeak": 0.1092354953289032,
+              "rms": 0.043300964601930586
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 13,
+              "contourBytes": 1986584,
+              "contourBuilds": 13,
+              "draws": 687,
+              "backgrounds": 367,
+              "failed": [],
+              "poses": {
+                "walk": 378,
+                "attack": 38,
+                "idle": 101,
+                "hurt": 57,
+                "defeat": 106,
+                "prepare": 7
+              },
+              "lastPanel": 1
+            },
+            "heap": 11637678,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "tahoe",
+          "mobile": true,
+          "name": "pine-queen",
+          "boss": {
+            "x": 498.40625,
+            "y": 80,
+            "width": 337.59375,
+            "height": 31,
+            "top": 80,
+            "right": 836,
+            "bottom": 111,
+            "left": 498.40625
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "PINE BEETLE QUEEN\nPHASE 3",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.800000000000182,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 37,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 5,
+              "sfxVoices": 0,
+              "ahead": 0.2538217054263603,
+              "peakVoices": 23,
+              "scheduled": 170,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 2,
+                "warning": 3,
+                "throuple": 2,
+                "bossHit": 5,
+                "hit": 4,
+                "defeat": 4,
+                "ricochet": 1,
+                "bossDefeat": 1,
+                "checkpoint": 1,
+                "damage": 2
+              },
+              "signalPeak": 0.11108182370662689,
+              "rms": 0.04475791390974934
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 26,
+              "contourBytes": 3855912,
+              "contourBuilds": 26,
+              "draws": 3844,
+              "backgrounds": 549,
+              "failed": [],
+              "poses": {
+                "walk": 460,
+                "attack": 2199,
+                "idle": 101,
+                "hurt": 243,
+                "defeat": 834,
+                "prepare": 7
+              },
+              "lastPanel": 3
+            },
+            "heap": 10810630,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "alaska",
+          "mobile": true,
+          "name": "pipeline",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "RISING RIVER · reach high ground →",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999727,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 18,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.12928571428571312,
+              "peakVoices": 16,
+              "scheduled": 82,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 1,
+                "land": 1,
+                "throuple": 1,
+                "heartPop": 2,
+                "ice": 2,
+                "cookie": 2
+              },
+              "signalPeak": 0.120357446372509,
+              "rms": 0.04674437778966927
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 14,
+              "contourBytes": 331040,
+              "contourBuilds": 14,
+              "draws": 2962,
+              "backgrounds": 187,
+              "failed": [],
+              "poses": {
+                "walk": 2962
+              },
+              "lastPanel": 3
+            },
+            "heap": 10795116,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "alaska",
+          "mobile": true,
+          "name": "frost-queen",
+          "boss": {
+            "x": 498.40625,
+            "y": 80,
+            "width": 337.59375,
+            "height": 31,
+            "top": 80,
+            "right": 836,
+            "bottom": 111,
+            "left": 498.40625
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "FROST QUEEN\nPHASE 1 · BLIZZARD",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 36,
+              "playing": true,
+              "completed": false,
+              "voices": 4,
+              "musicVoices": 4,
+              "sfxVoices": 0,
+              "ahead": 0.20757142857143052,
+              "peakVoices": 16,
+              "scheduled": 165,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 2,
+                "land": 1,
+                "throuple": 2,
+                "heartPop": 4,
+                "ice": 3,
+                "cookie": 3,
+                "warning": 2,
+                "bossHit": 2,
+                "ricochet": 1,
+                "snow": 1,
+                "salmon": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.19436942040920258,
+              "rms": 0.06602601503201368
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 21,
+              "contourBytes": 2151872,
+              "contourBuilds": 21,
+              "draws": 6100,
+              "backgrounds": 369,
+              "failed": [],
+              "poses": {
+                "walk": 5931,
+                "transform": 39,
+                "hurt": 46,
+                "prepare": 49,
+                "attack": 35
+              },
+              "lastPanel": 4
+            },
+            "heap": 13695846,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "socal",
+          "mobile": false,
+          "name": "queen",
+          "boss": {
+            "x": 760,
+            "y": 80,
+            "width": 512,
+            "height": 23,
+            "top": 80,
+            "right": 1272,
+            "bottom": 103,
+            "left": 760
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "QUEEN OF BEIGE 10/10",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999727,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 3,
+              "sfxVoices": 2,
+              "ahead": 0.15962015503875904,
+              "peakVoices": 14,
+              "scheduled": 98,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 1,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 2,
+                "throuple": 1,
+                "queenWave": 1,
+                "warning": 2,
+                "queenHeart": 1,
+                "heartPop": 1,
+                "cookie": 1,
+                "queenCookie": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.17895005643367767,
+              "rms": 0.08882764305151798
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 13,
+              "contourBytes": 1712152,
+              "contourBuilds": 13,
+              "draws": 244,
+              "backgrounds": 184,
+              "failed": [],
+              "poses": {
+                "walk": 141,
+                "idle": 2,
+                "hurt": 13,
+                "prepare": 36,
+                "attack": 24,
+                "transform": 28
+              },
+              "lastPanel": 2
+            },
+            "heap": 8852808,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "socal",
+          "mobile": false,
+          "name": "court",
+          "boss": {
+            "x": 760,
+            "y": 80,
+            "width": 512,
+            "height": 23,
+            "top": 80,
+            "right": 1272,
+            "bottom": 103,
+            "left": 760
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "COURT OF SUPREMES · PHASE 3 · POWERS READY",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999272,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "victory",
+              "cursor": 4,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.16542424242424403,
+              "peakVoices": 18,
+              "scheduled": 212,
+              "dropped": 0,
+              "transitions": 4,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 2,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 4,
+                "throuple": 2,
+                "queenWave": 2,
+                "warning": 3,
+                "queenHeart": 1,
+                "heartPop": 2,
+                "cookie": 2,
+                "queenCookie": 1,
+                "damage": 1,
+                "ricochet": 4,
+                "queenVictory": 1,
+                "bossAppear": 1,
+                "hit": 6,
+                "defeat": 6,
+                "bossDefeat": 1
+              },
+              "signalPeak": 0.09469303488731384,
+              "rms": 0.0461521039159651
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 20,
+              "contourBytes": 2673840,
+              "contourBuilds": 20,
+              "draws": 1641,
+              "backgrounds": 365,
+              "failed": [],
+              "poses": {
+                "walk": 597,
+                "idle": 2,
+                "hurt": 95,
+                "prepare": 36,
+                "attack": 24,
+                "transform": 379,
+                "defeat": 508
+              },
+              "lastPanel": 5
+            },
+            "heap": 9916978,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "tahoe",
+          "mobile": false,
+          "name": "bloom",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "TOXIC BLOOM · 3 cores remain",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999955,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.18095348837209269,
+              "peakVoices": 15,
+              "scheduled": 81,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 1,
+                "warning": 2,
+                "throuple": 1,
+                "bossHit": 3,
+                "hit": 1,
+                "defeat": 1
+              },
+              "signalPeak": 0.02552827075123787,
+              "rms": 0.005097140316329004
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 13,
+              "contourBytes": 1986584,
+              "contourBuilds": 13,
+              "draws": 691,
+              "backgrounds": 369,
+              "failed": [],
+              "poses": {
+                "walk": 383,
+                "attack": 37,
+                "idle": 102,
+                "hurt": 58,
+                "defeat": 104,
+                "prepare": 7
+              },
+              "lastPanel": 1
+            },
+            "heap": 9475881,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "tahoe",
+          "mobile": false,
+          "name": "pine-queen",
+          "boss": {
+            "x": 760,
+            "y": 80,
+            "width": 512,
+            "height": 31,
+            "top": 80,
+            "right": 1272,
+            "bottom": 111,
+            "left": 760
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "PINE BEETLE QUEEN\nPHASE 3",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 38,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 5,
+              "sfxVoices": 0,
+              "ahead": 0.25757364341085687,
+              "peakVoices": 21,
+              "scheduled": 175,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 2,
+                "warning": 3,
+                "throuple": 2,
+                "bossHit": 6,
+                "hit": 4,
+                "defeat": 4,
+                "ricochet": 1,
+                "bossDefeat": 1,
+                "checkpoint": 1,
+                "damage": 2
+              },
+              "signalPeak": 0.10603202879428864,
+              "rms": 0.04481598304212937
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 26,
+              "contourBytes": 3855912,
+              "contourBuilds": 26,
+              "draws": 4023,
+              "backgrounds": 551,
+              "failed": [],
+              "poses": {
+                "walk": 455,
+                "attack": 2294,
+                "idle": 102,
+                "hurt": 281,
+                "defeat": 884,
+                "prepare": 7
+              },
+              "lastPanel": 3
+            },
+            "heap": 12518768,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "alaska",
+          "mobile": false,
+          "name": "pipeline",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "RISING RIVER · reach high ground →",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999955,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 5,
+              "sfxVoices": 0,
+              "ahead": 0.25985714285714145,
+              "peakVoices": 16,
+              "scheduled": 85,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 1,
+                "land": 1,
+                "throuple": 1,
+                "heartPop": 2,
+                "ice": 2,
+                "cookie": 2
+              },
+              "signalPeak": 0.11442277580499649,
+              "rms": 0.045511840222259604
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 14,
+              "contourBytes": 331040,
+              "contourBuilds": 14,
+              "draws": 2978,
+              "backgrounds": 188,
+              "failed": [],
+              "poses": {
+                "walk": 2978
+              },
+              "lastPanel": 3
+            },
+            "heap": 12050755,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "alaska",
+          "mobile": false,
+          "name": "frost-queen",
+          "boss": {
+            "x": 760,
+            "y": 80,
+            "width": 512,
+            "height": 31,
+            "top": 80,
+            "right": 1272,
+            "bottom": 111,
+            "left": 760
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 688,
+            "height": 26,
+            "top": 80,
+            "right": 696,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "FROST QUEEN\nPHASE 1 · BLIZZARD",
+          "canvas": {
+            "x": 85.328125,
+            "y": 100,
+            "width": 1109.328125,
+            "height": 624,
+            "top": 100,
+            "right": 1194.65625,
+            "bottom": 724,
+            "left": 85.328125
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 37,
+              "playing": true,
+              "completed": false,
+              "voices": 6,
+              "musicVoices": 6,
+              "sfxVoices": 0,
+              "ahead": 0.29014285714285837,
+              "peakVoices": 16,
+              "scheduled": 168,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 2,
+                "land": 1,
+                "throuple": 2,
+                "heartPop": 4,
+                "ice": 3,
+                "cookie": 3,
+                "warning": 2,
+                "bossHit": 2,
+                "ricochet": 1,
+                "snow": 1,
+                "salmon": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.15456685423851013,
+              "rms": 0.053489089633141786
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 21,
+              "contourBytes": 2151872,
+              "contourBuilds": 21,
+              "draws": 6134,
+              "backgrounds": 371,
+              "failed": [],
+              "poses": {
+                "walk": 5965,
+                "transform": 38,
+                "hurt": 46,
+                "prepare": 49,
+                "attack": 36
+              },
+              "lastPanel": 4
+            },
+            "heap": 14881801,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "socal",
+          "mobile": true,
+          "name": "queen",
+          "boss": {
+            "x": 498.40625,
+            "y": 80,
+            "width": 337.59375,
+            "height": 23,
+            "top": 80,
+            "right": 836,
+            "bottom": 103,
+            "left": 498.40625
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "QUEEN OF BEIGE 10/10",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999727,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 7,
+              "musicVoices": 5,
+              "sfxVoices": 2,
+              "ahead": 0.2236201550387591,
+              "peakVoices": 15,
+              "scheduled": 98,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 1,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 2,
+                "throuple": 1,
+                "queenWave": 1,
+                "warning": 2,
+                "queenHeart": 1,
+                "heartPop": 1,
+                "cookie": 1,
+                "queenCookie": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.1913139969110489,
+              "rms": 0.09488295174592157
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 13,
+              "contourBytes": 1712152,
+              "contourBuilds": 13,
+              "draws": 269,
+              "backgrounds": 185,
+              "failed": [],
+              "poses": {
+                "walk": 165,
+                "idle": 3,
+                "hurt": 12,
+                "prepare": 36,
+                "attack": 24,
+                "transform": 29
+              },
+              "lastPanel": 2
+            },
+            "heap": 8861235,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "socal",
+          "mobile": true,
+          "name": "court",
+          "boss": {
+            "x": 498.40625,
+            "y": 80,
+            "width": 337.59375,
+            "height": 23,
+            "top": 80,
+            "right": 836,
+            "bottom": 103,
+            "left": 498.40625
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "COURT OF SUPREMES · PHASE 3 · POWERS READY",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "victory",
+              "cursor": 4,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.16542424242424403,
+              "peakVoices": 19,
+              "scheduled": 209,
+              "dropped": 0,
+              "transitions": 4,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 2,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 4,
+                "throuple": 2,
+                "queenWave": 2,
+                "warning": 3,
+                "queenHeart": 1,
+                "heartPop": 2,
+                "cookie": 2,
+                "queenCookie": 1,
+                "damage": 1,
+                "ricochet": 4,
+                "queenVictory": 1,
+                "bossAppear": 1,
+                "hit": 6,
+                "defeat": 6,
+                "bossDefeat": 1
+              },
+              "signalPeak": 0.09469303488731384,
+              "rms": 0.0461521039159651
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 20,
+              "contourBytes": 2673840,
+              "contourBuilds": 20,
+              "draws": 1666,
+              "backgrounds": 366,
+              "failed": [],
+              "poses": {
+                "walk": 621,
+                "idle": 3,
+                "hurt": 94,
+                "prepare": 36,
+                "attack": 24,
+                "transform": 380,
+                "defeat": 508
+              },
+              "lastPanel": 5
+            },
+            "heap": 9978467,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "tahoe",
+          "mobile": true,
+          "name": "bloom",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "TOXIC BLOOM · 3 cores remain",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000273,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 5,
+              "sfxVoices": 0,
+              "ahead": 0.22895348837209273,
+              "peakVoices": 14,
+              "scheduled": 81,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 1,
+                "warning": 2,
+                "throuple": 1,
+                "bossHit": 3,
+                "hit": 1,
+                "defeat": 1
+              },
+              "signalPeak": 0.1092354953289032,
+              "rms": 0.03738767577494671
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 13,
+              "contourBytes": 1986584,
+              "contourBuilds": 13,
+              "draws": 691,
+              "backgrounds": 369,
+              "failed": [],
+              "poses": {
+                "walk": 383,
+                "attack": 36,
+                "idle": 103,
+                "hurt": 58,
+                "defeat": 104,
+                "prepare": 7
+              },
+              "lastPanel": 1
+            },
+            "heap": 10202646,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "tahoe",
+          "mobile": true,
+          "name": "pine-queen",
+          "boss": {
+            "x": 498.40625,
+            "y": 80,
+            "width": 337.59375,
+            "height": 31,
+            "top": 80,
+            "right": 836,
+            "bottom": 111,
+            "left": 498.40625
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "PINE BEETLE QUEEN\nPHASE 3",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999272,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 37,
+              "playing": true,
+              "completed": false,
+              "voices": 4,
+              "musicVoices": 4,
+              "sfxVoices": 0,
+              "ahead": 0.2004883720930266,
+              "peakVoices": 23,
+              "scheduled": 170,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 2,
+                "warning": 3,
+                "throuple": 2,
+                "bossHit": 5,
+                "hit": 4,
+                "defeat": 4,
+                "ricochet": 1,
+                "bossDefeat": 1,
+                "checkpoint": 1,
+                "damage": 2
+              },
+              "signalPeak": 0.07324370741844177,
+              "rms": 0.01638790276921113
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 26,
+              "contourBytes": 3855912,
+              "contourBuilds": 26,
+              "draws": 3814,
+              "backgrounds": 550,
+              "failed": [],
+              "poses": {
+                "walk": 465,
+                "attack": 2148,
+                "idle": 103,
+                "hurt": 259,
+                "defeat": 832,
+                "prepare": 7
+              },
+              "lastPanel": 3
+            },
+            "heap": 11838538,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "alaska",
+          "mobile": true,
+          "name": "pipeline",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "RISING RIVER · reach high ground →",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999727,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 18,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.12928571428571312,
+              "peakVoices": 16,
+              "scheduled": 82,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 1,
+                "land": 1,
+                "throuple": 1,
+                "heartPop": 2,
+                "ice": 2,
+                "cookie": 2
+              },
+              "signalPeak": 0.120357446372509,
+              "rms": 0.04674437787280229
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 14,
+              "contourBytes": 331040,
+              "contourBuilds": 14,
+              "draws": 2962,
+              "backgrounds": 187,
+              "failed": [],
+              "poses": {
+                "walk": 2962
+              },
+              "lastPanel": 3
+            },
+            "heap": 12206605,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "alaska",
+          "mobile": true,
+          "name": "frost-queen",
+          "boss": {
+            "x": 498.40625,
+            "y": 80,
+            "width": 337.59375,
+            "height": 31,
+            "top": 80,
+            "right": 836,
+            "bottom": 111,
+            "left": 498.40625
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 448.1875,
+            "height": 26,
+            "top": 80,
+            "right": 456.1875,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "FROST QUEEN\nPHASE 1 · BLIZZARD",
+          "canvas": {
+            "x": 198,
+            "y": 112,
+            "width": 448,
+            "height": 252,
+            "top": 112,
+            "right": 646,
+            "bottom": 364,
+            "left": 198
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 36,
+              "playing": true,
+              "completed": false,
+              "voices": 4,
+              "musicVoices": 4,
+              "sfxVoices": 0,
+              "ahead": 0.19157142857142961,
+              "peakVoices": 16,
+              "scheduled": 165,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 2,
+                "land": 1,
+                "throuple": 2,
+                "heartPop": 4,
+                "ice": 3,
+                "cookie": 3,
+                "warning": 2,
+                "bossHit": 2,
+                "ricochet": 1,
+                "snow": 1,
+                "salmon": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.17170625925064087,
+              "rms": 0.059512365210117955
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 21,
+              "contourBytes": 2151872,
+              "contourBuilds": 21,
+              "draws": 6100,
+              "backgrounds": 369,
+              "failed": [],
+              "poses": {
+                "walk": 5930,
+                "transform": 39,
+                "hurt": 46,
+                "prepare": 50,
+                "attack": 35
+              },
+              "lastPanel": 4
+            },
+            "heap": 14998825,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        }
+      ]
+    },
+    {
+      "compact": true,
+      "seed": 1992,
+      "sourceSha256": "aaa15dacf4e62a64bc256d8498b333bdf783fcff6f69f45a4df544b6fc11af7e",
+      "probeChanges": "Existing probe assertions and mechanics retained. Added deterministic initialization seed; compact variant selects740x240 and strengthens its viewport bounds.",
+      "method": "Matched sequential Chrome desktop/touch profiles. Controlled existing encounter prerequisites: nine judges, Bloom with native minions, phase3 Pine Queen after native larvae/flyer updates, Pipeline flood, phase3 Frost with native salmon/blizzard. 179 real RAF intervals per scene, full team charge fixture followed by actual T at about1s. Warm scene pacing includes simulation and team effects; not GPU timing or a normal route.",
+      "results": [
+        {
+          "label": "baseline",
+          "world": "socal",
+          "mobile": true,
+          "name": "queen",
+          "boss": {
+            "x": 436,
+            "y": 80,
+            "width": 296,
+            "height": 23,
+            "top": 80,
+            "right": 732,
+            "bottom": 103,
+            "left": 436
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 391,
+            "height": 26,
+            "top": 80,
+            "right": 399,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "QUEEN OF BEIGE 10/10",
+          "canvas": {
+            "x": 293.546875,
+            "y": 128,
+            "width": 152.875,
+            "height": 86,
+            "top": 128,
+            "right": 446.421875,
+            "bottom": 214,
+            "left": 293.546875
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 21,
+              "playing": true,
+              "completed": false,
+              "voices": 7,
+              "musicVoices": 5,
+              "sfxVoices": 2,
+              "ahead": 0.26312403100775095,
+              "peakVoices": 12,
+              "scheduled": 104,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 1,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 2,
+                "throuple": 1,
+                "queenWave": 1,
+                "warning": 2,
+                "queenHeart": 1,
+                "heartPop": 1,
+                "cookie": 1,
+                "queenCookie": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.19647181034088135,
+              "rms": 0.09142131905990725
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 13,
+              "contourBytes": 1712152,
+              "contourBuilds": 13,
+              "draws": 266,
+              "backgrounds": 184,
+              "failed": [],
+              "poses": {
+                "walk": 162,
+                "idle": 3,
+                "hurt": 12,
+                "prepare": 36,
+                "attack": 24,
+                "transform": 29
+              },
+              "lastPanel": 2
+            },
+            "heap": 8157771,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "socal",
+          "mobile": true,
+          "name": "court",
+          "boss": {
+            "x": 436,
+            "y": 80,
+            "width": 296,
+            "height": 38,
+            "top": 80,
+            "right": 732,
+            "bottom": 118,
+            "left": 436
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 391,
+            "height": 26,
+            "top": 80,
+            "right": 399,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "COURT OF SUPREMES · PHASE 3 · POWERS READY",
+          "canvas": {
+            "x": 293.546875,
+            "y": 128,
+            "width": 152.875,
+            "height": 86,
+            "top": 128,
+            "right": 446.421875,
+            "bottom": 214,
+            "left": 293.546875
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000728,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "victory",
+              "cursor": 4,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.149424242424244,
+              "peakVoices": 20,
+              "scheduled": 215,
+              "dropped": 0,
+              "transitions": 4,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 2,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 4,
+                "throuple": 2,
+                "queenWave": 2,
+                "warning": 3,
+                "queenHeart": 1,
+                "heartPop": 2,
+                "cookie": 2,
+                "queenCookie": 1,
+                "damage": 1,
+                "ricochet": 4,
+                "queenVictory": 1,
+                "bossAppear": 1,
+                "hit": 6,
+                "defeat": 6,
+                "bossDefeat": 1
+              },
+              "signalPeak": 0.09469303488731384,
+              "rms": 0.04602850867711886
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 20,
+              "contourBytes": 2673840,
+              "contourBuilds": 20,
+              "draws": 1671,
+              "backgrounds": 366,
+              "failed": [],
+              "poses": {
+                "walk": 637,
+                "idle": 3,
+                "hurt": 95,
+                "prepare": 36,
+                "attack": 24,
+                "transform": 371,
+                "defeat": 505
+              },
+              "lastPanel": 5
+            },
+            "heap": 9868242,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "tahoe",
+          "mobile": true,
+          "name": "bloom",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 391,
+            "height": 26,
+            "top": 80,
+            "right": 399,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "TOXIC BLOOM · 3 cores remain",
+          "canvas": {
+            "x": 293.546875,
+            "y": 128,
+            "width": 152.875,
+            "height": 86,
+            "top": 128,
+            "right": 446.421875,
+            "bottom": 214,
+            "left": 293.546875
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000273,
+            "max": 16.799999999999955,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 5,
+              "sfxVoices": 0,
+              "ahead": 0.26095348837209276,
+              "peakVoices": 14,
+              "scheduled": 81,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 1,
+                "warning": 2,
+                "throuple": 1,
+                "bossHit": 3,
+                "hit": 1,
+                "defeat": 1
+              },
+              "signalPeak": 0.11857037991285324,
+              "rms": 0.04592841787289959
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 13,
+              "contourBytes": 1986584,
+              "contourBuilds": 13,
+              "draws": 684,
+              "backgrounds": 367,
+              "failed": [],
+              "poses": {
+                "walk": 375,
+                "attack": 37,
+                "idle": 100,
+                "hurt": 61,
+                "defeat": 104,
+                "prepare": 7
+              },
+              "lastPanel": 1
+            },
+            "heap": 10639834,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "tahoe",
+          "mobile": true,
+          "name": "pine-queen",
+          "boss": {
+            "x": 436,
+            "y": 80,
+            "width": 296,
+            "height": 31,
+            "top": 80,
+            "right": 732,
+            "bottom": 111,
+            "left": 436
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 391,
+            "height": 26,
+            "top": 80,
+            "right": 399,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "PINE BEETLE QUEEN\nPHASE 3",
+          "canvas": {
+            "x": 293.546875,
+            "y": 128,
+            "width": 152.875,
+            "height": 86,
+            "top": 128,
+            "right": 446.421875,
+            "bottom": 214,
+            "left": 293.546875
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.800000000000182,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 37,
+              "playing": true,
+              "completed": false,
+              "voices": 4,
+              "musicVoices": 4,
+              "sfxVoices": 0,
+              "ahead": 0.22182170542636026,
+              "peakVoices": 23,
+              "scheduled": 172,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 2,
+                "warning": 3,
+                "throuple": 2,
+                "bossHit": 6,
+                "hit": 4,
+                "defeat": 4,
+                "ricochet": 1,
+                "bossDefeat": 1,
+                "checkpoint": 1,
+                "damage": 2
+              },
+              "signalPeak": 0.10659819096326828,
+              "rms": 0.0327879646477743
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 26,
+              "contourBytes": 3855912,
+              "contourBuilds": 26,
+              "draws": 4026,
+              "backgrounds": 549,
+              "failed": [],
+              "poses": {
+                "walk": 447,
+                "attack": 2310,
+                "idle": 100,
+                "hurt": 278,
+                "defeat": 884,
+                "prepare": 7
+              },
+              "lastPanel": 3
+            },
+            "heap": 12454501,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "alaska",
+          "mobile": true,
+          "name": "pipeline",
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 391,
+            "height": 26,
+            "top": 80,
+            "right": 399,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "RISING RIVER · reach high ground →",
+          "canvas": {
+            "x": 293.546875,
+            "y": 128,
+            "width": 152.875,
+            "height": 86,
+            "top": 128,
+            "right": 446.421875,
+            "bottom": 214,
+            "left": 293.546875
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000273,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 18,
+              "playing": true,
+              "completed": false,
+              "voices": 4,
+              "musicVoices": 4,
+              "sfxVoices": 0,
+              "ahead": 0.14528571428571313,
+              "peakVoices": 16,
+              "scheduled": 82,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 1,
+                "land": 1,
+                "throuple": 1,
+                "heartPop": 2,
+                "ice": 2,
+                "cookie": 2
+              },
+              "signalPeak": 0.120357446372509,
+              "rms": 0.04450191634387151
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 14,
+              "contourBytes": 331040,
+              "contourBuilds": 14,
+              "draws": 2962,
+              "backgrounds": 187,
+              "failed": [],
+              "poses": {
+                "walk": 2962
+              },
+              "lastPanel": 3
+            },
+            "heap": 10558462,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "baseline",
+          "world": "alaska",
+          "mobile": true,
+          "name": "frost-queen",
+          "boss": {
+            "x": 436,
+            "y": 80,
+            "width": 296,
+            "height": 31,
+            "top": 80,
+            "right": 732,
+            "bottom": 111,
+            "left": 436
+          },
+          "objective": {
+            "x": 8,
+            "y": 80,
+            "width": 391,
+            "height": 26,
+            "top": 80,
+            "right": 399,
+            "bottom": 106,
+            "left": 8
+          },
+          "text": "FROST QUEEN\nPHASE 1 · BLIZZARD",
+          "canvas": {
+            "x": 293.546875,
+            "y": 128,
+            "width": 152.875,
+            "height": 86,
+            "top": 128,
+            "right": 446.421875,
+            "bottom": 214,
+            "left": 293.546875
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999272,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 36,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 5,
+              "sfxVoices": 0,
+              "ahead": 0.22890476190476328,
+              "peakVoices": 16,
+              "scheduled": 165,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 2,
+                "land": 1,
+                "throuple": 2,
+                "heartPop": 4,
+                "ice": 3,
+                "cookie": 3,
+                "warning": 2,
+                "bossHit": 2,
+                "ricochet": 1,
+                "snow": 1,
+                "salmon": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.19340205192565918,
+              "rms": 0.06568371411476501
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 21,
+              "contourBytes": 2151872,
+              "contourBuilds": 21,
+              "draws": 6100,
+              "backgrounds": 369,
+              "failed": [],
+              "poses": {
+                "walk": 5930,
+                "transform": 39,
+                "hurt": 46,
+                "prepare": 50,
+                "attack": 35
+              },
+              "lastPanel": 4
+            },
+            "heap": 12290630,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "socal",
+          "mobile": true,
+          "name": "queen",
+          "boss": {
+            "x": 357,
+            "y": 50,
+            "width": 271,
+            "height": 22,
+            "top": 50,
+            "right": 628,
+            "bottom": 72,
+            "left": 357
+          },
+          "objective": {
+            "x": 8,
+            "y": 50,
+            "width": 341,
+            "height": 22,
+            "top": 50,
+            "right": 349,
+            "bottom": 72,
+            "left": 8
+          },
+          "text": "QUEEN OF BEIGE 10/10",
+          "canvas": {
+            "x": 227.765625,
+            "y": 76,
+            "width": 284.4375,
+            "height": 160,
+            "top": 76,
+            "right": 512.203125,
+            "bottom": 236,
+            "left": 227.765625
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999727,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 7,
+              "musicVoices": 5,
+              "sfxVoices": 2,
+              "ahead": 0.2396201550387591,
+              "peakVoices": 15,
+              "scheduled": 98,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 1,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 2,
+                "throuple": 1,
+                "queenWave": 1,
+                "warning": 2,
+                "queenHeart": 1,
+                "heartPop": 1,
+                "cookie": 1,
+                "queenCookie": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.20568861067295074,
+              "rms": 0.09521309172939858
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 13,
+              "contourBytes": 1712152,
+              "contourBuilds": 13,
+              "draws": 266,
+              "backgrounds": 184,
+              "failed": [],
+              "poses": {
+                "walk": 163,
+                "idle": 3,
+                "hurt": 12,
+                "prepare": 36,
+                "attack": 23,
+                "transform": 29
+              },
+              "lastPanel": 2
+            },
+            "heap": 7947770,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "socal",
+          "mobile": true,
+          "name": "court",
+          "boss": {
+            "x": 357,
+            "y": 50,
+            "width": 271,
+            "height": 22,
+            "top": 50,
+            "right": 628,
+            "bottom": 72,
+            "left": 357
+          },
+          "objective": {
+            "x": 8,
+            "y": 50,
+            "width": 341,
+            "height": 22,
+            "top": 50,
+            "right": 349,
+            "bottom": 72,
+            "left": 8
+          },
+          "text": "COURT OF SUPREMES · PHASE 3 · POWERS READY",
+          "canvas": {
+            "x": 227.765625,
+            "y": 76,
+            "width": 284.4375,
+            "height": 160,
+            "top": 76,
+            "right": 512.203125,
+            "bottom": 236,
+            "left": 227.765625
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999272,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "victory",
+              "cursor": 4,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.15475757575757676,
+              "peakVoices": 20,
+              "scheduled": 209,
+              "dropped": 0,
+              "transitions": 4,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "checkpoint": 2,
+                "queenIntro": 1,
+                "queenReady": 1,
+                "secret": 4,
+                "throuple": 2,
+                "queenWave": 2,
+                "warning": 3,
+                "queenHeart": 1,
+                "heartPop": 2,
+                "cookie": 2,
+                "queenCookie": 1,
+                "damage": 1,
+                "ricochet": 4,
+                "queenVictory": 1,
+                "bossAppear": 1,
+                "hit": 6,
+                "defeat": 6,
+                "bossDefeat": 1
+              },
+              "signalPeak": 0.09469303488731384,
+              "rms": 0.046632665510579555
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "queen-beige",
+                "court-judge",
+                "flaming-law",
+                "hoa-drone",
+                "beige-bot"
+              ],
+              "contours": 20,
+              "contourBytes": 2673840,
+              "contourBuilds": 20,
+              "draws": 1663,
+              "backgrounds": 365,
+              "failed": [],
+              "poses": {
+                "walk": 627,
+                "idle": 3,
+                "hurt": 95,
+                "prepare": 36,
+                "attack": 23,
+                "transform": 371,
+                "defeat": 508
+              },
+              "lastPanel": 5
+            },
+            "heap": 9024935,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "tahoe",
+          "mobile": true,
+          "name": "bloom",
+          "objective": {
+            "x": 8,
+            "y": 50,
+            "width": 341,
+            "height": 22,
+            "top": 50,
+            "right": 349,
+            "bottom": 72,
+            "left": 8
+          },
+          "text": "TOXIC BLOOM · 3 cores remain",
+          "canvas": {
+            "x": 227.765625,
+            "y": 76,
+            "width": 284.4375,
+            "height": 160,
+            "top": 76,
+            "right": 512.203125,
+            "bottom": 236,
+            "left": 227.765625
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.700000000000273,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 19,
+              "playing": true,
+              "completed": false,
+              "voices": 5,
+              "musicVoices": 5,
+              "sfxVoices": 0,
+              "ahead": 0.24495348837209274,
+              "peakVoices": 14,
+              "scheduled": 81,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 1,
+                "warning": 2,
+                "throuple": 1,
+                "bossHit": 3,
+                "hit": 1,
+                "defeat": 1
+              },
+              "signalPeak": 0.1092354953289032,
+              "rms": 0.043300964590141384
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 13,
+              "contourBytes": 1986584,
+              "contourBuilds": 13,
+              "draws": 689,
+              "backgrounds": 369,
+              "failed": [],
+              "poses": {
+                "walk": 381,
+                "attack": 38,
+                "idle": 101,
+                "hurt": 58,
+                "defeat": 104,
+                "prepare": 7
+              },
+              "lastPanel": 1
+            },
+            "heap": 11071533,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "tahoe",
+          "mobile": true,
+          "name": "pine-queen",
+          "boss": {
+            "x": 357,
+            "y": 50,
+            "width": 271,
+            "height": 22,
+            "top": 50,
+            "right": 628,
+            "bottom": 72,
+            "left": 357
+          },
+          "objective": {
+            "x": 8,
+            "y": 50,
+            "width": 341,
+            "height": 22,
+            "top": 50,
+            "right": 349,
+            "bottom": 72,
+            "left": 8
+          },
+          "text": "PINE BEETLE QUEEN\nPHASE 3",
+          "canvas": {
+            "x": 227.765625,
+            "y": 76,
+            "width": 284.4375,
+            "height": 160,
+            "top": 76,
+            "right": 512.203125,
+            "bottom": 236,
+            "left": 227.765625
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999272,
+            "max": 33.399999999999636,
+            "over33": 1,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "boss",
+              "cursor": 37,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.1844883720930266,
+              "peakVoices": 23,
+              "scheduled": 170,
+              "dropped": 0,
+              "transitions": 2,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "menu": 1,
+                "bossAppear": 2,
+                "warning": 3,
+                "throuple": 2,
+                "bossHit": 5,
+                "hit": 4,
+                "defeat": 4,
+                "ricochet": 1,
+                "bossDefeat": 1,
+                "checkpoint": 1,
+                "damage": 2
+              },
+              "signalPeak": 0.031851667910814285,
+              "rms": 0.0071400684703328944
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "toxic-bloom",
+                "algae-slime",
+                "pine-queen",
+                "pine-beetle",
+                "larva",
+                "flying-beetle"
+              ],
+              "contours": 26,
+              "contourBytes": 3855912,
+              "contourBuilds": 26,
+              "draws": 3809,
+              "backgrounds": 551,
+              "failed": [],
+              "poses": {
+                "walk": 463,
+                "attack": 2158,
+                "idle": 101,
+                "hurt": 248,
+                "defeat": 832,
+                "prepare": 7
+              },
+              "lastPanel": 3
+            },
+            "heap": 11598333,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "alaska",
+          "mobile": true,
+          "name": "pipeline",
+          "objective": {
+            "x": 8,
+            "y": 50,
+            "width": 341,
+            "height": 22,
+            "top": 50,
+            "right": 349,
+            "bottom": 72,
+            "left": 8
+          },
+          "text": "RISING RIVER · reach high ground →",
+          "canvas": {
+            "x": 227.765625,
+            "y": 76,
+            "width": 284.4375,
+            "height": 160,
+            "top": 76,
+            "right": 512.203125,
+            "bottom": 236,
+            "left": 227.765625
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999727,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 18,
+              "playing": true,
+              "completed": false,
+              "voices": 3,
+              "musicVoices": 3,
+              "sfxVoices": 0,
+              "ahead": 0.12928571428571312,
+              "peakVoices": 16,
+              "scheduled": 82,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 1,
+                "land": 1,
+                "throuple": 1,
+                "heartPop": 2,
+                "ice": 2,
+                "cookie": 2
+              },
+              "signalPeak": 0.120357446372509,
+              "rms": 0.046744377958772364
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 14,
+              "contourBytes": 331040,
+              "contourBuilds": 14,
+              "draws": 2978,
+              "backgrounds": 188,
+              "failed": [],
+              "poses": {
+                "walk": 2978
+              },
+              "lastPanel": 3
+            },
+            "heap": 12297348,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        },
+        {
+          "label": "candidate",
+          "world": "alaska",
+          "mobile": true,
+          "name": "frost-queen",
+          "boss": {
+            "x": 357,
+            "y": 50,
+            "width": 271,
+            "height": 22,
+            "top": 50,
+            "right": 628,
+            "bottom": 72,
+            "left": 357
+          },
+          "objective": {
+            "x": 8,
+            "y": 50,
+            "width": 341,
+            "height": 22,
+            "top": 50,
+            "right": 349,
+            "bottom": 72,
+            "left": 8
+          },
+          "text": "FROST QUEEN\nPHASE 1 · BLIZZARD",
+          "canvas": {
+            "x": 227.765625,
+            "y": 76,
+            "width": 284.4375,
+            "height": 160,
+            "top": 76,
+            "right": 512.203125,
+            "bottom": 236,
+            "left": 227.765625
+          },
+          "sample": {
+            "p50": 16.699999999999818,
+            "p95": 16.799999999999272,
+            "max": 16.800000000000182,
+            "over33": 0,
+            "frames": 179,
+            "audio": {
+              "initialized": true,
+              "state": "running",
+              "blocked": false,
+              "track": "alaskaBoss",
+              "cursor": 36,
+              "playing": true,
+              "completed": false,
+              "voices": 4,
+              "musicVoices": 4,
+              "sfxVoices": 0,
+              "ahead": 0.15957142857142959,
+              "peakVoices": 16,
+              "scheduled": 165,
+              "dropped": 0,
+              "transitions": 3,
+              "schedulers": 1,
+              "settings": {
+                "music": true,
+                "sfx": true,
+                "musicVolume": 0.32,
+                "sfxVolume": 0.55,
+                "mute": false
+              },
+              "events": {
+                "switch": 1,
+                "menu": 1,
+                "bossAppear": 2,
+                "land": 1,
+                "throuple": 2,
+                "heartPop": 4,
+                "ice": 3,
+                "cookie": 3,
+                "warning": 2,
+                "bossHit": 2,
+                "ricochet": 1,
+                "snow": 1,
+                "salmon": 1,
+                "damage": 1
+              },
+              "signalPeak": 0.15656563639640808,
+              "rms": 0.06566870151142763
+            },
+            "art": {
+              "loaded": true,
+              "actors": [
+                "pipeline-worker",
+                "surveillance-drone",
+                "security-turret",
+                "machinery",
+                "oil-slime",
+                "frost-queen",
+                "zombie-salmon",
+                "alaskan-owl"
+              ],
+              "contours": 21,
+              "contourBytes": 2151872,
+              "contourBuilds": 21,
+              "draws": 6116,
+              "backgrounds": 370,
+              "failed": [],
+              "poses": {
+                "walk": 5947,
+                "transform": 39,
+                "hurt": 46,
+                "prepare": 49,
+                "attack": 35
+              },
+              "lastPanel": 4
+            },
+            "heap": 15008932,
+            "charge": 0
+          },
+          "team": {
+            "before": 100,
+            "after": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+Quest save failed Error: quota
+    at context.localStorage.setItem (/Volumes/OutAt Mac Mini/Codex Data/worktrees/visual-evolution-phase2/3dudes1Quest/tests/runtime.test.cjs:41:74)
+    at Object.writeSave (evalmachine.<anonymous>:177:20)
+    at TestContext.<anonymous> (/Volumes/OutAt Mac Mini/Codex Data/worktrees/visual-evolution-phase2/3dudes1Quest/tests/runtime.test.cjs:41:111)
+    at Test.runInAsyncScope (node:async_hooks:227:14)
+    at Test.run (node:internal/test_runner/test:1402:25)
+    at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    at Test.postRun (node:internal/test_runner/test:1542:19)
+    at Test.run (node:internal/test_runner/test:1467:12)
+    at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+✔ simulation produces identical movement at 30, 60, 90 and 120 Hz (6.776542ms)
+✔ loop start is idempotent and pause/resume discards accumulated time (1.198083ms)
+✔ landing checks swept feet and does not snap upwards from below platforms (0.614666ms)
+✔ buffered landing jumps and coyote jumps work (0.517916ms)
+✔ corrupt primary save falls back to previous snapshot; restart clears both (0.761416ms)
+✔ storage failures return false instead of claiming a successful save (0.951583ms)
+✔ all characters retain distinct jump heights and settle on the floor (1.06825ms)
+✔ quick reversals and stopping are bounded without overshooting world edges (0.90375ms)
+✔ a short jump is lower than a held jump and one-way platforms ignore rising feet (0.680541ms)
+✔ camera tracks smoothly, settles when stopped, and respects world bounds (0.6735ms)
+✔ original scores have complete phrases, valid pitches and distinct melodies (1.851792ms)
+✔ all named gameplay sounds resolve to short original effects (1.275834ms)
+✔ Alaska route has reachable stepped platforms, separated shelters and three relays before the arena (0.402959ms)
+✔ 3.4.1 visual upgrade preserves 3.4 character stats and every left/right projectile property (28.597209ms)
+✔ release metadata, visible fallback badges and cache source stay aligned (47.534083ms)
+✔ additive encounters preserve legacy access without inventing new boss victories (1.003208ms)
+✔ survival health is independent, KO irreversible, no checkpoint or switch healing (1.755791ms)
+✔ charge needs real unique HP loss, three contributions and consumes exactly once (1.439583ms)
+✔ survival atomic envelope isolates legacy, quota retains previous complete generation and backup (0.660584ms)
+✔ backup recovery retains a committed knockout; public tester query grants no protection (0.527167ms)
+✔ completed jump and power taps survive cancellation of a later press, including reused pointer IDs (1.620125ms)
+✔ completed keyboard and explicit queued actions survive unrelated touch cancellation (0.444833ms)
+✔ cancel-only input and interrupted completed taps cannot become ghost actions (0.362667ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 180.509042
