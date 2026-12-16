@@ -31,7 +31,8 @@ const observe = () => {
     immunity: state.inv ?? player.inv,
     cooldown: state.cooldown ?? state.powerCooldown ?? game.powerCooldown ?? null,
     team: team && {id: team.id, hp: team.characters.map(c=>c.hp), charge:team.charge, contributions:team.contributions},
-    sounds: QuestAudio.status().events.switch || 0
+    sounds: QuestAudio.status().events.switch || 0,
+    switchCueRequests: window.__directSwitchCueRequests || 0
   };
 };
 
@@ -100,6 +101,16 @@ module.exports = async function directSelection(browser, base) {
       await page.waitForFunction(()=>{const g=window.__questGame||window.__TAHOE_TEST__||window.__ADVENTURE_TEST__,p=g.player||window.__TAHOE_DEBUG__.state.player;return p.vy<0});
       await page.keyboard.down('Space');
       await page.evaluate(()=>{(window.__questGame||window.__TAHOE_TEST__||window.__ADVENTURE_TEST__).clock.stop()});
+      const audio = await page.evaluate(()=>{
+        const engine=window.QuestAudio;
+        const status=engine.status();
+        window.__directSwitchCueRequests=0;
+        window.QuestAudio=Object.freeze({...engine,effect(name){
+          if(name==='switch')window.__directSwitchCueRequests++;
+          return engine.effect(name);
+        }});
+        return {state:status.state,hasSignal:status.state==='running'&&!status.blocked&&status.signalPeak>.0001};
+      });
       const before = await page.evaluate(observe);
       assert.deepEqual(before.held,[true,true,true]);
       assert.ok(before.body[3]<0,'fixture reached the air through a real jump');
@@ -115,7 +126,8 @@ module.exports = async function directSelection(browser, base) {
       const after = await page.evaluate(observe);
       assert.equal(after.dude,1,world+' Daniel');
       for(const field of ['held','body','health','immunity','cooldown','team'])assert.deepEqual(after[field],before[field],world+' preserves '+field);
-      assert.equal(after.sounds,before.sounds+2);
+      assert.equal(after.switchCueRequests,before.switchCueRequests+2,world+' requests one existing cue per switch');
+      if(audio.hasSignal)assert.equal(after.sounds,before.sounds+2,world+' schedules both cues when Web Audio has a signal');
       await pick(1);
       assert.deepEqual(await page.evaluate(observe),after,'selecting active character is idempotent');
       await page.keyboard.up('ArrowRight');await page.keyboard.up('ArrowUp');await page.keyboard.up('Space');
@@ -182,9 +194,11 @@ module.exports = async function directSelection(browser, base) {
       assert.equal(teamAfter.dude,2);
       assert.deepEqual(teamAfter.team,teamBefore.team);
       assert.deepEqual(errors,[]);
-      rows.push({world,mobile,viewport,airborne:true,heldInputs:true,legacyCheckpoint:true,permanentKO:true});
+      rows.push({world,mobile,viewport,airborne:true,heldInputs:true,legacyCheckpoint:true,permanentKO:true,
+        audio:{...audio,cueRequests:after.switchCueRequests-before.switchCueRequests,scheduledCues:after.sounds-before.sounds}});
     } catch(error){
       await page.screenshot({path:path.join(out,'failure-'+world+'-'+mobile+'.png')}).catch(()=>{});
+      error.message=browser.browserType().name()+' '+world+(mobile?' touch: ':' desktop: ')+error.message;
       throw error;
     } finally {
       await cdp?.detach().catch(()=>{});
