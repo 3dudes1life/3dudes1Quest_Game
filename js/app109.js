@@ -298,6 +298,14 @@ class Adventure{
       this.ui.hud(this);
       return;
     }
+    if(!this.switchHintShown&&this.player.x>=220&&this.player.x<620){
+      this.switchHintShown=true;
+      const touch=document.documentElement.classList.contains('quest-touch');
+      const key='3dudes1quest-switch-hint-'+(touch?'touch':'keyboard');
+      let seen=false;
+      try{seen=localStorage.getItem(key)==='1';if(!seen)localStorage.setItem(key,'1')}catch(_){}
+      if(!seen)this.ui.flash(touch?'Tap a dude to switch.':'Press 1, 2 or 3 to switch.');
+    }
     const d=DUDES[this.state.dude];
     const movement=QuestRuntime.movePlayer(this.player,this.input,d,{
       ground:()=>FLOOR,platforms:this.platforms,world:WORLD,
@@ -2206,6 +2214,7 @@ class Adventure{
   text(s,x,y,size,color,align='left'){this.ctx.font=`900 ${size}px system-ui,-apple-system,sans-serif`;this.ctx.textAlign=align;this.ctx.textBaseline='middle';this.ctx.fillStyle=color;this.ctx.fillText(s,x,y)}
   togglePause(){if(this.inputMode==='PAUSED')this.resumeGameplay();else if(this.inputMode==='PLAYING')this.pauseGameplay()}
   updatePowerButton(){
+    QuestSurvival.refreshRoster();
     const dude=DUDES[this.state.dude];
     const button=qs('powerBtn'),icon=qs('powerIcon'),label=qs('powerLabel');
     // Keep the mobile control universal: character emoji + POWER.
@@ -2216,9 +2225,10 @@ class Adventure{
   switchDude(i=null){
     const previous=this.state.dude;
     if(!QuestSurvival.select(i===null?this.state.dude+1:i,i===null))return;
+    if(!QuestSurvival.enabled())this.state.dude=i===null?(previous+1)%3:i;
+    if(this.state.dude===previous)return;
     const now=this.clock.time;
     this.switchFrom=previous;
-    this.state.dude=i===null?(this.state.dude+1)%3:i;
     this.switchBurst=this.state.dude===1?0:18;
     this.shake=Math.max(this.shake,1);
     this.haptic(10);this.sound('switch');
@@ -2701,6 +2711,7 @@ window.__QUEST_SESSION__={isActive:()=>game.running,save:()=>persistQuest('updat
 QuestAudio.bind(()=>QuestStory.active?QuestStory.audioScene():({track:qs('titleScreen').classList.contains('active')?'title':game.court.active?'boss':game.state.bossDefeated?'victory':game.running?((game.boss.active&&game.boss.alive)||game.court.active?'boss':'socal'):'title',paused:game.running&&game.state.paused}));
 
 QuestSurvival.attach({world:'socal',state:()=>game.state,snapshot:()=>game.save(),now:()=>game.clock.time,
+ selectCharacter:i=>game.switchDude(i),canSelect:()=>game.input.isPlaying(),
  playing:()=>game.running&&!game.state.paused&&!game.finished&&game.inputMode==='PLAYING',replaying:()=>Boolean(game.courtReplay),blocked:()=>game.court.drain>0,
  release:()=>{game.input.releaseAll();game.jumpHeld=game.powerHeld=false;game.player.anim='idle';game.player.animUntil=0;},
  protect:()=>{game.player.inv=100;game.player.anim='hurt';game.player.animUntil=game.clock.time+400;},

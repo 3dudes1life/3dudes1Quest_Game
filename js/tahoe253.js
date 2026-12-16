@@ -140,11 +140,14 @@ return 430-Math.min(55,(x-8100)*.045)+Math.sin(x/130)*7
 function overlap(a,b){return a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y}
 function objective(a,b){ui.objectiveTitle.textContent=a;ui.objectiveText.textContent=b}
 function inputLabel(t){if(!ui.input)return;ui.input.querySelector("b").textContent=t;ui.input.classList.add("active");clearTimeout(inputLabel.t);inputLabel.t=setTimeout(()=>{ui.input.classList.remove("active");ui.input.querySelector("b").textContent="READY"},600)}
-function setDude(n,restoring=false){
+function setDude(n,restoring=false,cycle=false){
 const previous=state.dude;
-if(!restoring&&!QuestSurvival.select(n,n===state.dude+1))return;
-if(!restoring&&state.started&&n!==previous)QuestAudio.effect('switch');
-state.dude=Number.isFinite(n)?((Math.floor(n)%3)+3)%3:0;const d=dudes[state.dude];ui.dude.textContent=d.name;QuestCast.setPortrait(ui.portrait,d.key);
+if(!restoring&&!QuestSurvival.select(n,cycle))return;
+if(!QuestSurvival.enabled())state.dude=Number.isFinite(n)?((Math.floor(n)%3)+3)%3:0;
+if(!restoring&&state.dude===previous)return;
+if(!restoring&&state.started)QuestAudio.effect('switch');
+QuestSurvival.refreshRoster();
+const d=dudes[state.dude];ui.dude.textContent=d.name;QuestCast.setPortrait(ui.portrait,d.key);
 const icon=$("powerIcon"),label=$("powerButtonLabel");if(icon)icon.textContent=d.powerIcon;if(label)label.textContent="POWER";
 if(ui.power)ui.power.setAttribute("aria-label",`Use ${d.power}`);ui.powerFill.style.width="100%";ui.powerLabel.textContent=d.power.toUpperCase();
 inputLabel(`${d.name.toUpperCase()} READY • ${d.power.toUpperCase()}`)
@@ -343,7 +346,7 @@ prepareCast();
 const bloomReplayButton=document.createElement('button');bloomReplayButton.id='bloomReplayBtn';bloomReplayButton.textContent='Replay Toxic Bloom';bloomReplayButton.onclick=startBloomReplay;ui.pause.appendChild(bloomReplayButton);
 const bloomReturnButton=document.createElement('button');bloomReturnButton.id='bloomReturnBtn';bloomReturnButton.textContent='Return to saved adventure';bloomReturnButton.onclick=()=>returnBloomReplay(state.encounters.bloom.complete);ui.pause.appendChild(bloomReturnButton);
 ui.begin.addEventListener("click",()=>{if(castReady)reset(false);else{Object.assign(imgs,QuestCore.loadCastImages());prepareCast()}});
-QuestRuntime.bindPressButton(ui.switch,{active:()=>input.isPlaying(),press:()=>setDude(state.dude+1)});
+QuestRuntime.bindPressButton(ui.switch,{active:()=>input.isPlaying(),press:()=>setDude(state.dude+1,false,true)});
 QuestRuntime.bindPressButton(ui.pauseBtn,{active:()=>input.isPlaying(),press:()=>setPaused(true)});
 ui.resume.addEventListener("click",()=>setPaused(false));
 ui.restart.addEventListener("click",()=>reset(true));ui.replay.addEventListener("click",()=>reset(true));
@@ -360,7 +363,7 @@ $('saveTahoe').onclick=()=>{const ok=save();$('tahoeSaveStatus').textContent=ok?
 window.__TAHOE_DEBUG__=Object.freeze({get state(){return state},get cast(){return dudes},firePower,setDude});
 if(new URLSearchParams(location.search).has('qa'))window.__TAHOE_TEST__={update,draw,save,load,reset,hurt,hitBoss,damageNest,defeat,nests,clock,activeTargets,damageTarget,updateForest,saveTree,hitBloom,updateBloom,bloomSignal,syncBloomPresentation,startBloomReplay,returnBloomReplay,ground,sceneryTrees,infestationAt,visualTreeStyle};
 window.__TAHOE_RELEASE__={version:RELEASE,name:"Visual Clarity & Alaska",coreVersion:window.QuestCore.VERSION,castLocked:window.QuestCore.validateCast(dudes),features:["exact Adventure 1 sprite asset preload","no fake character fallback","Adventure 1 animation timing","one locked cast across every adventure","Adventure 1 movement stats","Adventure 1 sprite sheets","Adventure 1 controls","Space fires power","DJ Soundwave parity","Heartfield Burst parity","Cookie Toss parity","Rigsby parity","Zoey parity","shoot-only combat","Pine Beetle Queen quality pass"]};
-QuestSurvival.attach({world:'tahoe',state:()=>state,snapshot,now:()=>state.time,playing:()=>state.started&&!state.paused&&!state.complete,replaying:()=>Boolean(bloomReplay),blocked:()=>false,
+QuestSurvival.attach({world:'tahoe',state:()=>state,snapshot,now:()=>state.time,selectCharacter:setDude,canSelect:()=>input.isPlaying(),playing:()=>state.started&&!state.paused&&!state.complete,replaying:()=>Boolean(bloomReplay),blocked:()=>false,
  release:()=>{release();state.powerHeld=false;state.player.anim='idle';state.player.animUntil=0;},protect:()=>{state.inv=1100;state.player.anim='hurt';state.player.animUntil=state.time+430;},
  respawn:()=>{state.player.x=state.checkpoint;state.player.y=ground(state.checkpoint)-state.player.h;state.player.vx=state.player.vy=0;state.player.on=state.player.onGround=true;motion={};state.heroShots=[];state.cookieBombs=[];state.positiveFields=[];state.drops=[];},freeze:()=>setPaused(true),
  emit:(d,y)=>{const p=QuestCore.makePowerProjectile(d,{...state.player,y:state.player.y+y});if(p.kind==='cookieBomb')state.cookieBombs.push(p.entity);else state.heroShots.push(p.entity);},

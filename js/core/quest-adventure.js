@@ -68,14 +68,24 @@
    if(p.stage===2)label('GLACIER BREAKING · GET ON THE BLUE LEDGES!',s.camera+640,170,22,'#ffe3a0');
    if(p.stage===3){const water=620-Math.min(95,p.floodTicks*.08);ctx.fillStyle='rgba(27,119,170,.65)';ctx.fillRect(4500,water,1030,720-water);ctx.fillStyle='#b4f1ff';for(let x=4500;x<5530;x+=30)ctx.fillRect(x,water+Math.round(Math.sin(s.tick*.1+x)*4),22,4);label('RISING WATER · HIGH GROUND →',s.camera+640,170,22,'#ffe3a0');}
   }
-  function setDude(n){if(!QuestSurvival.select(n,n===s.dude+1))return;s.dude=(n+3)%3;player.anim='idle';player.animUntil=0;$('powerIcon').textContent=QuestCore.CAST[s.dude].powerIcon;QuestAudio.effect('switch');hud()}
+  function setDude(n, {cycle=false, restoring=false}={}){
+   const previous=s.dude;
+   if(!restoring&&!QuestSurvival.select(n,cycle))return;
+   if(!QuestSurvival.enabled())s.dude=(n+3)%3;
+   if(!restoring&&s.dude===previous)return;
+   $('powerIcon').textContent=QuestCore.CAST[s.dude].powerIcon;
+   $('powerBtn').setAttribute('aria-label','Use '+QuestCore.CAST[s.dude].power);
+   if(!restoring)QuestAudio.effect('switch');
+   QuestSurvival.refreshRoster();
+   hud();
+  }
   function reset(){
    input.releaseAll();QuestMasterArt.clearDeaths();s.encounters=QuestEncounters.read('alaska');valves.forEach(v=>{v.hp=2;v.inv=0});Object.assign(s,{health:4,score:0,checkpoint:160,dude:0,tick:0,camera:0,cooldown:0,bossStarted:false,bossDefeated:false,completed:false,deaths:0,blizzard:0,icePatches:[]});
    s.relays.forEach(r=>{r.hp=2;r.inv=0});s.shards.forEach(r=>r.got=false);s.caches.forEach(r=>r.got=false);s.enemies=makeEnemies();s.shots=[];s.cookies=[];s.fields=[];s.hostile=[];Object.assign(boss,{hp:12,inv:0,timer:100,windup:0,attack:0,phase:1,shield:0});
    Object.assign(player,{x:160,y:world.floor-72,vx:0,vy:0,inv:0});motion={};dialogueCheckpoint=0;gateWarned=false;$('dialogue').classList.add('hidden');$('endingCard').classList.add('hidden');
   }
   function start(fresh){if(!ready)return;if(fresh){QuestRuntime.clearSave(world.saveKey);reset()}else{reset();load()}
-   s.started=true;s.paused=false;$('openingCard').classList.add('hidden');$('pauseMenu').classList.add('hidden');setDude(s.dude);if(s.completed){s.paused=true;$('endingCard').classList.remove('hidden')}QuestSurvival.enter();clock.reset();clock.start();input.focusCanvas();hud();message('Restore the relays · ↑/W jump · Space/POWER attack');QuestAudio.sync();
+   s.started=true;s.paused=false;$('openingCard').classList.add('hidden');$('pauseMenu').classList.add('hidden');setDude(s.dude,{restoring:true});if(s.completed){s.paused=true;$('endingCard').classList.remove('hidden')}QuestSurvival.enter();clock.reset();clock.start();input.focusCanvas();hud();message('Restore the relays · ↑/W jump · Space/POWER attack');QuestAudio.sync();
   }
   function pause(value){if(!s.started||s.completed)return;s.paused=value;input.releaseAll();$('pauseMenu').classList.toggle('hidden',!value);if(value)save();else{clock.reset();input.focusCanvas()}QuestAudio.sync()}
   function burst(x,y,color){for(let i=0;i<12;i++)s.particles.push({x,y,vx:Math.cos(i*Math.PI/6)*3,vy:Math.sin(i*Math.PI/6)*3,life:25,color});QuestRuntime.capEffects(s.particles,100)}
@@ -203,7 +213,7 @@
   const replayBtn=document.createElement('button');replayBtn.id='pipelineReplayBtn';replayBtn.textContent='Replay Pipeline Meltdown';replayBtn.onclick=startPipelineReplay;$('pauseMenu').appendChild(replayBtn);
   const returnBtn=document.createElement('button');returnBtn.id='pipelineReturnBtn';returnBtn.textContent='Return to saved adventure';returnBtn.onclick=()=>returnPipelineReplay(s.encounters.pipeline.complete);$('pauseMenu').appendChild(returnBtn);
   QuestRuntime.bindPressButton($('pauseBtn'),{active:()=>input.isPlaying(),press:()=>pause(true)});
-  $('beginAdventure').addEventListener('click',()=>start(true));$('continueAdventure').addEventListener('click',()=>start(false));$('resumeAdventure').addEventListener('click',()=>pause(false));$('restartAdventure').addEventListener('click',()=>start(true));$('replayAdventure').addEventListener('click',()=>start(true));QuestRuntime.bindPressButton($('switchBtn'),{active:()=>input.isPlaying(),press:()=>setDude(s.dude+1)});
+  $('beginAdventure').addEventListener('click',()=>start(true));$('continueAdventure').addEventListener('click',()=>start(false));$('resumeAdventure').addEventListener('click',()=>pause(false));$('restartAdventure').addEventListener('click',()=>start(true));$('replayAdventure').addEventListener('click',()=>start(true));QuestRuntime.bindPressButton($('switchBtn'),{active:()=>input.isPlaying(),press:()=>setDude(s.dude+1,{cycle:true})});
   $('saveAdventure').addEventListener('click',()=>{const ok=save();$('adventureSaveStatus').textContent=ok?'Checkpoint saved.':'Storage unavailable. Keep this tab open.';if(ok)QuestAudio.effect('save')});
   $('dialogueNext').addEventListener('click',()=>{$('dialogue').classList.add('hidden');s.paused=false;clock.reset();input.focusCanvas();QuestAudio.sync()});
   for(const type of ['blur','pagehide'])addEventListener(type,()=>{if(s.started&&!s.paused&&!s.completed)pause(true)});document.addEventListener('visibilitychange',()=>{if(document.hidden&&s.started&&!s.completed)pause(true)});
@@ -213,6 +223,7 @@
   const api={state:s,player,boss,valves,movingIce,pipelineUpdate,startPipelineReplay,returnPipelineReplay,input,clock,save,load,update,draw,start,hit,hurt,fire,setDude,world,renderer};
   window.__ADVENTURE_DEBUG__={state:s,player,version:window.QuestRelease.version};if(new URLSearchParams(location.search).has('qa'))window.__ADVENTURE_TEST__=api;
   QuestSurvival.attach({world:world.id,state:()=>s,snapshot:()=>({version:1,encounters:s.encounters,dude:s.dude,health:s.health,score:s.score,checkpoint:s.checkpoint,relays:s.relays.map(r=>r.hp),shards:s.shards.map(r=>r.got),caches:s.caches.map(r=>r.got),enemies:s.enemies.map(e=>!e.alive),bossDefeated:s.bossDefeated,completed:s.completed}),now:()=>clock.time,playing:()=>s.started&&!s.paused&&!s.completed,replaying:()=>Boolean(pipelineReplay),blocked:()=>false,
+   selectCharacter:setDude,canSelect:()=>input.isPlaying(),
    release:()=>{input.releaseAll();player.anim='idle';player.animUntil=0;},protect:()=>{player.inv=90;player.anim='hurt';player.animUntil=clock.time+250;},
    respawn:()=>{player.x=s.checkpoint;player.y=spawnY();player.vx=player.vy=0;player.onGround=true;motion={};s.shots=[];s.cookies=[];s.fields=[];s.hostile=[];if(s.encounters.pipeline.stage>=2&&!s.encounters.pipeline.complete){s.encounters.pipeline.stage=2;s.encounters.pipeline.floodTicks=0;}},freeze:()=>pause(true),
    emit:(d,y)=>{const p=QuestCore.makePowerProjectile(d,{...player,y:player.y+y});if(p.kind==='cookieBomb')s.cookies.push(p.entity);else s.shots.push(p.entity);},

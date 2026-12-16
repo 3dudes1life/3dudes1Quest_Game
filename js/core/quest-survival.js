@@ -68,7 +68,34 @@
    dude:{enumerable:true,configurable:true,get:()=>enabled()?record.active:dude,set:v=>{if(!enabled())dude=v}}
   });
  }
+ let roster, rosterSignature;
  function attach(a){adapter=a;bindState(a.state());mount();render()}
+ function placeRoster(inActionRail=document.documentElement.classList.contains('quest-direct-rail')){
+  if(!roster)return;
+  const hud=document.getElementById('survivalHud');
+  const destination=inActionRail?document.querySelector('#touchControls .right'):enabled()?hud:hud.parentElement;
+  if(destination && roster.parentElement!==destination)destination.prepend(roster);
+ }
+ function refreshRoster(){
+  if(!roster)return;
+  const active=adapter.state().dude;
+  const members=enabled()?record.characters.map(c=>c.hp):null;
+  const signature=JSON.stringify([active,members,enabled()?record.contributions:null]);
+  if(signature===rosterSignature)return;
+  rosterSignature=signature;
+  [...roster.children].forEach((button,i)=>{
+   const hp=members?.[i],out=hp===0,contributed=Boolean(members&&record.contributions[i]);
+   button.dataset.active=String(active===i);
+   button.dataset.out=String(out);
+   button.dataset.health=hp??'';
+   button.dataset.contributed=String(contributed);
+   button.setAttribute('aria-pressed',String(active===i));
+   button.setAttribute('aria-disabled',String(out));
+   button.setAttribute('aria-label',names[i]+(members?' · '+(out?'OUT':hp+' of 4 hearts'):'')+(contributed?' · contributed':''));
+   button.dataset.shortLabel=members?(out?'OUT':hp+'/4'+(contributed?' ✓':'')):names[i];
+   button.querySelector('span').textContent=members?names[i]+' '+(out?'OUT':'♥'.repeat(hp))+(contributed?' ✓':''):names[i];
+  });
+ }
  function enter(){hasEntered=true;if(!enabled())return;record.currentWorld=adapter.world;if(record.status==='ended')adapter?.freeze();else commit();render()}
  function select(n,cycle=false){
   if(!enabled())return true;if(!live()||storageBlocked)return false;
@@ -137,14 +164,35 @@
   const runInfo=document.createElement('section');runInfo.id='survivalRunInfo';runInfo.className='survivalMenu';runInfo.innerHTML='<h3>Survival campaign</h3><p id="survivalRunSummary"></p><p id="survivalPauseStatus" role="status" aria-live="polite"></p><button id="survivalNewRun">Archive this run and start a fresh Survival run</button><button id="survivalLegacy">Return to legacy adventure</button>';document.querySelector('#journal,#pauseMenu')?.append(runInfo);
   runInfo.querySelector('#survivalNewRun').onclick=()=>{if(begin())location.href='index.html'+(testing?'?tester=1':'')};
   runInfo.querySelector('#survivalLegacy').onclick=()=>{if(leave())location.href='index.html'};
-  const hud=document.createElement('section');hud.id='survivalHud';hud.setAttribute('aria-label','Survival team');hud.innerHTML=names.map((name,i)=>'<div class="survivor" data-survivor="'+i+'"><img data-cast-portrait="'+name.toLowerCase()+'" alt="'+name+'"><span></span></div>').join('')+'<button id="teamPower" aria-keyshortcuts="KeyT">THROUPLE POWER</button><output id="survivalStatus" role="status" aria-live="polite"></output>';
+  const hud=document.createElement('section');
+  hud.id='survivalHud';
+  hud.setAttribute('aria-label','Survival team');
+  hud.innerHTML='<button id="teamPower" aria-keyshortcuts="T">THROUPLE POWER</button><output id="survivalStatus" role="status" aria-live="polite"></output>';
   (document.querySelector('#gameScreen,#tahoeApp,#app')||document.body).append(hud);
+  roster=document.createElement('div');
+  roster.id='characterRoster';
+  roster.setAttribute('role','group');
+  roster.setAttribute('aria-label','Select character');
+  names.forEach((name,i)=>{
+   const button=document.createElement('button');
+   button.type='button';
+   button.className='survivor';
+   button.dataset.survivor=String(i);
+   button.setAttribute('aria-keyshortcuts',String(i+1));
+   button.innerHTML='<img data-cast-portrait="'+name.toLowerCase()+'" alt=""><span></span>';
+   roster.append(button);
+   window.QuestRuntime.bindPressButton(button,{active:()=>adapter.canSelect(),press:()=>adapter.selectCharacter(i)});
+  });
+  placeRoster();
   const ended=document.createElement('section');ended.id='survivalEnded';ended.hidden=true;ended.className='survivalEndPanel';ended.setAttribute('role','dialog');ended.setAttribute('aria-modal','true');ended.setAttribute('aria-labelledby','survivalEndedTitle');
   ended.innerHTML='<h2 id="survivalEndedTitle" tabindex="-1">Your Survival run has ended</h2><p>All three dudes are knocked out. Your progress and run history are saved. A new Survival run archives this attempt; Legacy saves stay separate.</p><p id="survivalEndStatus" role="status" aria-live="polite"></p><button id="survivalTryAgain">Archive run · start fresh in SoCal</button><button id="survivalEndLegacy">Play Legacy instead</button>';
   document.body.append(ended);
   ended.querySelector('#survivalTryAgain').onclick=()=>{if(begin())location.href='index.html'+(testing?'?tester=1':'')};
   ended.querySelector('#survivalEndLegacy').onclick=()=>{if(leave())location.href='index.html'};
-  window.QuestCast?.ready.then(()=>{lastRender='';render()});
+  window.QuestCast?.ready.then(()=>{
+   [...roster.children].forEach((button,i)=>window.QuestCast.setPortrait(button.querySelector('img'),names[i].toLowerCase()));
+   lastRender='';render();
+  });
   window.QuestRuntime.bindPressButton(hud.querySelector('#teamPower'),{active:()=>Boolean(adapter?.playing())&&!storageBlocked,press:activate});
   document.addEventListener('click',e=>{const link=e.target.closest?.('a[href]');if(enabled()&&link&&/^(index|tahoe|alaska)\.html/.test(link.getAttribute('href'))){if(!commit())e.preventDefault();else if(testing)link.href=link.pathname+'?tester=1';}},true);
   addEventListener('keydown',e=>{if(e.code==='KeyT'&&!e.repeat&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)){if(enabled()){e.preventDefault();activate()}}});
@@ -159,10 +207,11 @@
   const labels={continueBtn:enabled()?'Continue SoCal Survival':'Continue Legacy adventure',beginTahoe:enabled()?'Enter Tahoe · Survival team':'Enter Tahoe · Legacy',beginAdventure:enabled()?'Restart Alaska · keep Survival team':'New Alaska · Legacy',continueAdventure:enabled()?'Continue Alaska Survival':'Continue Alaska · Legacy'};
   for(const [id,text] of Object.entries(labels)){const el=document.getElementById(id);if(el)el.textContent=text}
   document.getElementById('startSurvival').textContent=record?'Archive run · new Survival in SoCal':'New Survival · begin in SoCal';
+  placeRoster();refreshRoster();
   if(!enabled())return;
   const blocked=Boolean(adapter?.blocked()),practice=Boolean(adapter?.replaying());
   const signature=JSON.stringify([record.characters,record.active,record.charge,record.contributions,record.status,testing,blocked,practice]);if(signature===lastRender)return;lastRender=signature;
-  hud.querySelectorAll('.survivor').forEach((el,i)=>{const c=record.characters[i],name=names[i];el.dataset.active=String(record.active===i);el.dataset.out=String(!c.hp);el.dataset.health=String(c.hp);el.dataset.contributed=String(record.contributions[i]);el.querySelector('span').textContent=name+' '+(c.hp?'♥'.repeat(c.hp)+'♡'.repeat(4-c.hp):'OUT')+(record.contributions[i]?' ✓':'');el.setAttribute('aria-label',name+' '+c.hp+' of 4 hearts'+(record.active===i?', active':'')+(c.hp?'':', knocked out'));window.QuestCast?.setPortrait(el.querySelector('img'),name.toLowerCase())});
+
   const button=hud.querySelector('#teamPower'),missing=record.characters.flatMap((c,i)=>c.hp&&!record.contributions[i]?[names[i]]:[]),needsTeam=record.characters.every(c=>c.hp)&&missing.length;
   const ready=live()&&!blocked&&!practice&&record.charge===100&&!needsTeam;
   button.dataset.ready=String(ready);button.textContent=(testing?'TEST · ':'')+tier()+' '+record.charge+'% · '+(practice?'PRACTICE':blocked?'DRAIN · WAIT':ready?'READY · T':record.charge===100?'NEED '+missing.join(' + '):'T');
@@ -182,5 +231,5 @@
   if(enabled()){storageBlocked=true;conflict=true;adapter?.release();adapter?.freeze();announce('ANOTHER TAB SAVED THIS RUN · reload this tab to continue safely.')}
  });
  if(testing&&!record)begin();
- window.QuestSurvival=Object.freeze({BALANCE,enabled,live,storage,bindState,attach,enter,select,damage,recover,objective,hit,complete,activate,begin,leave,commit,refresh:render,valid,get state(){return record?copy(record):null},get testing(){return testing},get storageBlocked(){return storageBlocked}});
+ window.QuestSurvival=Object.freeze({BALANCE,enabled,live,storage,bindState,attach,placeRoster,refreshRoster,enter,select,damage,recover,objective,hit,complete,activate,begin,leave,commit,refresh:render,valid,get state(){return record?copy(record):null},get testing(){return testing},get storageBlocked(){return storageBlocked}});
 })();

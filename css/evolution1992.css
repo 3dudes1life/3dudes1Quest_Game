@@ -88,3 +88,68 @@
 .quest-layout #app,.quest-layout #tahoeApp,.quest-layout #gameScreen{overflow:clip}
 
 .quest-layout.queen-showcase-active.quest-rails:not(.quest-dense) #triangleUltimateBtn{bottom:calc(100vh - var(--view-y) - var(--view-h) + var(--control-size) + 22px - var(--move-shift-y,0px))}
+
+/* One roster, placed beside Power and Jump in landscape or in the desktop HUD. */
+#characterRoster {
+  display: flex;
+  gap: 3px;
+}
+#characterRoster > button {
+  min-width: 44px;
+  min-height: 44px;
+  color: #fff;
+  background: #20264c;
+  font: 700 11px/1.1 ui-monospace, monospace;
+  touch-action: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+#characterRoster > button[data-active="true"] {
+  background: #393860;
+  border-color: #ffe483;
+}
+#characterRoster > button[data-out="true"] { opacity: .62; }
+#characterRoster > button.isPressed { filter: brightness(1.35); }
+#characterRoster > button:focus-visible { outline: 2px solid #9ae3e5; outline-offset: -3px; }
+
+.quest-layout #characterRoster:not(#survivalHud *, #touchControls *) {
+  position: absolute;
+  z-index: 24;
+  bottom: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.quest-layout.quest-touch #characterRoster:not(#survivalHud *, #touchControls *) {
+  bottom: calc(var(--control-size) + 15px);
+}
+.quest-layout[data-menu-open] #characterRoster,
+.quest-layout .photoModeActive #characterRoster,
+.quest-layout :is(#app,#tahoeApp):has(#openingCard:not(.hidden)) #characterRoster {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.quest-layout.quest-direct-rail #touchControls .right {
+  display: grid;
+  grid-template-columns: repeat(2,var(--control-size));
+  gap: 3px;
+  padding: 2px;
+}
+.quest-layout.quest-direct-rail #characterRoster { display: contents; }
+.quest-layout.quest-direct-rail #characterRoster > button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+}
+.quest-layout.quest-direct-rail #characterRoster > button img { width: 21px; height: 21px; }
+.quest-layout.quest-direct-rail #characterRoster > button span { display: none; }
+.quest-layout.quest-direct-rail #characterRoster > button::after {
+  content: attr(data-short-label);
+  font: 700 10px/11px ui-monospace, monospace;
+}
+.quest-layout.quest-direct-rail #characterRoster > button::before,
+.quest-layout.quest-direct-rail #characterRoster .queenContribution { display: none; }
+.quest-layout.quest-direct-rail #survivalHud { width: 130px; right: auto; }
+.quest-layout.quest-direct-rail.quest-dense.survival :is(#hud,#tahoeHud) { left: 152px; }

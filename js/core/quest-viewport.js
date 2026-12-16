@@ -32,7 +32,7 @@
     const row=document.createElement('label');row.textContent=label+' ';
     const slider=document.createElement('input');slider.type='range';slider.min='0';slider.max=key.endsWith('X')?'32':'88';slider.step='4';slider.dataset.position=key;slider.setAttribute('aria-label',label);row.append(slider);settings.append(row);
   }
-  const note=document.createElement('p');note.textContent='Inset brings controls toward the center; lift raises them. Positions and size stay inside the safe gutters as the screen changes.';settings.append(note);
+  const note=document.createElement('p');note.textContent='Tap a dude to switch. On keyboard, press 1, 2 or 3. Inset brings controls toward the center. Lift raises them.';settings.append(note);
   const reset=document.createElement('button');reset.type='button';reset.textContent='Reset touch controls';reset.id='resetTouchControls';settings.append(reset);
   const status=document.createElement('p');status.id='controlPreferenceStatus';status.setAttribute('role','status');settings.append(status);
   const [size, hand] = settings.querySelectorAll('select');
@@ -100,14 +100,17 @@
     const top = dense ? (window.QuestSurvival?.enabled()?76:54) : (touch ? (portrait ? 118 : 76) : 64) + (window.QuestSurvival?.enabled() ? (width < 650 ? 64 : 36) : 0) + (touch && !portrait && width < 800 ? 16 : 0);
     const rails = touch && !portrait;
     const denseTeam=dense&&Boolean(window.QuestSurvival?.enabled());
-    const controlTop=denseTeam?106:top;
-    const actionRows=denseTeam||rails&&height<top+154?2:3;
+    const directRail=rails&&height-top>=148;
+    root.classList.toggle('quest-direct-rail',directRail);
+    window.QuestSurvival?.placeRoster(directRail);
+    const controlTop=directRail?top:denseTeam?106:top;
+    const actionRows=directRail?3:denseTeam||rails&&height<top+154?2:3;
     root.classList.toggle('quest-short-controls',rails&&actionRows===2);
-    const button = Math.min({small:48,standard:58,large:70}[preferences.size], Math.max(44, (width - 48) / 5), rails?Math.max(44,(height-controlTop-22)/actionRows):70);
+    const button = Math.min({small:48,standard:58,large:70}[preferences.size], Math.max(44, (width - 48) / 5), rails?Math.max(44,(height-controlTop-(directRail?16:22))/actionRows):70);
     const horizontalRoom=rails?32:Math.max(0,(width-button*5-48)/2);
     const moveX=Math.min(preferences.moveX,horizontalRoom),actionX=Math.min(preferences.actionX,horizontalRoom);
     const moveY=Math.min(preferences.moveY,Math.max(0,height-top-button-(dense?76:12)));
-    const actionY=Math.min(preferences.actionY,Math.max(0,height-controlTop-(rails?button*actionRows+16:button+6)-6));
+    const actionY=Math.min(preferences.actionY,Math.max(0,height-controlTop-(rails?button*actionRows+(directRail?10:16):button+6)-6));
     const bottom = rails ? (dense?4:26) : button + 18;
     const rail = rails ? button * 2 + 18 + Math.max(moveX,actionX) : 0;
     const scale = Math.max(.01, Math.min(Math.max(1, width - rail * 2) / 1280, Math.max(1, height - top - bottom) / 720));

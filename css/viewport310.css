@@ -34,12 +34,12 @@ html.quest-layout, .quest-layout body { margin:0; padding:0; width:100%; height:
 .quest-layout #triangleUltimateBtn { position:absolute; top:48px; right:8px; min-height:44px; pointer-events:auto; z-index:15; font-size:11px; }
 .quest-layout #hud:has(#triangleUltimateBtn:not(.hidden)) { overflow:visible; }
 /* Scrollable panels, including touch scrolling on Safari, stay inside the safe viewport. */
-.quest-layout #titleScreen, .quest-layout #helpScreen, .quest-layout #completeScreen, .quest-layout #portalScreen { padding:8px; overflow:auto; align-items:center; touch-action:pan-y; }
-.quest-layout .card, .quest-layout #titleScreen .titleMenuCard, .quest-layout .portalWrap { width:min(760px,100%); max-height:calc(var(--view-h) - 16px); margin:0; overflow:auto; padding:16px; touch-action:pan-y; }
-.quest-layout .storyCard, .quest-layout .pauseMenu, .quest-layout .trailheadCard { width:min(650px,calc(100% - 16px)); max-height:calc(var(--view-h) - 16px); overflow:auto; padding:16px; touch-action:pan-y; }
-.quest-layout #journal { inset:8px; max-height:calc(var(--view-h) - 16px); padding:12px; overflow:auto; touch-action:pan-y; z-index:80; }
-.quest-layout .featureOverlay, .quest-layout .cutscene { padding:8px; touch-action:pan-y; }
-.quest-layout .featurePanel, .quest-layout .cutscenePanel { width:min(900px,100%); max-height:calc(var(--view-h) - 16px); padding:16px; overflow:auto; touch-action:pan-y; }
+.quest-layout #titleScreen, .quest-layout #helpScreen, .quest-layout #completeScreen, .quest-layout #portalScreen { padding:8px; overflow:auto; align-items:center; touch-action:pan-y pinch-zoom; }
+.quest-layout .card, .quest-layout #titleScreen .titleMenuCard, .quest-layout .portalWrap { width:min(760px,100%); max-height:calc(var(--view-h) - 16px); margin:0; overflow:auto; padding:16px; touch-action:pan-y pinch-zoom; }
+.quest-layout .storyCard, .quest-layout .pauseMenu, .quest-layout .trailheadCard { width:min(650px,calc(100% - 16px)); max-height:calc(var(--view-h) - 16px); overflow:auto; padding:16px; touch-action:pan-y pinch-zoom; }
+.quest-layout #journal { inset:8px; max-height:calc(var(--view-h) - 16px); padding:12px; overflow:auto; touch-action:pan-y pinch-zoom; z-index:80; }
+.quest-layout .featureOverlay, .quest-layout .cutscene { padding:8px; touch-action:pan-y pinch-zoom; }
+.quest-layout .featurePanel, .quest-layout .cutscenePanel { width:min(900px,100%); max-height:calc(var(--view-h) - 16px); padding:16px; overflow:auto; touch-action:pan-y pinch-zoom; }
 .quest-layout .worldMapRoute { min-width:0; flex-wrap:wrap; gap:8px; }
 .quest-layout .dialogue { width:calc(100% - 16px); max-height:calc(var(--view-h) - 92px); bottom:calc(var(--control-size) + 18px); padding:8px; grid-template-columns:44px minmax(0,1fr) auto; gap:8px; overflow:auto; touch-action:pan-y; }
 .quest-layout .dialogue img { width:44px; height:44px; }
@@ -51,12 +51,12 @@ html.quest-layout, .quest-layout body { margin:0; padding:0; width:100%; height:
 .quest-layout .controlSettings input[type=range] { min-width:100px;width:120px;height:44px;touch-action:pan-x; }
 .quest-layout .controlSettings p { flex-basis:100%;margin:0;font:13px/1.5 ui-monospace,monospace; }
 .quest-layout .controlSettings button { min-height:44px; }
-.quest-layout #viewportPause { z-index:10000; display:grid; place-items:center; background:rgba(4,10,28,.96); color:white; text-align:center; padding:12px; touch-action:pan-y; }
+.quest-layout #viewportPause { z-index:10000; display:grid; place-items:center; background:rgba(4,10,28,.96); color:white; text-align:center; padding:12px; touch-action:pan-y pinch-zoom; }
 .quest-layout #viewportPause[hidden] { display:none; }
 .quest-layout #viewportPause>div { max-height:100%; overflow:auto; max-width:520px; }
 .quest-layout #viewportResume { min-height:48px; background:#6943c3; padding:12px 30px; }
 .quest-layout #viewportPause h2 { font:700 22px/1.2 system-ui; }
-.quest-layout .bootLogoWrap { max-height:100%; overflow:auto; padding:12px; touch-action:pan-y; }
+.quest-layout .bootLogoWrap { max-height:100%; overflow:auto; padding:12px; touch-action:pan-y pinch-zoom; }
 .quest-layout #pwaDock { z-index:90; }
 .quest-layout body:has(#gameScreen.active) #pwaDock, .quest-layout body:has(#openingCard.hidden) #pwaDock { display:none; }
 .quest-layout body:has(#journal:not(.hidden)) #pwaDock, .quest-layout body:has(#pauseMenu:not(.hidden)) #pwaDock { position:relative; inset:auto; transform:none; display:flex; justify-content:center; margin:8px auto; }

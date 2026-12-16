@@ -16,7 +16,7 @@ module.exports=async function(browser,base){
     assert.deepEqual(await p.evaluate(()=>QuestSurvival.state.characters.map(c=>c.hp)),[3,2,4]);
     assert.equal(await p.evaluate(()=>{const q=QuestSurvival,s=window.__questGame?.state||window.__TAHOE_DEBUG__?.state||window.__ADVENTURE_DEBUG__?.state;s.health=4;return s.health}),3);
     await p.evaluate(()=>{document.querySelector('#goldMasterQaPanel')?.remove();if(window.__questGame){__questGame.zoneBanner.until=0;__questGame.cinematicActiveUntil=0;__questGame.draw(__questGame.clock.time)}});
-    await p.waitForFunction(()=>[...document.querySelectorAll('#survivalHud img')].every(im=>im.complete&&im.naturalWidth>0));
+    await p.waitForFunction(()=>[...document.querySelectorAll('#characterRoster img')].every(im=>im.complete&&im.naturalWidth>0));
     await p.screenshot({path:out+'/'+world+'-'+(mobile?'mobile':'desktop')+'-team.png'});
     const bounds=await p.evaluate(()=>{const r=e=>{const b=e.getBoundingClientRect();return{x:b.x,y:b.y,w:b.width,h:b.height}};return {hud:r(document.querySelector('#survivalHud')),canvas:r(document.querySelector('#gameCanvas,#tahoeCanvas,#adventureCanvas')),button:r(document.querySelector('#teamPower')),peers:[...document.querySelectorAll('#pauseBtn,#switchBtn,#powerBtn,[data-action="jump"],#triangleUltimateBtn')].filter(e=>e.getBoundingClientRect().width).map(r)}});
     assert.ok(bounds.hud.y+bounds.hud.h<=bounds.canvas.y,'survival HUD outside game');assert.ok(bounds.button.h>=44);assert.ok(bounds.button.x>=0&&bounds.button.x+bounds.button.w<=(mobile?844:1280));
