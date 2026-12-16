@@ -12,6 +12,11 @@ const ready = page => page.waitForFunction(() => {
   const boot = document.getElementById('bootSequence');
   return start && !start.disabled && (!boot || boot.classList.contains('isHidden'));
 });
+async function pinchZoom(page, session, point) {
+  await session.send('Input.synthesizePinchGesture',{...point,scaleFactor:1.5,gestureSourceType:'touch'});
+  return page.waitForFunction(()=>visualViewport.scale>1.1,null,{timeout:2000})
+    .then(()=>true,error=>{if(error.name==='TimeoutError')return false;throw error});
+}
 const observe = () => {
   const game = window.__questGame || window.__TAHOE_TEST__ || window.__ADVENTURE_TEST__;
   const state = game.state || window.__TAHOE_DEBUG__.state;
@@ -42,29 +47,51 @@ module.exports = async function directSelection(browser, base) {
     const errors = [];
     page.on('pageerror', error=>errors.push(error.message));
     const portrait = i=>page.locator('[data-survivor="'+i+'"]');
-    let cdp;
+    let cdp, pinchSupported=false;
     try {
       await context.addInitScript(()=>localStorage.setItem('3dudes1quest-origin-seen','1'));
       await page.goto(base+'/'+world+'.html?qa');
       await ready(page);
       await page.evaluate(()=>document.querySelector('#goldMasterQaPanel')?.remove());
-      if(mobile && browser.browserType().name()==='chromium'){
-        cdp = await context.newCDPSession(page);
+      if(mobile){
+        const viewportMeta=await page.locator('meta[name="viewport"]').getAttribute('content');
+        assert.doesNotMatch(viewportMeta,/user-scalable\s*=\s*no|maximum-scale\s*=/i);
+        if(browser.browserType().name()==='chromium')cdp=await context.newCDPSession(page);
         if(world==='index'){
           await page.locator('#helpBtn').click();
-          await cdp.send('Input.synthesizePinchGesture',{x:370,y:120,scaleFactor:1.5,gestureSourceType:'touch'});
-          assert.ok(await page.evaluate(()=>visualViewport.scale>1.1),'Help allows browser pinch zoom');
-          await cdp.send('Emulation.setPageScaleFactor',{pageScaleFactor:1});
+          const helpCard=page.locator('#helpScreen .card');
+          assert.match(await helpCard.evaluate(card=>getComputedStyle(card).touchAction),/pinch-zoom/);
+          if(cdp){
+            const card=await helpCard.boundingBox();
+            const point={x:Math.round(card.x+card.width/2),y:Math.round(card.y+card.height/2)};
+            pinchSupported=await pinchZoom(page,cdp,point);
+            if(!pinchSupported){
+              // Some headless runners do not deliver a synthetic pinch, even on an unrestricted page.
+              const reference=await context.newPage();
+              const probe=await context.newCDPSession(reference);
+              try{
+                await reference.goto('data:text/html,<meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{height:100%;touch-action:manipulation}</style><p>Browser pinch reference</p>');
+                assert.equal(await pinchZoom(reference,probe,point),false,'Help blocks a pinch that the reference page accepts');
+                console.log('Synthetic pinch unavailable on this Chromium runner; menu and canvas gesture policies verified by CSS and viewport checks');
+              }finally{await probe.detach();await reference.close()}
+            }
+            await cdp.send('Emulation.setPageScaleFactor',{pageScaleFactor:1});
+            await page.waitForFunction(()=>visualViewport.scale===1);
+          }
           await page.locator('#backBtn').click();
         }
       }
       await page.locator(start).click();
       await page.waitForFunction(()=>QuestInterface.status().menu===null);
       await page.waitForFunction(()=>[...document.querySelectorAll('#characterRoster img')].every(img=>img.complete&&img.naturalWidth));
-      if(cdp && world==='index'){
-        const canvas=await page.locator('#gameCanvas').boundingBox();
-        await cdp.send('Input.synthesizePinchGesture',{x:canvas.x+canvas.width/2,y:canvas.y+canvas.height/2,scaleFactor:1.5,gestureSourceType:'touch'});
-        assert.equal(await page.evaluate(()=>visualViewport.scale),1,'Game canvas suppresses accidental pinch');
+      if(mobile){
+        const canvas=page.locator('#gameCanvas,#tahoeCanvas,#adventureCanvas');
+        assert.equal(await canvas.evaluate(node=>getComputedStyle(node).touchAction),'none');
+        if(pinchSupported){
+          const box=await canvas.boundingBox();
+          await cdp.send('Input.synthesizePinchGesture',{x:box.x+box.width/2,y:box.y+box.height/2,scaleFactor:1.5,gestureSourceType:'touch'});
+          assert.equal(await page.evaluate(()=>visualViewport.scale),1,'Game canvas suppresses accidental pinch');
+        }
       }
       const pick = i=>mobile?portrait(i).tap():portrait(i).click();
       await page.keyboard.down('ArrowRight');
