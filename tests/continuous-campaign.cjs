@@ -38,7 +38,19 @@ module.exports=async function(browser,base,{survival=true}={}){
   await entry('tahoe');for(const k of['ArrowLeft','ArrowRight','ArrowUp','Space'])await p.keyboard.up(k);await p.keyboard.press('2');let contributed=false;const end=Date.now()+180000;let powerAt=0,lastShot=-1,bloomShot=false;
   while(Date.now()<end){const s=await p.evaluate(()=>{const t=__TAHOE_TEST__,s=__TAHOE_DEBUG__.state;return {x:s.player.x,y:s.player.y,on:s.player.on,paused:s.paused,done:s.bossDefeated,boss:s.bossStarted,hp:s.boss.hp,phase:s.boss.phase,health:s.health,bloom:s.bloomActive,bloomPercent:s.encounters.bloom.contamination,targets:t.activeTargets().filter(t=>t.targetKind!=='infection').map(t=>({x:t.x,hp:t.hp,kind:t.targetKind}))}});if(s.done){await shot('victory');break;}if(s.paused&&await p.locator('#dialogueNext').isVisible())await p.locator('#dialogueNext').click();
    if(s.bloom&&s.bloomPercent>35&&!bloomShot){bloomShot=true;await shot('toxic-bloom');}
-   const selection=await p.evaluate(()=>({cookie:QuestSurvival.state?.contributions[2],active:QuestSurvival.state?.active}));if(survival&&!contributed){if(selection.active!==(selection.cookie?1:2))await p.keyboard.press(selection.cookie?'2':'3');if(selection.cookie)contributed=true;}let target=s.targets.sort((a,b)=>a.x-b.x)[0],goal=s.boss?8380:target?target.x-190:8500;const key=Math.abs(s.x-goal)<14?'':s.x<goal?'ArrowRight':'ArrowLeft';for(const k of ['ArrowRight','ArrowLeft'])if(k===key)await p.keyboard.down(k);else await p.keyboard.up(k);
+   const target=s.targets.sort((a,b)=>a.x-b.x)[0],goal=s.boss?8380:target?target.x-190:8500;
+   if(survival){
+    const crew=await p.evaluate(()=>QuestSurvival.state);
+    contributed||=crew.contributions[2];
+    const preferred=contributed?1:2;
+    const hp=crew.characters.map(member=>member.hp);
+    const melee=s.targets.some(enemy=>enemy.kind==='beetle'&&Math.abs(enemy.x-s.x)<145);
+    const preferredIsSafe=hp[preferred]>1||hp[preferred]===1&&!melee&&!s.boss;
+    const hero=preferredIsSafe?preferred:hp.indexOf(Math.max(...hp));
+    if(crew.active!==hero)await p.keyboard.press(String(hero+1));
+   }
+   const key=Math.abs(s.x-goal)<14?'':s.x<goal?'ArrowRight':'ArrowLeft';
+   for(const k of ['ArrowRight','ArrowLeft'])if(k===key)await p.keyboard.down(k);else await p.keyboard.up(k);
    if(Date.now()>powerAt){if(target&&Math.abs(s.x-goal)<40){await p.keyboard.down('ArrowRight');await p.waitForTimeout(25);await p.keyboard.up('ArrowRight')}await p.keyboard.press('Space');powerAt=Date.now()+160;}
    if(s.boss&&lastShot!==s.phase){lastShot=s.phase;events.push({phase:s.phase,x:s.x,health:s.health});await shot('queen-phase-'+s.phase)}await p.waitForTimeout(65);
   }

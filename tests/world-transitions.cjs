@@ -45,7 +45,7 @@ async function transition(page,edge){
  assert.equal(await page.locator('#beginTahoe:visible,#beginAdventure:visible,#continueAdventure:visible,#startSurvival:visible').count(),0);
 }
 
-module.exports=async function(browser,base){
+module.exports=async function(browser,base,{offline=true}={}){
  const out=path.resolve('test-results/owner-transitions',browser.browserType().name());
  fs.mkdirSync(out,{recursive:true});
  for(const survival of [false,true])for(const edge of edges){
@@ -72,7 +72,7 @@ module.exports=async function(browser,base){
     assert.equal(await p.evaluate(key=>sessionStorage.getItem(key),travelKey),null);
     await p.evaluate(()=>__restoreStorage());
    }
-   if(!survival&&edge.source==='tahoe'){
+   if(offline&&!survival&&edge.source==='tahoe'){
     // The installed worker supplies the destination and its assets without a network.
     await p.waitForFunction(()=>navigator.serviceWorker.controller!==null,null,{timeout:20000});
     await c.setOffline(true);
@@ -142,5 +142,5 @@ module.exports=async function(browser,base){
   await p.getByRole('button',{name:'Open standalone world'}).click();
   await p.locator('#beginTahoe').waitFor();
  }finally{await inFlight.close()}
- console.log('PASS one-action world travel in Legacy and Survival, offline arrival, reload/rotation, standalone access and blocked unsafe saves');
+ console.log('PASS one-action world travel in Legacy and Survival, '+(offline?'offline arrival, ':'')+'reload/rotation, standalone access and blocked unsafe saves');
 };
