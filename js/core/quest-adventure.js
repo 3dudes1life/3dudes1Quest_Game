@@ -31,7 +31,9 @@
   function save(){
    if(pipelineReplay)return QuestRuntime.writeSave(world.saveKey+'-pipeline-replay',{campaign:pipelineReplay.snapshot,encounters:s.encounters});
    const data={version:1,encounters:s.encounters,dude:s.dude,health:s.health,score:s.score,checkpoint:s.checkpoint,relays:s.relays.map(r=>r.hp),shards:s.shards.map(r=>r.got),caches:s.caches.map(r=>r.got),enemies:s.enemies.map(e=>!e.alive),bossDefeated:s.bossDefeated,completed:s.completed};
-   return QuestRuntime.writeSave(world.saveKey,data);
+   const saved=QuestRuntime.writeSave(world.saveKey,data);
+   if(saved)QuestJourney.arrivalSaved();
+   return saved;
   }
   function load(){
    const data=QuestRuntime.readSave(world.saveKey,d=>d&&d.version===1&&Number.isFinite(d.checkpoint)&&d.checkpoint>=0&&d.checkpoint<world.length&&Number.isFinite(d.score));
@@ -84,8 +86,13 @@
    s.relays.forEach(r=>{r.hp=2;r.inv=0});s.shards.forEach(r=>r.got=false);s.caches.forEach(r=>r.got=false);s.enemies=makeEnemies();s.shots=[];s.cookies=[];s.fields=[];s.hostile=[];Object.assign(boss,{hp:12,inv:0,timer:100,windup:0,attack:0,phase:1,shield:0});
    Object.assign(player,{x:160,y:world.floor-72,vx:0,vy:0,inv:0});motion={};dialogueCheckpoint=0;gateWarned=false;$('dialogue').classList.add('hidden');$('endingCard').classList.add('hidden');
   }
-  function start(fresh){if(!ready)return;if(fresh){QuestRuntime.clearSave(world.saveKey);reset()}else{reset();load()}
-   s.started=true;s.paused=false;$('openingCard').classList.add('hidden');$('pauseMenu').classList.add('hidden');setDude(s.dude,{restoring:true});if(s.completed){s.paused=true;$('endingCard').classList.remove('hidden')}QuestSurvival.enter();clock.reset();clock.start();input.focusCanvas();hud();message('Restore the relays · ↑/W jump · Space/POWER attack');QuestAudio.sync();
+  function start(fresh,arrivalDude=null){if(!ready)return;if(fresh){QuestRuntime.clearSave(world.saveKey);reset()}else{reset();load()}
+   if(arrivalDude!==null&&!QuestSurvival.enabled())s.dude=arrivalDude;
+   s.started=true;s.paused=false;$('openingCard').classList.add('hidden');$('pauseMenu').classList.add('hidden');setDude(s.dude,{restoring:true});if(s.completed){s.paused=true;showVictory()}QuestSurvival.enter();clock.reset();clock.start();input.focusCanvas();hud();if(arrivalDude===null)message('Restore the relays · ↑/W jump · Space/POWER attack');QuestAudio.sync();
+  }
+  function showVictory(){
+   $('alaskaVictoryScore').textContent=`Score: ${s.score.toLocaleString()}`;
+   $('endingCard').classList.remove('hidden');
   }
   function pause(value){if(!s.started||s.completed)return;s.paused=value;input.releaseAll();$('pauseMenu').classList.toggle('hidden',!value);if(value)save();else{clock.reset();input.focusCanvas()}QuestAudio.sync()}
   function burst(x,y,color){for(let i=0;i<12;i++)s.particles.push({x,y,vx:Math.cos(i*Math.PI/6)*3,vy:Math.sin(i*Math.PI/6)*3,life:25,color});QuestRuntime.capEffects(s.particles,100)}
@@ -157,7 +164,7 @@
    for(const q of s.hostile){q.x+=q.vx;q.y+=q.vy;q.life--;if(overlaps(player,q)){hurt(q.x);q.life=0}if(s.shots.some(p=>overlaps(p,q))){q.life=0;QuestAudio.effect('ice')}}s.hostile=s.hostile.filter(q=>q.life>0&&q.x>player.x-1500&&q.y<720);
    for(const p of s.particles){p.x+=p.vx;p.y+=p.vy;p.life--}s.particles=s.particles.filter(p=>p.life>0);
    s.camera=QuestRuntime.followCamera(s.camera,player,1280,world.length);
-   if(s.bossDefeated&&player.x>7350){s.completed=true;s.paused=true;input.releaseAll();save();QuestJourney.complete(world.id);$('endingCard').classList.remove('hidden');QuestAudio.effect('portal');QuestAudio.sync()}
+   if(s.bossDefeated&&player.x>7350){s.completed=true;s.paused=true;input.releaseAll();save();QuestJourney.complete(world.id);showVictory();QuestAudio.effect('portal');QuestAudio.sync()}
    if(s.tick%6===0)hud();
   }
   function label(text,x,y,size=18,color='#fff'){ctx.font=`bold ${size}px monospace`;ctx.textAlign='center';ctx.lineWidth=4;ctx.strokeStyle='#132a45';ctx.strokeText(text,x,y);ctx.fillStyle=color;ctx.fillText(text,x,y)}
@@ -219,7 +226,8 @@
   for(const type of ['blur','pagehide'])addEventListener(type,()=>{if(s.started&&!s.paused&&!s.completed)pause(true)});document.addEventListener('visibilitychange',()=>{if(document.hidden&&s.started&&!s.completed)pause(true)});
   window.__QUEST_SESSION__={isActive:()=>s.started&&!s.completed,save,pause:()=>pause(true),suspendViewport(){const paused=s.paused;s.paused=true;input.releaseAll();save();QuestAudio.sync();return()=>{s.paused=paused;clock.reset();QuestAudio.sync()}}};
   QuestAudio.bind(()=>({track:!s.started?'title':s.bossDefeated?'victory':s.bossStarted||s.encounters.pipeline.stage>0&&!s.encounters.pipeline.complete?world.bossMusic:world.music,paused:s.paused}));
-  Promise.all([QuestCore.preloadCastImages(imgs),QuestMasterArt.ready]).then(([report])=>{ready=report.ready&&QuestCore.verifyCastRenderer(imgs).ready;$('beginAdventure').disabled=!ready;$('continueAdventure').disabled=!ready||!QuestRuntime.readSave(world.saveKey);if(!ready)message('Characters could not load. Reload when online.');draw(0)}).catch(error=>{ready=false;$('beginAdventure').disabled=true;$('continueAdventure').disabled=true;message('Artwork could not load. Reconnect and reload.');console.error(error.message)});
+  const castPreparation=Promise.all([QuestCore.preloadCastImages(imgs),QuestMasterArt.ready]).then(([report])=>{ready=report.ready&&QuestCore.verifyCastRenderer(imgs).ready;$('beginAdventure').disabled=!ready;$('continueAdventure').disabled=!ready||!QuestRuntime.readSave(world.saveKey);if(!ready)message('Characters could not load. Reload when online.');draw(0)}).catch(error=>{ready=false;$('beginAdventure').disabled=true;$('continueAdventure').disabled=true;message('Artwork could not load. Reconnect and reload.');console.error(error.message)});
+  QuestJourney.arrive(world.id,{panel:$('openingCard'),ready:castPreparation.then(()=>ready),start:dude=>start(false,dude),save,pause:notice=>{pause(true);$('adventureSaveStatus').textContent=notice}});
   const api={state:s,player,boss,valves,movingIce,pipelineUpdate,startPipelineReplay,returnPipelineReplay,input,clock,save,load,update,draw,start,hit,hurt,fire,setDude,world,renderer};
   window.__ADVENTURE_DEBUG__={state:s,player,version:window.QuestRelease.version};if(new URLSearchParams(location.search).has('qa'))window.__ADVENTURE_TEST__=api;
   QuestSurvival.attach({world:world.id,state:()=>s,snapshot:()=>({version:1,encounters:s.encounters,dude:s.dude,health:s.health,score:s.score,checkpoint:s.checkpoint,relays:s.relays.map(r=>r.hp),shards:s.shards.map(r=>r.got),caches:s.caches.map(r=>r.got),enemies:s.enemies.map(e=>!e.alive),bossDefeated:s.bossDefeated,completed:s.completed}),now:()=>clock.time,playing:()=>s.started&&!s.paused&&!s.completed,replaying:()=>Boolean(pipelineReplay),blocked:()=>false,

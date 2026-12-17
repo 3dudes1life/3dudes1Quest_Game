@@ -85,6 +85,13 @@ module.exports = async function directSelection(browser, base) {
       await page.locator(start).click();
       await page.waitForFunction(()=>QuestInterface.status().menu===null);
       await page.waitForFunction(()=>[...document.querySelectorAll('#characterRoster img')].every(img=>img.complete&&img.naturalWidth));
+      assert.deepEqual(await page.locator('#characterRoster .rosterName').allTextContents(),['Will','Daniel','Caleb']);
+      assert.deepEqual(await page.locator('#characterRoster kbd').allTextContents(),['1','2','3']);
+      for(const badge of await page.locator('#characterRoster kbd').all())assert.equal(await badge.isVisible(),!mobile);
+      assert.equal(await portrait(0).getAttribute('aria-pressed'),'true');
+      assert.equal(await portrait(1).getAttribute('aria-pressed'),'false');
+      const border = i=>portrait(i).evaluate(button=>getComputedStyle(button).borderTopColor);
+      assert.notEqual(await border(0),await border(1),'the selected portrait has a distinct border');
       if(mobile){
         const canvas=page.locator('#gameCanvas,#tahoeCanvas,#adventureCanvas');
         assert.equal(await canvas.evaluate(node=>getComputedStyle(node).touchAction),'none');
@@ -125,6 +132,8 @@ module.exports = async function directSelection(browser, base) {
       await pick(1);
       const after = await page.evaluate(observe);
       assert.equal(after.dude,1,world+' Daniel');
+      assert.equal(await portrait(1).getAttribute('aria-pressed'),'true');
+      assert.equal(await portrait(2).getAttribute('aria-pressed'),'false');
       for(const field of ['held','body','health','immunity','cooldown','team'])assert.deepEqual(after[field],before[field],world+' preserves '+field);
       assert.equal(after.switchCueRequests,before.switchCueRequests+2,world+' requests one existing cue per switch');
       if(audio.hasSignal)assert.equal(after.sounds,before.sounds+2,world+' schedules both cues when Web Audio has a signal');

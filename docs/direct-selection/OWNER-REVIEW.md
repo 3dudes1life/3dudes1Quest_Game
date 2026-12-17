@@ -24,3 +24,13 @@ The jump and movement algorithms retain the existing fixed step, nine-tick jump 
 - Repeat on physical iPhone Safari and Android Chrome. Check browser bars, rotation, thumb reach and audio after interruptions. Record the device and browser version. Physical-device checks are unverified unless observed on a device.
 
 The before/after layouts, measurements, campaign results and CI links are in the draft PR handoff. Its local preview uses an isolated browser origin.
+
+
+## Campaign continuation
+
+- From the SoCal victory summary, choose **Continue to Lake Tahoe** once. From the Tahoe summit victory summary, choose **Continue to Alaska** once. The destination introduction runs briefly and then gameplay starts. Skip works as soon as the destination is ready.
+- Select Caleb before a Continue. Verify Caleb is ready at the destination. Survival carries its existing roster, individual hearts, charge, contributions, and achievements. The source score stays in its world save and the destination uses its own checkpoint and score.
+- Reload during the arrival card, or rotate to portrait and back. Gameplay waits for the destination to be ready and for focus and landscape to return. Try both transitions after the service worker has cached the worlds.
+- The regular Tahoe and Alaska opening screens still serve direct visits from the hub. Alaska shows its ending and score. The route has no playable destination beyond Alaska in this review.
+
+The reviewed baseline asks for three confirmations into Tahoe. Enter the Portal, Enter Lake Tahoe, and Start Tahoe. Walking into the Tahoe summit portal previously opened the Alaska title screen for one more confirmation. Both new victories now have one labeled Continue, followed by an automatic arrival.

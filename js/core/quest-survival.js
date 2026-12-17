@@ -92,8 +92,8 @@
    button.setAttribute('aria-pressed',String(active===i));
    button.setAttribute('aria-disabled',String(out));
    button.setAttribute('aria-label',names[i]+(members?' · '+(out?'OUT':hp+' of 4 hearts'):'')+(contributed?' · contributed':''));
-   button.dataset.shortLabel=members?(out?'OUT':hp+'/4'+(contributed?' ✓':'')):names[i];
-   button.querySelector('span').textContent=members?names[i]+' '+(out?'OUT':'♥'.repeat(hp))+(contributed?' ✓':''):names[i];
+   button.dataset.shortLabel=members?(out?'OUT':hp+'/4'+(contributed?' ✓':'')):'';
+   button.querySelector('.rosterHealth').textContent=button.dataset.shortLabel;
   });
  }
  function enter(){hasEntered=true;if(!enabled())return;record.currentWorld=adapter.world;if(record.status==='ended')adapter?.freeze();else commit();render()}
@@ -179,7 +179,7 @@
    button.className='survivor';
    button.dataset.survivor=String(i);
    button.setAttribute('aria-keyshortcuts',String(i+1));
-   button.innerHTML='<img data-cast-portrait="'+name.toLowerCase()+'" alt=""><span></span>';
+   button.innerHTML='<kbd aria-hidden="true">'+(i+1)+'</kbd><img data-cast-portrait="'+name.toLowerCase()+'" alt=""><span class="rosterName">'+name+'</span><span class="rosterHealth"></span>';
    roster.append(button);
    window.QuestRuntime.bindPressButton(button,{active:()=>adapter.canSelect(),press:()=>adapter.selectCharacter(i)});
   });
@@ -231,5 +231,5 @@
   if(enabled()){storageBlocked=true;conflict=true;adapter?.release();adapter?.freeze();announce('ANOTHER TAB SAVED THIS RUN · reload this tab to continue safely.')}
  });
  if(testing&&!record)begin();
- window.QuestSurvival=Object.freeze({BALANCE,enabled,live,storage,bindState,attach,placeRoster,refreshRoster,enter,select,damage,recover,objective,hit,complete,activate,begin,leave,commit,refresh:render,valid,get state(){return record?copy(record):null},get testing(){return testing},get storageBlocked(){return storageBlocked}});
+ window.QuestSurvival=Object.freeze({BALANCE,enabled,live,ownsSave:()=>!storageBlocked&&revision(read())===seenRevision,storage,bindState,attach,placeRoster,refreshRoster,enter,select,damage,recover,objective,hit,complete,activate,begin,leave,commit,refresh:render,valid,get state(){return record?copy(record):null},get testing(){return testing},get storageBlocked(){return storageBlocked}});
 })();

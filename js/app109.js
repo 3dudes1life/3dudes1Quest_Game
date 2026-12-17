@@ -2536,6 +2536,7 @@ function clearAllQuestSaves(){
 }
 
 function persistQuest(reason='auto'){
+  if(QuestJourney.departing())return true;
   if(!game)return false;
   if(!game.running&&!game.state?.bossDefeated)return false;
   try{
@@ -2618,7 +2619,7 @@ qs('journalBtn').onclick=()=>{if(game.inputMode==='PAUSED')game.resumeGameplay()
 qs('journalClose').onclick=()=>game.resumeGameplay();
 QuestRuntime.bindPressButton(qs('switchBtn'),{active:()=>game.input.isPlaying(),press:()=>game.switchDude()});
 qs('restartBtn').onclick=()=>{clearAllQuestSaves();refresh();begin(null,selectedStartingDude)};
-qs('portalBtn').onclick=()=>ui.show('portal');
+QuestJourney.connect('socal',qs('portalBtn'),{save:()=>persistQuest('travel'),selected:()=>game.state.dude,status:qs('travelStatus')});
 qs('titleBtn').onclick=()=>ui.show('title');
 qs('saveBtn').onclick=()=>{qs('saveToast').textContent=persistQuest('manual')?'Quest saved ✓':'Could not save — storage unavailable';qs('saveToast').classList.add('show');setTimeout(()=>qs('saveToast').classList.remove('show'),1200);refresh()};
 qs('cutsceneNext').onclick=()=>{qs('cutscene').classList.add('hidden');game.resumeGameplay()};
