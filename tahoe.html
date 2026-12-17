@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#071b28">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -45,8 +45,9 @@
     <a id="returnBtn" href="index.html" aria-label="Return to title">⌂</a>
     <section id="openingCard" class="storyCard">
       <small>ADVENTURE 2 · <span data-release-version>v4.0.0</span></small><p class="questBrandLine">3Dudes1Life: The Quest</p><h1>Lake Tahoe</h1><h2>Save Our Secret Place</h2>
-      <p>Destroy the beetle nests, survive Tahoe’s changing weather, and defeat the three-phase Pine Beetle Queen with Will, Daniel, Caleb, Rigsby, and Zoey.</p>
+      <p data-standalone-copy>Destroy the beetle nests, survive Tahoe’s changing weather, and defeat the three-phase Pine Beetle Queen with Will, Daniel, Caleb, Rigsby, and Zoey.</p>
       <p class="firstQuestTip">Head right. Jump with ↑ / W; use Space or POWER to defeat enemies. Touching enemies hurts. Release jump early for a shorter hop. Pause for sound and control settings.</p>
+      <p data-arrival-copy>For sixteen years, Tahoe has been our home away from home. Now the forest is sick. The Pine Beetle is eating its way up the mountain—and the trees cannot fight back alone.</p>
       <button id="beginTahoe">Start Tahoe</button>
       <p class="firstQuestTip">Existing saves continue from the last checkpoint. Restart is available in the pause menu.</p>
     </section>
@@ -68,7 +69,7 @@
     <section id="trailheadCard" class="trailheadCard hidden" aria-live="polite">
       <small>ADVENTURE 2 COMPLETE</small><h2>Tahoe Is Breathing Again</h2>
       <p>The forest is recovering and the path north is open.</p>
-      <button id="continueToPortal">Enter the Alaska Portal</button><button id="replayTahoe">Replay Tahoe</button><a href="index.html">Return to Title</a>
+      <p id="tahoeVictoryScore"></p><button id="continueToPortal">Continue to Alaska</button><p id="travelStatus" role="status"></p><button id="replayTahoe">Replay Tahoe</button><a href="index.html">Return to Title</a>
     </section>
     <section id="finaleBanner" class="finaleBanner hidden" aria-live="polite"><small>FOREST RESTORED</small><strong>The portal to Alaska is open.</strong><span>Walk into the portal at the summit.</span></section>
     <section id="pauseMenu" class="pauseMenu hidden"><small>ADVENTURE PAUSED</small><h2>Lake Tahoe</h2><button id="resumeTahoe">Resume</button><button id="saveTahoe">Save checkpoint</button><p id="tahoeSaveStatus" role="status"></p><button id="restartTahoe">Restart Tahoe</button><a href="index.html">Return to Title</a></section>
@@ -76,7 +77,7 @@
     <div id="touchControls" aria-label="Game controls">
       <div class="touchGroup"><button data-action="left" aria-label="Move left"><span>◀</span></button><button data-action="right" aria-label="Move right"><span>▶</span></button></div>
       <div class="touchGroup right">
-        <button id="switchBtn" class="mini" aria-label="Switch character"><span class="controlIcon">↻</span><span class="controlLabel">SWITCH</span></button>
+        <button id="switchBtn" class="mini" aria-label="Cycle character" title="Cycle character"><span class="controlIcon">↻</span><span class="controlLabel">SWITCH</span></button>
         <button id="powerBtn" data-action="power" class="power" aria-label="Use your character power"><span id="powerIcon" class="controlIcon">♫</span><span id="powerButtonLabel" class="controlLabel">POWER</span></button>
         <button data-action="jump" class="jump" aria-label="Jump"><span class="controlIcon">↑</span><span class="controlLabel">JUMP</span></button>
       </div>

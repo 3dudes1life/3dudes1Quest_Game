@@ -24,7 +24,7 @@
  }
  function renderTeam(){
   if(!team)return;
-  document.querySelectorAll('#survivalHud .survivor').forEach((el,i)=>{
+  document.querySelectorAll('#characterRoster .survivor').forEach((el,i)=>{
    let badge=el.querySelector('.queenContribution');if(!badge){badge=document.createElement('small');badge.className='queenContribution';el.append(badge)}
    const text=!team.characters[i].hp?'OUT':team.contributions[i]?'HIT ✓':team.characters.every(c=>c.hp>0)?'NEED HIT':'NO HIT';if(badge.textContent!==text)badge.textContent=text;
    el.dataset.queenHit=String(team.contributions[i]);

@@ -73,7 +73,7 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.evaluate(()=>{const t=__TAHOE_TEST__,s=__TAHOE_DEBUG__.state;t.clock.stop();s.beetles.forEach(b=>b.alive=false);s.defeated=s.beetles.length;t.nests.forEach(n=>t.damageNest(n,10));s.encounters.bloom.complete=true;s.player.x=8500;s.player.y=100;t.update(QuestRuntime.STEP);if(!s.bossStarted)return false;for(let i=0;i<18;i++){s.boss.inv=0;t.hitBoss(1)}return s.bossDefeated&&s.portal&&s.forestRestored}),true);
    await page.reload();await page.waitForFunction(()=>!document.getElementById('beginTahoe').disabled);await page.locator('#beginTahoe').click();assert.equal(await page.evaluate(()=>__TAHOE_DEBUG__.state.portal),true);
    await page.screenshot({path:path.join(require('node:os').tmpdir(),`quest-tahoe-${mobile?'mobile':'desktop'}.png`)});
-   await page.evaluate(()=>{__TAHOE_TEST__.clock.stop();const s=__TAHOE_DEBUG__.state;s.player.x=9700;__TAHOE_TEST__.update(QuestRuntime.STEP)});await page.waitForURL('**/alaska.html');assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('3dudes1quest_journey')).tahoe),true);
+   await page.evaluate(()=>{__TAHOE_TEST__.clock.stop();const s=__TAHOE_DEBUG__.state;s.player.x=9700;__TAHOE_TEST__.update(QuestRuntime.STEP)});await page.locator('#continueToPortal').click();await page.waitForURL(url=>url.pathname==='/alaska.html');assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('3dudes1quest_journey')).tahoe),true);
    assert.deepEqual(errors,[]);await context.close();console.log(`PASS ${mobile?'mobile':'desktop'} movement, input, pause, saves, death, boss and portal scenarios`);
   }
   await require('./mobile-layout.cjs')(browser,base);
@@ -99,11 +99,14 @@ const server=http.createServer((req,res)=>{
   await require('./input-queue-polish.cjs')(browser,base);await require('./brand-bloom.cjs')(browser,base);
   await require('./phase2-presentation.cjs')(browser,base);
   await require('./phase2-layout.cjs')(browser,base);
+  await require('./direct-selection.cjs')(browser,base);
   await require('./visual-evolution.cjs')(browser,base);
   await require('./refresh45.cjs')(browser,base);
   await require('./short-boss45.cjs')(browser,base);
   await require('./queen-showcase.cjs')(browser,base);
+  await require('./world-transitions.cjs')(browser,base);
   await require('./continuous-campaign.cjs')(browser,base);
+  await require('./continuous-campaign.cjs')(browser,base,{survival:false});
   await require('./origin-story.cjs')(browser,base);
   await require('./story2-composition.cjs')(browser,base);
   const context=await browser.newContext();const page=await context.newPage();await page.goto(base+'/index.html');

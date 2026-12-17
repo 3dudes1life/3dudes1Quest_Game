@@ -22,7 +22,10 @@
     add('Portal completion method',typeof game?.checkPortal==='function');
     add('Save method',typeof game?.save==='function');
     add('Load method',typeof game?.applySave==='function');
-    add('Five touch controls',document.querySelectorAll('#touchControls button').length===5,String(document.querySelectorAll('#touchControls button').length));
+    const touchControls=document.querySelectorAll('#touchControls [data-action], #touchControls #switchBtn');
+    add('Five movement, action and cycle controls',touchControls.length===5,String(touchControls.length));
+    const portraits=[...document.querySelectorAll('#characterRoster button[data-survivor]')];
+    add('Three direct character controls',portraits.map(button=>button.dataset.survivor).join(',')==='0,1,2',String(portraits.length));
 
     try{
       const snapshot=game?.save?.();

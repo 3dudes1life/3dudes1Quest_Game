@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no,interactive-widget=resizes-content">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
   <meta name="theme-color" content="#15102f">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -146,7 +146,7 @@
         <p><b>Jump:</b> W or ↑</p>
         <p><b>Power:</b> Space, X, F, or the mobile Power button</p>
         <p><b>Daniel:</b> Fires homing hearts that trap enemies inside a positivity field, then explode them.</p>
-        <p><b>Switch dudes:</b> 1, 2, 3 or the Switch button</p>
+        <p><b>Switch dudes:</b> Tap a dude to switch. On keyboard, press 1 for Will, 2 for Daniel or 3 for Caleb. Switch cycles through available dudes.</p>
         <p><b>Goal:</b> Collect 6 Gay Cards, activate 3 Prism Beacons, then beat the boss in Los Angeles.</p>
         <button id="backBtn" class="primary">Back</button>
       </div>
@@ -284,7 +284,7 @@
           <button data-action="right" aria-label="Move right"><span aria-hidden="true">▶</span></button>
         </div>
         <div class="touchGroup right">
-          <button id="switchBtn" class="mini" aria-label="Switch character"><span class="controlIcon" aria-hidden="true">↻</span><span class="controlLabel">SWITCH</span></button>
+          <button id="switchBtn" class="mini" aria-label="Cycle character" title="Cycle character"><span class="controlIcon" aria-hidden="true">↻</span><span class="controlLabel">SWITCH</span></button>
           <button id="powerBtn" data-action="power" class="power" aria-label="Use power"><span id="powerIcon" class="controlIcon" aria-hidden="true">♫</span><span id="powerLabel" class="controlLabel">POWER</span></button>
           <button data-action="jump" class="jump" aria-label="Jump"><span class="controlIcon" aria-hidden="true">↑</span><span class="controlLabel">JUMP</span></button>
         </div>
@@ -298,7 +298,8 @@
         <div id="victoryRank" class="victoryRank">S</div><p id="completeStats"></p>
         <div class="stamp">PASSPORT STAMP<br><b>SOUTHERN CALIFORNIA</b></div>
         <p>The Rainbow Prism has opened a portal to the next adventure.</p>
-        <button id="portalBtn" class="primary">Enter the Portal</button>
+        <button id="portalBtn" class="primary">Continue to Lake Tahoe</button>
+        <p id="travelStatus" role="status"></p>
         <button id="courtReplayCompleteBtn" class="secondary">Replay Court of Supremes · keep progress</button>
         <button id="restartBtn" class="secondary">Replay SoCal</button>
       </div>

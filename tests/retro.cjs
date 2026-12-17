@@ -46,7 +46,7 @@ module.exports=async function retroChecks(browser,base){
    await page.reload();await page.waitForFunction(()=>!document.querySelector('#startBtn').disabled);await page.locator('#continueBtn').click();assert.equal(await page.evaluate(()=>__questGame.state.cards),1);
    // Enter the completed SoCal portal through the actual completion screen and link.
    await page.evaluate(()=>{const g=__questGame;g.clock.stop();g.state.bossDefeated=true;g.state.zoeyUnlocked=true;g.portal.open=true;g.finale.active=false;g.player.x=g.portal.x;g.player.y=g.portal.y;g.state.paused=true;g.checkPortal();if(g.finished)throw Error('Portal advanced while paused');g.state.paused=false;g.checkPortal()});
-   await page.locator('#portalBtn').click();await page.locator('#enterTahoeBtn').click();await page.waitForURL('**/tahoe.html');
+   await page.locator('#portalBtn').click();await page.waitForURL(url=>url.pathname==='/tahoe.html');await page.locator('#openingCard').waitFor({state:'hidden'});
    assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('3dudes1quest_journey')).socal),true);
   }else{
    assert.deepEqual(await page.evaluate(()=>{const t=__TAHOE_TEST__,s=__TAHOE_DEBUG__.state;t.reset(true);t.clock.stop();s.bossStarted=true;s.player.x=8400;s.inv=10000;s.boss.attackTimer=0;t.update(QuestRuntime.STEP);const warning=s.boss.windup>0&&s.boss.vx===0;for(let i=0;i<10;i++)t.update(QuestRuntime.STEP);const stillWaiting=s.boss.vx===0;for(let i=0;i<15;i++)t.update(QuestRuntime.STEP);return [warning,stillWaiting,Math.abs(s.boss.vx)===5.5]}),[true,true,true]);

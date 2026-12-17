@@ -140,11 +140,14 @@ return 430-Math.min(55,(x-8100)*.045)+Math.sin(x/130)*7
 function overlap(a,b){return a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y}
 function objective(a,b){ui.objectiveTitle.textContent=a;ui.objectiveText.textContent=b}
 function inputLabel(t){if(!ui.input)return;ui.input.querySelector("b").textContent=t;ui.input.classList.add("active");clearTimeout(inputLabel.t);inputLabel.t=setTimeout(()=>{ui.input.classList.remove("active");ui.input.querySelector("b").textContent="READY"},600)}
-function setDude(n,restoring=false){
+function setDude(n,restoring=false,cycle=false){
 const previous=state.dude;
-if(!restoring&&!QuestSurvival.select(n,n===state.dude+1))return;
-if(!restoring&&state.started&&n!==previous)QuestAudio.effect('switch');
-state.dude=Number.isFinite(n)?((Math.floor(n)%3)+3)%3:0;const d=dudes[state.dude];ui.dude.textContent=d.name;QuestCast.setPortrait(ui.portrait,d.key);
+if(!restoring&&!QuestSurvival.select(n,cycle))return;
+if(!QuestSurvival.enabled())state.dude=Number.isFinite(n)?((Math.floor(n)%3)+3)%3:0;
+if(!restoring&&state.dude===previous)return;
+if(!restoring&&state.started)QuestAudio.effect('switch');
+QuestSurvival.refreshRoster();
+const d=dudes[state.dude];ui.dude.textContent=d.name;QuestCast.setPortrait(ui.portrait,d.key);
 const icon=$("powerIcon"),label=$("powerButtonLabel");if(icon)icon.textContent=d.powerIcon;if(label)label.textContent="POWER";
 if(ui.power)ui.power.setAttribute("aria-label",`Use ${d.power}`);ui.powerFill.style.width="100%";ui.powerLabel.textContent=d.power.toUpperCase();
 inputLabel(`${d.name.toUpperCase()} READY • ${d.power.toUpperCase()}`)
@@ -152,17 +155,12 @@ inputLabel(`${d.name.toUpperCase()} READY • ${d.power.toUpperCase()}`)
 function addParticles(x,y,count,kind="rainbow",power=1){for(let i=0;i<count;i++)state.particles.push({x,y,vx:(Math.random()-.5)*7*power,vy:(Math.random()-.8)*7*power,life:28+Math.random()*38,size:2+Math.random()*5,kind,rot:Math.random()*6.28})}
 function floater(text,x,y,kind="score"){state.floaters.push({text,x,y,life:70,kind})}
 function setShake(n){state.shake=Math.max(state.shake,n)}
-function snapshot(){return {schema:3,encounters:state.encounters,savedAt:new Date().toISOString(),checkpoint:state.checkpoint,beetles:state.beetles,mem:state.mem,crystals:state.crystals.map(c=>c.got),dude:state.dude,score:state.score,nests:nests.map(n=>({alive:n.alive,hp:n.hp,spawned:n.spawned})),boss:state.boss,bossDefeated:state.bossDefeated,forestRestored:state.forestRestored,forest:state.forest.map(t=>t.status==='yellow'?'yellow':'green')}}
+function snapshot(){return {schema:3,encounters:state.encounters,savedAt:new Date().toISOString(),checkpoint:state.checkpoint,beetles:state.beetles,mem:state.mem,crystals:state.crystals.map(c=>c.got),dude:state.dude,score:state.score,nests:nests.map(n=>({alive:n.alive,hp:n.hp,spawned:n.spawned})),boss:state.boss,bossDefeated:state.bossDefeated,portalReached:state.complete,forestRestored:state.forestRestored,forest:state.forest.map(t=>t.status==='yellow'?'yellow':'green')}}
 function save(){
 if(!state.started)return true;
 if(bloomReplay)return QuestRuntime.writeSave(SAVE+'-bloom-replay',{campaign:bloomReplay.snapshot,encounters:state.encounters});
-const ok=QuestRuntime.writeSave(SAVE,{
- schema:3,encounters:state.encounters,savedAt:new Date().toISOString(),checkpoint:state.checkpoint,
- beetles:state.beetles,mem:state.mem,crystals:state.crystals.map(c=>c.got),dude:state.dude,score:state.score,
- nests:nests.map(n=>({alive:n.alive,hp:n.hp,spawned:n.spawned})),boss:state.boss,
- bossDefeated:state.bossDefeated,forestRestored:state.forestRestored,forest:state.forest.map(t=>t.status==='yellow'?'yellow':'green')
-});
-if(!ok)inputLabel("SAVE UNAVAILABLE — KEEP THIS TAB OPEN");
+const ok=QuestRuntime.writeSave(SAVE,snapshot());
+if(!ok)inputLabel("SAVE UNAVAILABLE — KEEP THIS TAB OPEN");else QuestJourney.arrivalSaved();
 return ok;
 }
 function load(){
@@ -197,14 +195,14 @@ state.bossDefeated=Boolean(d.bossDefeated);state.boss.alive=!state.bossDefeated;
 if(state.bossDefeated)state.boss.hp=0;
 else state.boss.hp=Math.max(1,state.boss.hp);
 state.forest=newForest();state.forest.forEach((t,i)=>t.status=!state.bossDefeated&&d.forest?.[i]==='yellow'?'yellow':'green');state.forestBoost=state.forest.filter(t=>t.status==='yellow').length*.1;
-state.forestRestored=state.portal=state.bossDefeated;state.forestWaveStart=null;
+state.forestRestored=state.portal=state.bossDefeated;state.complete=!bloomReplay&&Boolean(d.portalReached)&&state.bossDefeated;state.forestWaveStart=null;
 setDude(QuestSurvival.enabled()?QuestSurvival.state.active:Math.floor(number(d.dude,0,0,2)),true);
 state.player.x=state.checkpoint;state.player.y=ground(state.player.x)-state.player.h;
 state.player.on=state.player.onGround=true;state.player.vx=state.player.vy=0;
 state.camera=Math.max(0,Math.min(WORLD-W,state.player.x-W*.36));syncHud();
 }
 function syncHud(){if(!state.bloomActive){ui.bossWrap.querySelector('small').textContent='PINE BEETLE QUEEN';delete ui.bossWrap.dataset.bloomStage;}syncBloomPresentation();document.getElementById('bloomReplayBtn')?.toggleAttribute('hidden',Boolean(bloomReplay));document.getElementById('bloomReturnBtn')?.toggleAttribute('hidden',!bloomReplay);ui.health.textContent=`${state.health}/${state.maxHealth}`;ui.beetles.textContent=state.defeated;ui.memories.textContent=state.mem.filter(Boolean).length;ui.score.textContent=state.score.toLocaleString();ui.combo.textContent=state.combo>1?`${state.combo}x COMBO`:"";ui.combo.classList.toggle("show",state.combo>1);if(ui.nests)ui.nests.textContent=state.nestsDestroyed;if(ui.bossWrap&&!state.bloomActive){ui.bossWrap.classList.toggle("hidden",!state.bossStarted||state.bossDefeated);ui.bossFill.style.width=`${Math.max(0,state.boss.hp/state.boss.maxHp*100)}%`;ui.bossPhase.textContent=`PHASE ${state.boss.phase}`;}if(ui.weather)ui.weather.textContent=state.weather.toUpperCase()}
-function reset(clear=false){
+function reset(clear=false,arrivalDude=null){
 if(!castReady){objective("Loading the locked Adventure 1 cast","Will, Daniel, Caleb, and Rigsby must finish loading before Tahoe begins.");return;}
 release();motion={};clock.reset();QuestMasterArt.clearDeaths();state.encounters=QuestEncounters.read('tahoe');state.bloomActive=false;state.bloomTimer=0;state.bloomMinions=[];state.bloomCores=bloomCores();
 if(clear)QuestRuntime.clearSave(SAVE);
@@ -214,7 +212,7 @@ state.forest=newForest();state.forestTimer=1800;state.forestBoost=0;state.scatte
 nests.forEach(n=>{n.alive=true;n.hp=n.maxHp;n.spawned=0;n.timer=700});
 Object.assign(state.boss,{targetKind:"boss",x:9000,y:260,hp:18,maxHp:18,phase:1,alive:true,flash:0,inv:0,vx:-1.4,vy:0,attackTimer:1200,spawnTimer:1900,windup:0,chargeDir:0});
 state.beetles=[makeBeetle(1180),makeBeetle(1480,"charger"),makeBeetle(1780,"flyer"),makeBeetle(2180),makeBeetle(2670,"armored"),makeBeetle(3020,"charger"),makeBeetle(3420,"flyer"),makeBeetle(3820),makeBeetle(4250,"charger"),makeBeetle(4680,"armored"),makeBeetle(5120,"flyer"),makeBeetle(5560),makeBeetle(6120,"armored"),makeBeetle(6580,"charger"),makeBeetle(7110,"flyer"),makeBeetle(7620),makeBeetle(8240,"charger"),makeBeetle(8660,"armored")];state.totalBeetles=18;
-setDude(QuestSurvival.enabled()?QuestSurvival.state.active:0,true);if(!clear)load();ui.opening.classList.add("hidden");ui.pause.classList.add("hidden");ui.trailhead.classList.add("hidden");ui.finale.classList.add("hidden");ui.dialogue.classList.add("hidden");ui.cinematic.classList.add("hidden");ui.mission.classList.remove("hidden");setTimeout(()=>ui.mission.classList.add("hidden"),2400);ui.tip.classList.remove("hidden");setTimeout(()=>ui.tip.classList.add("hidden"),6000);objective(state.bossDefeated?"Enter the Alaska portal":"Save the Tahoe forest",state.bossDefeated?"The Queen is defeated. Return to the summit portal.":"Destroy the four nests and clear the trail to the Queen.");syncHud();canvas.focus({preventScroll:true});QuestSurvival.enter()
+setDude(QuestSurvival.enabled()?QuestSurvival.state.active:0,true);if(!clear)load();if(arrivalDude!==null)setDude(arrivalDude,true);ui.opening.classList.add("hidden");ui.pause.classList.add("hidden");ui.trailhead.classList.add("hidden");ui.finale.classList.add("hidden");ui.dialogue.classList.add("hidden");ui.cinematic.classList.add("hidden");if(arrivalDude===null&&!state.complete){ui.mission.classList.remove("hidden");setTimeout(()=>ui.mission.classList.add("hidden"),2400);ui.tip.classList.remove("hidden");setTimeout(()=>ui.tip.classList.add("hidden"),6000);}objective(state.bossDefeated?"Enter the Alaska portal":"Save the Tahoe forest",state.bossDefeated?"The Queen is defeated. Return to the summit portal.":"Destroy the four nests and clear the trail to the Queen.");syncHud();canvas.focus({preventScroll:true});QuestSurvival.enter();if(state.complete)showVictory()
 }
 function firePower(){
 if(!state.started||state.paused||state.complete)return;
@@ -262,6 +260,11 @@ function updateCookieBombs(dt){const step=dt/QuestRuntime.STEP;for(const bomb of
 function explodeCookie(x,y){for(const target of activeTargets())if(target.targetKind==="beetle")target.stun=0;setShake(15);addParticles(x,y,82,"cookie",1.25);for(const target of activeTargets()){const center=targetCenter(target),radius=target.targetKind==="boss"?280:220;if(Math.hypot(center.x-x,center.y-y)<radius)damageTarget(target,2,"cookie")}inputLabel("COOKIE EXPLOSION!")}
 function updateWeather(dt){state.weatherTimer+=dt;const x=state.player.x;if(state.forestRestored)state.weather="rainbow";else if(state.bossStarted)state.weather=state.boss.phase===3?"storm":"rain";else if(x>7600)state.weather="storm";else if(x>5200)state.weather="rain";else if(x>2600)state.weather="clouds";else state.weather="sun";if(ui.weather)ui.weather.textContent=state.weather.toUpperCase()}
 function rigsbySense(dt){state.barkCooldown=Math.max(0,state.barkCooldown-dt);if(state.barkCooldown>0)return;const p=state.player;const secret=state.crystals.find(c=>!c.got&&Math.abs(c.x-p.x)<260);const nest=nests.find(n=>n.alive&&Math.abs(n.x-p.x)<300);if(secret||nest){floater(secret?"RIGSBY: BARK! SECRET NEARBY":"RIGSBY: GRRR... NEST NEARBY",state.rigsby.x,state.rigsby.y-25,"warning");state.barkCooldown=4200}}
+function showVictory(){
+  release();
+  $("tahoeVictoryScore").textContent=`Score: ${state.score.toLocaleString()} · Memories: ${state.mem.filter(Boolean).length}/6`;
+  ui.trailhead.classList.remove("hidden");
+}
 function finish(){if(state.finale)return;state.finale=true;state.portal=true;ui.finale.classList.remove("hidden");objective("Enter the Alaska Portal","Walk into the glowing portal at the summit.");setTimeout(()=>ui.finale.classList.add("hidden"),3200)}
 function updateBeetle(b,dt){if(!b.alive)return;b.flash=Math.max(0,b.flash-dt);b.stun=Math.max(0,b.stun-dt);if(b.stun>0)return;const p=state.player,dist=p.x-b.x;b.alert=Math.abs(dist)<330?Math.min(1,b.alert+dt*.004):Math.max(0,b.alert-dt*.0015);if(b.type==="flyer"){b.x+=b.v*(1+b.alert*.5);if(b.x<b.min||b.x>b.max)b.v*=-1;b.y=ground(b.x)-125+Math.sin(state.time*.006+b.phase)*42}else{const chase=b.alert>0.55?Math.sign(dist):Math.sign(b.v);let speed=Math.abs(b.v);if(b.type==="charger"&&b.alert>.72){b.chargeWindup=(b.chargeWindup||0)+dt;if(b.chargeWindup===dt)QuestAudio.effect("warning");speed=b.chargeWindup<250?0:4.4}else b.chargeWindup=0;b.x+=chase*speed;if(b.x<b.min||b.x>b.max){b.x=Math.max(b.min,Math.min(b.max,b.x));b.v*=-1}b.y=ground(b.x)-b.h}}
 function update(dt){
@@ -281,7 +284,12 @@ for(const crystal of state.crystals){if(!crystal.got&&Math.abs((p.x+p.w/2)-cryst
 for(const drop of state.drops){drop.vy+=.22;drop.x+=drop.vx;drop.y+=drop.vy;const dropGround=ground(drop.x)-18;if(drop.y>dropGround){drop.y=dropGround;drop.vy*=-.35;if(drop.type==='larva'){if(state.beetles.filter(b=>b.alive).length<24){state.beetles=[...state.beetles.slice(0,18),...state.beetles.slice(18).filter(e=>e.alive)];const larva=makeBeetle(drop.x,'larva',Math.max(8420,drop.x-180),Math.min(9360,drop.x+180));state.beetles.push(larva);state.totalBeetles++}drop.life=0}}drop.life-=dt;if(overlap(p,{x:drop.x-15,y:drop.y-15,w:30,h:30})){if((drop.type==="hazard"||drop.type==="larva")){hurt(drop.x);drop.life=0}else{if(drop.type==="heart"){if(QuestSurvival.enabled()){if(QuestSurvival.recover("trail-heart:"+Math.floor(drop.x/1000)))QuestSurvival.commit()}else state.health=Math.min(state.maxHealth,state.health+1);}else state.score+=250;floater(drop.type==="heart"?"+1 HEART":"RAINBOW ENERGY +250",drop.x,drop.y-20,"combo");drop.life=0;syncHud()}}}state.drops=state.drops.filter(drop=>drop.life>0);
 if(p.x>3400&&state.checkpoint<3300)reachCheckpoint(3360,"Eagle Creek");if(p.x>6900&&state.checkpoint<6800)reachCheckpoint(6820,"Granite Overlook");
 for(let index=0;index<zoneMilestones.length;index++){const zone=zoneMilestones[index];if(p.x>=zone.x&&state.lastZone<index){state.lastZone=index;objective(zone.t,zone.m);floater(zone.t.toUpperCase(),p.x,p.y-55,"combo")}}
-if(p.x>9480&&!state.portal){if(state.bossDefeated)finish();else{p.x=9400;objective("The Alaska portal is sealed","Defeat the Pine Beetle Queen.")}}if(state.portal&&p.x>9680){state.complete=true;QuestAudio.effect('portal');QuestJourney.complete('tahoe');if(!save()){state.complete=false;setPaused(true);return}document.body.classList.add("portalExit");setTimeout(()=>location.href=QuestSurvival.testing?"alaska.html?tester=1":"alaska.html",700)}
+if(p.x>9480&&!state.portal){if(state.bossDefeated)finish();else{p.x=9400;objective("The Alaska portal is sealed","Defeat the Pine Beetle Queen.")}}if(state.portal&&p.x>9680){
+  state.complete=true;
+  showVictory();
+  QuestAudio.effect('portal');
+  if(!save()||!QuestJourney.complete('tahoe'))$('travelStatus').textContent='Progress could not be saved. Continue will retry saving before travel.';
+}
 state.trail.push({x:p.x,y:p.y});if(state.trail.length>70)state.trail.shift();const rigsbyTarget=state.trail[Math.max(0,state.trail.length-20)]||{x:p.x-100,y:p.y},zoeyTarget=state.trail[Math.max(0,state.trail.length-42)]||{x:p.x-175,y:p.y};state.rigsby.x+=(rigsbyTarget.x-state.rigsby.x)*.12;state.rigsby.y+=(ground(state.rigsby.x)-state.rigsby.h-state.rigsby.y)*.22;state.rigsby.frame+=Math.abs(state.rigsby.x-rigsbyTarget.x)*.03;state.zoey.x+=(zoeyTarget.x-state.zoey.x)*.09;state.zoey.y+=(ground(state.zoey.x)-state.zoey.h-state.zoey.y)*.2;
 state.camera=QuestRuntime.followCamera(state.camera,p,W,WORLD);state.shake=Math.max(0,state.shake-dt*.028);state.flash=Math.max(0,state.flash-dt*.0025);ui.trail.style.width=Math.min(100,p.x/(WORLD-250)*100)+"%";ui.altitude.textContent=p.x<1050?"Emerald Shore":p.x<2600?"Whispering Pines":p.x<4050?"Eagle Creek":p.x<5300?"Fallen Timber":p.x<6850?"Crystal Cave":p.x<8200?"Granite Crown":"Infested Summit";
 for(const e of state.scatter){e.x+=e.vx;e.y+=e.vy;e.life--}state.scatter=state.scatter.filter(e=>e.life>0);
@@ -339,15 +347,16 @@ else if(!report.ready){ui.begin.disabled=false;ui.begin.textContent="Retry loadi
 else{ui.begin.disabled=false;ui.begin.textContent="Retry loading characters";objective("Adventure 1 cast renderer failed",`Failed live render checks: ${rendererReport.failed.map(item=>`${item.dude} ${item.animation}`).join(", ")}.`);console.error("Locked cast renderer self-test failed",rendererReport);}
 }).catch(error=>{castReady=false;ui.begin.disabled=true;ui.begin.textContent="Artwork unavailable";objective("Adventure artwork could not load","Reconnect and reload to finish downloading the artwork.");console.error(error.message)});
 }
-prepareCast();
+const castPreparation=prepareCast();
 const bloomReplayButton=document.createElement('button');bloomReplayButton.id='bloomReplayBtn';bloomReplayButton.textContent='Replay Toxic Bloom';bloomReplayButton.onclick=startBloomReplay;ui.pause.appendChild(bloomReplayButton);
 const bloomReturnButton=document.createElement('button');bloomReturnButton.id='bloomReturnBtn';bloomReturnButton.textContent='Return to saved adventure';bloomReturnButton.onclick=()=>returnBloomReplay(state.encounters.bloom.complete);ui.pause.appendChild(bloomReturnButton);
 ui.begin.addEventListener("click",()=>{if(castReady)reset(false);else{Object.assign(imgs,QuestCore.loadCastImages());prepareCast()}});
-QuestRuntime.bindPressButton(ui.switch,{active:()=>input.isPlaying(),press:()=>setDude(state.dude+1)});
+QuestRuntime.bindPressButton(ui.switch,{active:()=>input.isPlaying(),press:()=>setDude(state.dude+1,false,true)});
 QuestRuntime.bindPressButton(ui.pauseBtn,{active:()=>input.isPlaying(),press:()=>setPaused(true)});
 ui.resume.addEventListener("click",()=>setPaused(false));
 ui.restart.addEventListener("click",()=>reset(true));ui.replay.addEventListener("click",()=>reset(true));
-ui.continuePortal.addEventListener("click",()=>{if(!state.bossDefeated)return;state.portal=true;state.player.x=9480;state.player.y=ground(9480)-state.player.h;ui.trailhead.classList.add("hidden")});
+QuestJourney.connect('tahoe',ui.continuePortal,{save:()=>state.complete&&save(),selected:()=>state.dude,status:$('travelStatus')});
+QuestJourney.arrive('tahoe',{panel:ui.opening,ready:castPreparation.then(()=>castReady),start:dude=>reset(false,dude),save,pause:message=>{setPaused(true);$('tahoeSaveStatus').textContent=message}});
 const clock=QuestRuntime.createLoop({active:()=>state.started&&!state.paused&&!state.complete,
  update,draw,onError:error=>{setPaused(true);window.__TAHOE_LAST_ERROR__={message:String(error),stack:error.stack};console.error(error);objective("Adventure paused","Reload to recover your last checkpoint.")}});
 clock.start();
@@ -360,7 +369,7 @@ $('saveTahoe').onclick=()=>{const ok=save();$('tahoeSaveStatus').textContent=ok?
 window.__TAHOE_DEBUG__=Object.freeze({get state(){return state},get cast(){return dudes},firePower,setDude});
 if(new URLSearchParams(location.search).has('qa'))window.__TAHOE_TEST__={update,draw,save,load,reset,hurt,hitBoss,damageNest,defeat,nests,clock,activeTargets,damageTarget,updateForest,saveTree,hitBloom,updateBloom,bloomSignal,syncBloomPresentation,startBloomReplay,returnBloomReplay,ground,sceneryTrees,infestationAt,visualTreeStyle};
 window.__TAHOE_RELEASE__={version:RELEASE,name:"Visual Clarity & Alaska",coreVersion:window.QuestCore.VERSION,castLocked:window.QuestCore.validateCast(dudes),features:["exact Adventure 1 sprite asset preload","no fake character fallback","Adventure 1 animation timing","one locked cast across every adventure","Adventure 1 movement stats","Adventure 1 sprite sheets","Adventure 1 controls","Space fires power","DJ Soundwave parity","Heartfield Burst parity","Cookie Toss parity","Rigsby parity","Zoey parity","shoot-only combat","Pine Beetle Queen quality pass"]};
-QuestSurvival.attach({world:'tahoe',state:()=>state,snapshot,now:()=>state.time,playing:()=>state.started&&!state.paused&&!state.complete,replaying:()=>Boolean(bloomReplay),blocked:()=>false,
+QuestSurvival.attach({world:'tahoe',state:()=>state,snapshot,now:()=>state.time,selectCharacter:setDude,canSelect:()=>input.isPlaying(),playing:()=>state.started&&!state.paused&&!state.complete,replaying:()=>Boolean(bloomReplay),blocked:()=>false,
  release:()=>{release();state.powerHeld=false;state.player.anim='idle';state.player.animUntil=0;},protect:()=>{state.inv=1100;state.player.anim='hurt';state.player.animUntil=state.time+430;},
  respawn:()=>{state.player.x=state.checkpoint;state.player.y=ground(state.checkpoint)-state.player.h;state.player.vx=state.player.vy=0;state.player.on=state.player.onGround=true;motion={};state.heroShots=[];state.cookieBombs=[];state.positiveFields=[];state.drops=[];},freeze:()=>setPaused(true),
  emit:(d,y)=>{const p=QuestCore.makePowerProjectile(d,{...state.player,y:state.player.y+y});if(p.kind==='cookieBomb')state.cookieBombs.push(p.entity);else state.heroShots.push(p.entity);},
