@@ -50,8 +50,20 @@
   const scale=Math.max(width/cw,height/ch)*1.04,sw=width/scale,sh=height/scale,travel=Math.max(0,Math.min(1,camera/9000));
   ctx.save();ctx.imageSmoothingEnabled=false;ctx.drawImage(im,x+(cw-sw)*travel,y+(ch-sh)*.35,sw,sh,0,0,width,height);ctx.restore();stats.backgrounds++;stats.lastPanel=panel;return true;
  }
+ // Split only decorative foliage. The approved pixels, actor rendering and collisions
+ // remain owned by the original atlas and runtime.
+ function canopy(ctx,index,x,foot,height,time,variant=0){
+  const im=images.props;if(!im||!loaded)return false;
+  const width=height*.8,top=Math.round(foot-height*312/320),left=Math.round(x-width/2);
+  const sway=reducedMotion.matches?0:Math.round(Math.sin(time/900+variant)*2);
+  ctx.save();ctx.imageSmoothingEnabled=false;
+  if(variant%2){ctx.translate(Math.round(x)*2,0);ctx.scale(-1,1)}
+  ctx.drawImage(im,index*256,192,256,128,left,top+height*.6,width,height*.4);
+  ctx.drawImage(im,index*256,0,256,192,left+sway,top,width,height*.6);
+  ctx.restore();return true;
+ }
  function prop(ctx,index,x,foot,height=230){const im=images.props;if(!im||!loaded)return false;ctx.save();ctx.imageSmoothingEnabled=false;ctx.drawImage(im,index*256,0,256,320,Math.round(x-height*.4),Math.round(foot-height*312/320),height*.8,height);ctx.restore();return true;}
  function defeat(id,x,foot,time,size){deaths.push({id,x,foot,time,size});if(deaths.length>32)deaths.shift();}
  function drawDefeats(ctx,time,camera=0){for(let i=deaths.length-1;i>=0;i--){const d=deaths[i],age=time-d.time;if(age<0||age>1000){deaths.splice(i,1);continue;}ctx.save();ctx.globalAlpha*=Math.min(1,(1000-age)/350);draw(ctx,d.id,d.x-camera,d.foot-Math.floor(age/150),time,d.size,{pose:age<120?'hurt':'defeat',grounded:false});ctx.restore();}}
- window.QuestMasterArt=Object.freeze({world,ready,draw,background,prop,defeat,warning,drawDefeats,clearDeaths:()=>deaths.length=0,status:()=>({loaded,actors:[...actors],contours:contours.size,contourBytes,contourBuilds,...stats,poses:{...stats.poses},failed:[...stats.failed]}),scope:'measured idle/walk and distinct action poses; final visual approval required'});
+ window.QuestMasterArt=Object.freeze({world,ready,draw,background,prop,canopy,defeat,warning,drawDefeats,clearDeaths:()=>deaths.length=0,status:()=>({loaded,actors:[...actors],contours:contours.size,contourBytes,contourBuilds,...stats,poses:{...stats.poses},failed:[...stats.failed]}),scope:'measured idle/walk and distinct action poses; final visual approval required'});
 })();

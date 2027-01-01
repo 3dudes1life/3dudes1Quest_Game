@@ -1374,6 +1374,7 @@ class Adventure{
     for(const z of ZONES)if(z.end>=this.camera-200&&z.start<=this.camera+W+200)this.drawZone(z,t);
     if(this.player.x>=5000&&this.player.x<5600){this.ctx.fillStyle='#27233e';this.ctx.fillRect(5060,340,235,35);this.ctx.fillStyle='#ffe5ae';this.ctx.font='bold 20px monospace';this.ctx.fillText('WEST HOLLYWOOD',5070,365)}
     this.drawGround();
+    QuestMaterials.atmosphere(this.ctx,'socal',this.camera,t,this.state.beacons>0||this.encounters.queenComplete);
     for(const p of this.platforms){if(p.x+p.w<this.camera-160||p.x>this.camera+W+160)continue;QuestMaterials.slab(this.ctx,p.x,p.y,p.w,p.h,p.x>=6600?'roof':QuestMaterials.districtKind(p.x));}
   }
   drawGround(){
@@ -1698,7 +1699,7 @@ class Adventure{
     for(const px of [x-35,x+w+35]){c.fillStyle='#172235';c.fillRect(px,y+118,5,130);['#ee496c','#ffad54','#ffe887','#65d49a','#68bce6','#b279dd'].forEach((co,i)=>{c.fillStyle=co;c.fillRect(px+5,y+122+i*7,58,7)});}
   }
   rainbowCrosswalk(x){const colors=['#ff4b4b','#ff9f43','#ffe66d','#49d17d','#45a3ff','#a55cff'];colors.forEach((co,i)=>{this.ctx.fillStyle=co;this.ctx.fillRect(x+i*45,FLOOR-18,38,18)})}
-  palm(x,y){if(QuestMasterArt.prop(this.ctx,Math.floor(x/100)%2?4:5,x,y+100,270))return;const c=this.ctx;c.strokeStyle='#70513f';c.lineWidth=13;c.beginPath();c.moveTo(x,y+100);c.quadraticCurveTo(x-10,y+20,x,y-70);c.stroke();c.fillStyle='#20734f';for(let i=0;i<7;i++){c.save();c.translate(x,y-70);c.rotate(i*Math.PI/3.5);c.beginPath();c.ellipse(0,-48,12,58,0,0,Math.PI*2);c.fill();c.restore()}}
+  palm(x,y){if(QuestMasterArt.canopy(this.ctx,Math.floor(x/100)%2?4:5,x,y+100,250+Math.floor(x/100)%3*12,this.clock.time,Math.floor(x/100)))return;const c=this.ctx;c.strokeStyle='#70513f';c.lineWidth=13;c.beginPath();c.moveTo(x,y+100);c.quadraticCurveTo(x-10,y+20,x,y-70);c.stroke();c.fillStyle='#20734f';for(let i=0;i<7;i++){c.save();c.translate(x,y-70);c.rotate(i*Math.PI/3.5);c.beginPath();c.ellipse(0,-48,12,58,0,0,Math.PI*2);c.fill();c.restore()}}
   drawCollectibles(t){for(const c of this.cards){if(c.taken)continue;const y=c.y+Math.round(Math.sin(t*.004+c.x)*2)*4;this.ctx.save();this.ctx.shadowColor='#ffe66d';this.ctx.shadowBlur=0;this.ctx.fillStyle='#171128';this.ctx.beginPath();this.ctx.roundRect(c.x,y,c.w,c.h,7);this.ctx.fill();['#ff4b4b','#ff9f43','#ffe66d','#49d17d','#45a3ff','#a55cff'].forEach((co,i)=>{this.ctx.fillStyle=co;this.ctx.fillRect(c.x+7,y+8+i*5,c.w-14,5)});this.ctx.restore()}for(const b of this.beacons){const pulse=.8+.18*Math.sin(t*.006+b.x);this.ctx.save();this.ctx.translate(b.x+27,b.y+46);this.ctx.shadowColor=b.on?'#3ce7d2':'#7d708a';this.ctx.shadowBlur=0;this.ctx.fillStyle=b.on?'#3ce7d2':'#665a78';this.ctx.beginPath();this.ctx.moveTo(0,-45);this.ctx.lineTo(25,0);this.ctx.lineTo(0,45);this.ctx.lineTo(-25,0);this.ctx.closePath();this.ctx.fill();if(b.on){this.ctx.globalAlpha=.25;this.ctx.scale(1.5*pulse,1.5*pulse);this.ctx.fill()}this.ctx.restore()}}
   drawEnemies(t){
     const c=this.ctx;QuestMasterArt.drawDefeats(c,t);
