@@ -2,6 +2,10 @@ importScripts('./js/core/quest-release.js');
 const VERSION=self.QuestRelease.version;
 const CACHE=`3dudes1quest-${VERSION}-${self.QuestRelease.cacheRevision}`;
 const CORE=[
+  "./js/core/quest-tahoe-art-data.js",
+  "./js/core/quest-tahoe-art.js",
+  "./assets/world2-r3/atlas.webp",
+  "./assets/world2-r3/atlas-damaged.webp",
   "./js/core/quest-socal-art-data.js",
   "./js/core/quest-socal-art.js",
   "./assets/world1-r3/atlas.webp",
