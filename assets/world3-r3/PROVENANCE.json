@@ -26,9 +26,9 @@
         "width": 325,
         "height": 157
       },
-      "backgroundPixelsRemoved": 13377,
-      "pngSha256": "2468fea4e3b2d1f3fce5ebb779c33218e2a4f88867b7487c4bf7d6f6804dd54e",
-      "nativeBytes": 39104,
+      "backgroundPixelsRemoved": 14642,
+      "pngSha256": "9f83b7f85a9dab372e72966899d1f0cf3253bb5067197ff89bcfb732ed93ce2f",
+      "nativeBytes": 37781,
       "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
     },
     {
@@ -1361,9 +1361,9 @@
         "width": 106,
         "height": 120
       },
-      "backgroundPixelsRemoved": 4708,
-      "pngSha256": "276302ed3704b3a950769776bd6ba1959da235e0c32b63e6e9236598c988a313",
-      "nativeBytes": 10571,
+      "backgroundPixelsRemoved": 5659,
+      "pngSha256": "7eda96f754d950a8c8b3062700600b1b705e181bac0429ff8d99aaa149088c55",
+      "nativeBytes": 9424,
       "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
     },
     {
@@ -2614,5 +2614,5 @@
       "sha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01"
     }
   ],
-  "auroraPreparation": "Complete authored sky-curtain sample with feathered edges and screen compositing; no destructive colour key or cycling unrelated panels."
+  "auroraPreparation": "Complete painted curtain with feathered edges and screen compositing, no destructive colour key."
 }

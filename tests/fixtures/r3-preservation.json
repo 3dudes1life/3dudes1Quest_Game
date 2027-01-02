@@ -1967,5 +1967,6 @@
       "name": "status",
       "sha256": "68344d391da174c1fc49d28be09a5a1f46835a1a3118c8e8ecb84c4ae8780127"
     }
-  ]
+  ],
+  "alaskaInitializationSha256": "d5f627c0bcffe13e006acbe0a99ce7b88be3d17d0578d4bc82b78d40e92d0245"
 }
