@@ -90,6 +90,7 @@ const server=http.createServer((req,res)=>{
   await require('./encounter-saves.cjs')(browser,base);
   await require('./master-art.cjs')(browser,base);
   await require('./survival.cjs')(browser,base);
+  await require('./survival-persistence.cjs')(browser,base);
   await require('./survival-bosses.cjs')(browser,base);
   await require('./survival-interrupts.cjs')(browser,base);
   await require('./gameplay-polish.cjs')(browser,base);
