@@ -90,6 +90,7 @@ const server=http.createServer((req,res)=>{
   await require('./encounter-saves.cjs')(browser,base);
   await require('./master-art.cjs')(browser,base);
   await require('./survival.cjs')(browser,base);
+  await require('./survival-persistence.cjs')(browser,base);
   await require('./survival-bosses.cjs')(browser,base);
   await require('./survival-interrupts.cjs')(browser,base);
   await require('./gameplay-polish.cjs')(browser,base);
@@ -101,6 +102,10 @@ const server=http.createServer((req,res)=>{
   await require('./phase2-layout.cjs')(browser,base);
   await require('./direct-selection.cjs')(browser,base);
   await require('./visual-evolution.cjs')(browser,base);
+  await require('./visual1997.cjs')(browser,base);
+  await require('./world1-art.cjs')(browser,base);
+  await require('./world2-art.cjs')(browser,base);
+  await require('./world3-art.cjs')(browser,base);
   await require('./refresh45.cjs')(browser,base);
   await require('./short-boss45.cjs')(browser,base);
   await require('./queen-showcase.cjs')(browser,base);

@@ -1,0 +1,2556 @@
+{
+  "sourceMasters": [
+    {
+      "source": "/Users/williamzakrajshek/Development-Recovery/3Dudes1Quest-v41a-3826bf9-20270101/revision3/owner-art-inbox/27a3397c-ff27-48dc-a788-ab5bbf29c548.png",
+      "preserved": "/Users/williamzakrajshek/Development-Recovery/3Dudes1Quest-v41a-3826bf9-20270101/revision3/tahoe-integration/masters/tahoe-lakeside.png",
+      "id": "tahoe-lakeside",
+      "bytes": 3673948,
+      "sha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68"
+    },
+    {
+      "source": "/Users/williamzakrajshek/Development-Recovery/3Dudes1Quest-v41a-3826bf9-20270101/revision3/owner-art-inbox/b784d0c8-618e-4d6b-9e19-e562b3b27e57.png",
+      "preserved": "/Users/williamzakrajshek/Development-Recovery/3Dudes1Quest-v41a-3826bf9-20270101/revision3/tahoe-integration/masters/tahoe-forest.png",
+      "id": "tahoe-forest",
+      "bytes": 3471213,
+      "sha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3"
+    }
+  ],
+  "masters": 2,
+  "assets": [
+    {
+      "id": "shore-lodge",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        5,
+        86,
+        360,
+        187
+      ],
+      "w": 200,
+      "h": 144,
+      "role": "decorative",
+      "alpha": 245,
+      "polygon": [
+        [
+          0,
+          100
+        ],
+        [
+          72,
+          80
+        ],
+        [
+          72,
+          36
+        ],
+        [
+          109,
+          36
+        ],
+        [
+          109,
+          61
+        ],
+        [
+          174,
+          14
+        ],
+        [
+          225,
+          44
+        ],
+        [
+          354,
+          85
+        ],
+        [
+          360,
+          187
+        ],
+        [
+          0,
+          187
+        ]
+      ],
+      "pivot": [
+        100,
+        140
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 12,
+        "top": 15,
+        "width": 344,
+        "height": 169
+      },
+      "backgroundPixelsRemoved": 25993,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "fa34b3ba826e0de5ec3c8aca37a07fad0b0a248a5d30e86989da14ccddf40ce0",
+      "nativeBytes": 43545,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "supply-store",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        375,
+        75,
+        302,
+        200
+      ],
+      "w": 176,
+      "h": 152,
+      "role": "decorative",
+      "alpha": 245,
+      "polygon": [
+        [
+          0,
+          91
+        ],
+        [
+          55,
+          65
+        ],
+        [
+          55,
+          12
+        ],
+        [
+          91,
+          12
+        ],
+        [
+          91,
+          48
+        ],
+        [
+          160,
+          3
+        ],
+        [
+          297,
+          88
+        ],
+        [
+          291,
+          200
+        ],
+        [
+          0,
+          200
+        ]
+      ],
+      "pivot": [
+        88,
+        148
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 4,
+        "width": 297,
+        "height": 192
+      },
+      "backgroundPixelsRemoved": 18144,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "1953bf7993bc13885be7bafafa6a71f1b211601bbdb15564cbe567ff6dfb0f0e",
+      "nativeBytes": 45593,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "lake-cafe",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        681,
+        75,
+        277,
+        201
+      ],
+      "w": 176,
+      "h": 152,
+      "role": "decorative",
+      "alpha": 245,
+      "polygon": [
+        [
+          0,
+          82
+        ],
+        [
+          128,
+          3
+        ],
+        [
+          156,
+          19
+        ],
+        [
+          192,
+          19
+        ],
+        [
+          192,
+          44
+        ],
+        [
+          274,
+          90
+        ],
+        [
+          270,
+          201
+        ],
+        [
+          0,
+          201
+        ]
+      ],
+      "pivot": [
+        88,
+        148
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 4,
+        "width": 274,
+        "height": 192
+      },
+      "backgroundPixelsRemoved": 17732,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "f2298afea1815fcaf61764d7249cc0e882bc1fbe89704fd0ade0ea77829c4fe6",
+      "nativeBytes": 47822,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "ranger-station",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        957,
+        102,
+        283,
+        172
+      ],
+      "w": 184,
+      "h": 136,
+      "role": "decorative",
+      "alpha": 245,
+      "polygon": [
+        [
+          0,
+          73
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          128,
+          3
+        ],
+        [
+          280,
+          71
+        ],
+        [
+          280,
+          172
+        ],
+        [
+          0,
+          172
+        ]
+      ],
+      "pivot": [
+        92,
+        132
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 280,
+        "height": 165
+      },
+      "backgroundPixelsRemoved": 15113,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "2c4c706ec19653a647c174ccad3a73cb6d8a339ea672f9178cac5b7789e01fdc",
+      "nativeBytes": 44668,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "gazebo",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        484,
+        278,
+        229,
+        141
+      ],
+      "w": 136,
+      "h": 96,
+      "role": "decorative",
+      "alpha": 235,
+      "openPavilion": true,
+      "pivot": [
+        68,
+        92
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 3,
+        "top": 1,
+        "width": 215,
+        "height": 135
+      },
+      "backgroundPixelsRemoved": 13777,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "bf0bcb5f4d90051517940807144c67b84699a28d50b4f419871660cbd1b0672f",
+      "nativeBytes": 23097,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "canoe-shelter",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        957,
+        278,
+        239,
+        145
+      ],
+      "w": 152,
+      "h": 104,
+      "role": "decorative",
+      "pivot": [
+        76,
+        100
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 10,
+        "width": 239,
+        "height": 135
+      },
+      "backgroundPixelsRemoved": 4819,
+      "lowConfidenceRedFringeRemoved": 23,
+      "pngSha256": "47ce3dc97b8eebb2e34c650441f76466ac56b3e90a4fb04879a84224d94a0359",
+      "nativeBytes": 35707,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "lookout",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        0,
+        276,
+        184,
+        143
+      ],
+      "w": 104,
+      "h": 120,
+      "role": "decorative",
+      "alpha": 245,
+      "pivot": [
+        52,
+        116
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 49,
+        "top": 7,
+        "width": 107,
+        "height": 130
+      },
+      "backgroundPixelsRemoved": 18696,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "c97eefe8dfefb0ad4918bddc8faaa52d5c3ec45dd3f50f4a813cbadba7417639",
+      "nativeBytes": 19478,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "dock",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        718,
+        293,
+        238,
+        125
+      ],
+      "w": 144,
+      "h": 80,
+      "role": "decorative",
+      "alpha": 245,
+      "pivot": [
+        72,
+        76
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 11,
+        "top": 30,
+        "width": 213,
+        "height": 91
+      },
+      "backgroundPixelsRemoved": 19446,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "daed3425246ad20690602b7de98ad2697fee28f63d91337ea731bf7cac65dca3",
+      "nativeBytes": 14552,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "pine-a",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        6,
+        581,
+        112,
+        225
+      ],
+      "w": 80,
+      "h": 168,
+      "role": "decorative",
+      "largest": true,
+      "erase": [
+        [
+          100,
+          0,
+          12,
+          225
+        ]
+      ],
+      "pivot": [
+        40,
+        164
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 5,
+        "top": 0,
+        "width": 95,
+        "height": 221
+      },
+      "backgroundPixelsRemoved": 15316,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "56775200d36be8ab7d9dc5bc3def895299bf83aed17716653dde4a60799f3794",
+      "nativeBytes": 18385,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "pine-b",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        119,
+        607,
+        68,
+        199
+      ],
+      "w": 56,
+      "h": 152,
+      "role": "decorative",
+      "largest": true,
+      "erase": [
+        [
+          57,
+          0,
+          11,
+          199
+        ]
+      ],
+      "pivot": [
+        28,
+        148
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 57,
+        "height": 194
+      },
+      "backgroundPixelsRemoved": 8107,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "8228cfa4dfaed3b71cd2eef8e1a296357d4b3288edb4de6576d0ca72f2a50ee5",
+      "nativeBytes": 10626,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "pine-c",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        178,
+        610,
+        65,
+        195
+      ],
+      "w": 64,
+      "h": 152,
+      "role": "decorative",
+      "largest": true,
+      "erase": [
+        [
+          0,
+          0,
+          6,
+          195
+        ]
+      ],
+      "pivot": [
+        32,
+        148
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 6,
+        "top": 0,
+        "width": 59,
+        "height": 192
+      },
+      "backgroundPixelsRemoved": 8078,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "0959033da224f91aff5539834f442697533ce0b70ef0a3770ea91989852950fe",
+      "nativeBytes": 9858,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "pine-small",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        995,
+        626,
+        56,
+        69
+      ],
+      "w": 40,
+      "h": 64,
+      "role": "decorative",
+      "pivot": [
+        20,
+        60
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 44,
+        "height": 64
+      },
+      "backgroundPixelsRemoved": 2393,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "1c30f32b39dceb4b6e0ac64e5adfa796602241d2ee51aef21c26308e9af0b412",
+      "nativeBytes": 3031,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "pine-alpine",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        486,
+        585,
+        120,
+        189
+      ],
+      "w": 80,
+      "h": 144,
+      "role": "decorative",
+      "largest": true,
+      "pivot": [
+        40,
+        140
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 120,
+        "height": 189
+      },
+      "backgroundPixelsRemoved": 17210,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "25f77de936b56238086804f46679b04f1bb95035b58a1b65c16ebe1c5e0e9cf9",
+      "nativeBytes": 7437,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "bush",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        741,
+        606,
+        97,
+        55
+      ],
+      "w": 64,
+      "h": 40,
+      "role": "decorative",
+      "pivot": [
+        32,
+        36
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 10,
+        "top": 2,
+        "width": 87,
+        "height": 49
+      },
+      "backgroundPixelsRemoved": 2060,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "6964e3be11feb86abcf4d30da89f9265236d863813be9b13b5083cfd0fe6c932",
+      "nativeBytes": 4720,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "fern",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        828,
+        609,
+        82,
+        53
+      ],
+      "w": 56,
+      "h": 40,
+      "role": "decorative",
+      "pivot": [
+        28,
+        36
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 6,
+        "width": 82,
+        "height": 47
+      },
+      "backgroundPixelsRemoved": 3017,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "bbe591341fb41f44e80e0a0754331be9282a233479f6c8073a9e3fa695cc49ae",
+      "nativeBytes": 1821,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "stump",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        769,
+        665,
+        64,
+        67
+      ],
+      "w": 40,
+      "h": 48,
+      "role": "decorative",
+      "pivot": [
+        20,
+        44
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 4,
+        "width": 63,
+        "height": 53
+      },
+      "backgroundPixelsRemoved": 2069,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "925ddec1371277b565a83636c876a787cf65645460baee58897a513f11f6d09c",
+      "nativeBytes": 2098,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "moss-log",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        837,
+        631,
+        151,
+        90
+      ],
+      "w": 112,
+      "h": 64,
+      "role": "decorative",
+      "largest": true,
+      "pivot": [
+        56,
+        60
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 2,
+        "top": 4,
+        "width": 144,
+        "height": 84
+      },
+      "backgroundPixelsRemoved": 5889,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "7546dcd4684cf23627a05edec264f297a0e954759513d74bd62b36ad2472bbbc",
+      "nativeBytes": 10870,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "purple-flowers",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        328,
+        706,
+        83,
+        51
+      ],
+      "w": 56,
+      "h": 40,
+      "role": "decorative",
+      "pivot": [
+        28,
+        36
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 1,
+        "width": 82,
+        "height": 50
+      },
+      "backgroundPixelsRemoved": 1520,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "01efecb2bb1044ed2c0b299abd31a1b29e0d24b29402d4dbbb66a856ebacea23",
+      "nativeBytes": 3381,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "yellow-flowers",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        557,
+        729,
+        85,
+        74
+      ],
+      "w": 56,
+      "h": 48,
+      "role": "decorative",
+      "pivot": [
+        28,
+        44
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 85,
+        "height": 70
+      },
+      "backgroundPixelsRemoved": 2162,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "a4b6566707a8a1d82f5f66f7a78d888aac9e706c50f5688ec76603bcbdc4ce9f",
+      "nativeBytes": 4607,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "rock-cluster",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        635,
+        723,
+        125,
+        78
+      ],
+      "w": 88,
+      "h": 56,
+      "role": "decorative",
+      "pivot": [
+        44,
+        52
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 125,
+        "height": 78
+      },
+      "backgroundPixelsRemoved": 2784,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "14e2603909c1d012367eea9054c32078d4081c04e1b6ce560f60200275164433",
+      "nativeBytes": 8904,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "moss-boulders",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        924,
+        554,
+        116,
+        62
+      ],
+      "w": 88,
+      "h": 56,
+      "role": "decorative",
+      "pivot": [
+        44,
+        52
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 110,
+        "height": 62
+      },
+      "backgroundPixelsRemoved": 2740,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "ea411fd0563619b2c93db8c2cbe403333dc9b4fe6a6278f83421101db812ace3",
+      "nativeBytes": 7856,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "root-flare",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        28,
+        773,
+        79,
+        32
+      ],
+      "w": 48,
+      "h": 24,
+      "role": "decorative",
+      "pivot": [
+        24,
+        20
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 21,
+        "top": 0,
+        "width": 58,
+        "height": 29
+      },
+      "backgroundPixelsRemoved": 1762,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "bd755b3f5befd20bc4e0cd06fff4632f67e75b3c19e9f1a0928cb4f754d8543b",
+      "nativeBytes": 991,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "trail-sign",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        1220,
+        563,
+        106,
+        173
+      ],
+      "w": 56,
+      "h": 104,
+      "role": "decorative",
+      "largest": true,
+      "omitBand": [
+        63,
+        30
+      ],
+      "pivot": [
+        28,
+        100
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 6,
+        "top": 0,
+        "width": 100,
+        "height": 143
+      },
+      "backgroundPixelsRemoved": 6030,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "1837a7eaa2f0fcc195abd214e9855a2114044c4df22adf16faab15c73751cbde",
+      "nativeBytes": 6810,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "tahoe-sign",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        1046,
+        570,
+        162,
+        136
+      ],
+      "w": 112,
+      "h": 104,
+      "role": "decorative",
+      "largest": true,
+      "pivot": [
+        56,
+        100
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 3,
+        "top": 5,
+        "width": 151,
+        "height": 131
+      },
+      "backgroundPixelsRemoved": 7321,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "be4306657daf2a9a479a28a25e8a05da4fa88dd108cbbfa751081fb3d73846cc",
+      "nativeBytes": 23074,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "flower-lamp",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        1414,
+        553,
+        120,
+        229
+      ],
+      "w": 48,
+      "h": 128,
+      "role": "decorative",
+      "pivot": [
+        24,
+        124
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 114,
+        "height": 229
+      },
+      "backgroundPixelsRemoved": 11871,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "9d8e3a1ba62e3fbfa9050a84317fd4b91d7cde0ca4c8e4bee5061510dc877aa0",
+      "nativeBytes": 6524,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "mountain-lamp",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        1317,
+        561,
+        100,
+        223
+      ],
+      "w": 48,
+      "h": 128,
+      "role": "decorative",
+      "pivot": [
+        24,
+        124
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 100,
+        "height": 223
+      },
+      "backgroundPixelsRemoved": 4834,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "c770b848767f097bac9f7f33c2671d42594cf883bd519eba5dbf0d22b512c5c6",
+      "nativeBytes": 9333,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "lake-bench",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        996,
+        735,
+        326,
+        58
+      ],
+      "w": 144,
+      "h": 40,
+      "role": "decorative",
+      "pivot": [
+        72,
+        36
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 326,
+        "height": 54
+      },
+      "backgroundPixelsRemoved": 3172,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "b5866ec4e056fe2637f62c582fcf2bb6dd0304721a625e702dd5a5566e42de33",
+      "nativeBytes": 8935,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "picnic",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        1314,
+        856,
+        100,
+        63
+      ],
+      "w": 72,
+      "h": 48,
+      "role": "decorative",
+      "pivot": [
+        36,
+        44
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 100,
+        "height": 60
+      },
+      "backgroundPixelsRemoved": 985,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "a3958f279141b923a295c91287e12da459b71d6eba50cb402c2eea3bc6ba7e58",
+      "nativeBytes": 6685,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "notice-board",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        1073,
+        823,
+        85,
+        96
+      ],
+      "w": 48,
+      "h": 64,
+      "role": "decorative",
+      "pivot": [
+        24,
+        60
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 85,
+        "height": 90
+      },
+      "backgroundPixelsRemoved": 1991,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "428b2e5b62c18485bc05c7cd4fddf0defebd167a344294d4f0cb81f47370ff4d",
+      "nativeBytes": 4860,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "trail-map",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        1173,
+        798,
+        139,
+        122
+      ],
+      "w": 80,
+      "h": 80,
+      "role": "decorative",
+      "pivot": [
+        40,
+        76
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 1,
+        "width": 139,
+        "height": 121
+      },
+      "backgroundPixelsRemoved": 4680,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "6d4aaa40532a726888561fe3bd13aaf7939d00f579c5b574c22a7aec22d2a0a9",
+      "nativeBytes": 11329,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "rock-cap",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        14,
+        433,
+        192,
+        25
+      ],
+      "w": 128,
+      "h": 9,
+      "role": "cap",
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 192,
+        "height": 25
+      },
+      "backgroundPixelsRemoved": 24,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "93dd91715acc9728759a24a4f4e0b83c1ecb1dab9e345430d3791c9180920ee6",
+      "nativeBytes": 2249,
+      "method": "uniform-height native cap with repeated interior and preserved ends",
+      "runtime": true
+    },
+    {
+      "id": "stone-cap",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        875,
+        433,
+        139,
+        25
+      ],
+      "w": 128,
+      "h": 9,
+      "role": "cap",
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 139,
+        "height": 25
+      },
+      "backgroundPixelsRemoved": 48,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "97cb23cb3da1fd92ddb5e5ba0f597a41a2e1e78016dbcdba01e761427677f7e1",
+      "nativeBytes": 1645,
+      "method": "uniform-height native cap with repeated interior and preserved ends",
+      "runtime": false
+    },
+    {
+      "id": "timber-cap",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        741,
+        433,
+        106,
+        21
+      ],
+      "w": 128,
+      "h": 9,
+      "role": "cap",
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 106,
+        "height": 21
+      },
+      "backgroundPixelsRemoved": 1,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "ee57486548e479af72ce29eb741261df20948bb441c458c8e4e00dac9373546a",
+      "nativeBytes": 1546,
+      "method": "uniform-height native cap with repeated interior and preserved ends",
+      "runtime": true
+    },
+    {
+      "id": "timber-support",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        740,
+        451,
+        108,
+        54
+      ],
+      "w": 80,
+      "h": 48,
+      "role": "decorative",
+      "pivot": [
+        40,
+        44
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 108,
+        "height": 52
+      },
+      "backgroundPixelsRemoved": 3081,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "00d1344b9c0b89c2863169e10f77a73d6496a97d25a0fd578fad8791d5ac723e",
+      "nativeBytes": 4105,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "stone-support",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        876,
+        451,
+        137,
+        51
+      ],
+      "w": 80,
+      "h": 40,
+      "role": "decorative",
+      "pivot": [
+        40,
+        36
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 137,
+        "height": 51
+      },
+      "backgroundPixelsRemoved": 3369,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "674de5c6e1f6926bcdea77293ef0909dbe3d94649f55d77c1a3876f84adb1943",
+      "nativeBytes": 3430,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "rope-rail",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        1240,
+        449,
+        282,
+        60
+      ],
+      "w": 144,
+      "h": 32,
+      "role": "decorative",
+      "pivot": [
+        72,
+        28
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 1,
+        "width": 281,
+        "height": 59
+      },
+      "backgroundPixelsRemoved": 5547,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "ec76222ee60f1cd72479cfc43d0f93f293de66ec2c1f616727e8cdc444f0c957",
+      "nativeBytes": 6331,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "rope-post",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        1240,
+        453,
+        18,
+        103
+      ],
+      "w": 12,
+      "h": 64,
+      "role": "decorative",
+      "pivot": [
+        6,
+        60
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 18,
+        "height": 85
+      },
+      "backgroundPixelsRemoved": 388,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "13f1be210d84531a7dde9a0fe4ef822c78ae83c379d0200400ca70f5f0650f5c",
+      "nativeBytes": 407,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "bank-rock",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        14,
+        458,
+        191,
+        46
+      ],
+      "w": 192,
+      "h": 64,
+      "role": "tile",
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 1,
+        "top": 0,
+        "width": 190,
+        "height": 46
+      },
+      "backgroundPixelsRemoved": 308,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "489881afaac252dc4fc16bc3d6c158079e8524db764176ece25b3e5259b19133",
+      "nativeBytes": 37134,
+      "method": "uniform cover crop; matched repeat edges",
+      "runtime": false
+    },
+    {
+      "id": "bank-granite",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        236,
+        454,
+        164,
+        49
+      ],
+      "w": 192,
+      "h": 64,
+      "role": "tile",
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 164,
+        "height": 49
+      },
+      "backgroundPixelsRemoved": 44,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "20b2423fdd154daceb645e74d391f97d39889bd981d3b8aca3bc59f30cbf7545",
+      "nativeBytes": 38112,
+      "method": "uniform cover crop; matched repeat edges",
+      "runtime": false
+    },
+    {
+      "id": "bank-dark",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        15,
+        447,
+        191,
+        56
+      ],
+      "w": 192,
+      "h": 64,
+      "role": "tile",
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 191,
+        "height": 56
+      },
+      "backgroundPixelsRemoved": 80,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "447b6276974c96c9ad9afc5be13797c64f2d160c594d0f5748b0cb40d532e41e",
+      "nativeBytes": 38182,
+      "method": "uniform cover crop; matched repeat edges",
+      "runtime": false
+    },
+    {
+      "id": "forest-cap",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        15,
+        434,
+        190,
+        16
+      ],
+      "w": 128,
+      "h": 12,
+      "role": "cap",
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 190,
+        "height": 16
+      },
+      "backgroundPixelsRemoved": 9,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "5283a3bd4388a89063521ce1b3429701bb4771b74b8b0954940313fca1700788",
+      "nativeBytes": 5225,
+      "method": "uniform-height native cap with repeated interior and preserved ends",
+      "runtime": true
+    },
+    {
+      "id": "soil-face",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        29,
+        460,
+        169,
+        39
+      ],
+      "w": 128,
+      "h": 48,
+      "role": "tile",
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 169,
+        "height": 39
+      },
+      "backgroundPixelsRemoved": 0,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "1fa8e47b7068b68c12b18065807aef92d66744ce3d3fcbab1e8468618356e194",
+      "nativeBytes": 19185,
+      "method": "uniform cover crop; matched repeat edges",
+      "runtime": false
+    },
+    {
+      "id": "water",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        14,
+        822,
+        158,
+        86
+      ],
+      "w": 128,
+      "h": 48,
+      "role": "reflection",
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 158,
+        "height": 86
+      },
+      "backgroundPixelsRemoved": 0,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "f6df4d6cda569e4f3150c01044deae6437e881c2543670c338949819795ab980",
+      "nativeBytes": 20414,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "waterfall",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        489,
+        823,
+        135,
+        85
+      ],
+      "w": 72,
+      "h": 128,
+      "role": "decorative",
+      "waterMask": true,
+      "pivot": [
+        36,
+        124
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 135,
+        "height": 85
+      },
+      "backgroundPixelsRemoved": 5603,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "3bf7a8fb0cac6ac93d0e0759e70b3930bec4f626afe8652884c43efdb2cc467f",
+      "nativeBytes": 4725,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "waterfall-rock",
+      "sheet": "tahoe-lakeside",
+      "rect": [
+        488,
+        820,
+        141,
+        95
+      ],
+      "w": 96,
+      "h": 72,
+      "role": "decorative",
+      "pivot": [
+        48,
+        68
+      ],
+      "masterSha256": "99e976ec7a958b47713d905356458f77f4e2db38b7933899970d8cc92c8d5b68",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 138,
+        "height": 90
+      },
+      "backgroundPixelsRemoved": 1136,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "25f86c028d752e06ed982dd7fa027257e6177deb5ee4cbd9b617459d288c67b7",
+      "nativeBytes": 16648,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "forest-pine",
+      "sheet": "tahoe-forest",
+      "rect": [
+        996,
+        446,
+        78,
+        143
+      ],
+      "w": 64,
+      "h": 128,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        32,
+        124
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 78,
+        "height": 141
+      },
+      "backgroundPixelsRemoved": 5481,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "494584250a5194743a842fd84378433314f767f1f523f8f7aeb6a8d25730955d",
+      "nativeBytes": 10730,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "forest-boulder",
+      "sheet": "tahoe-forest",
+      "rect": [
+        1355,
+        509,
+        178,
+        84
+      ],
+      "w": 112,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        56,
+        60
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 174,
+        "height": 78
+      },
+      "backgroundPixelsRemoved": 4160,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "71dccec051e123fa6c86011aed7b7bf76d66f57f2ad0936cc8a7ea650ec99d54",
+      "nativeBytes": 13382,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "wildflowers",
+      "sheet": "tahoe-forest",
+      "rect": [
+        1430,
+        484,
+        106,
+        111
+      ],
+      "w": 64,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        32,
+        60
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 99,
+        "height": 103
+      },
+      "backgroundPixelsRemoved": 3772,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "cae8f170f1f743b5d95d84d44b09a881ad332e7a07dc21d9232cd9c1c83700d0",
+      "nativeBytes": 8329,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "stone-wall",
+      "sheet": "tahoe-forest",
+      "rect": [
+        260,
+        611,
+        71,
+        56
+      ],
+      "w": 64,
+      "h": 48,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        32,
+        44
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 71,
+        "height": 55
+      },
+      "backgroundPixelsRemoved": 342,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "845457d0a9b4d8020261945be737b9061dd620ad1f7179575b99eb379d994eab",
+      "nativeBytes": 6345,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "stone-ledge",
+      "sheet": "tahoe-forest",
+      "rect": [
+        589,
+        611,
+        85,
+        21
+      ],
+      "w": 128,
+      "h": 9,
+      "role": "cap",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 1,
+        "top": 0,
+        "width": 84,
+        "height": 21
+      },
+      "backgroundPixelsRemoved": 392,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "6abb4e23824b8dae8b429a745ad1534eac8596f5979275132622437c7d7c4f3d",
+      "nativeBytes": 1090,
+      "method": "uniform-height native cap with repeated interior and preserved ends",
+      "runtime": true
+    },
+    {
+      "id": "cave",
+      "sheet": "tahoe-forest",
+      "rect": [
+        1342,
+        597,
+        194,
+        146
+      ],
+      "w": 192,
+      "h": 144,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "largest": true,
+      "pivot": [
+        96,
+        140
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 186,
+        "height": 140
+      },
+      "backgroundPixelsRemoved": 9510,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "2a4494e1a009bd5550528d97ed247fb61821cb24a577ad0bab469eee5776b5c8",
+      "nativeBytes": 57203,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "fern-bank",
+      "sheet": "tahoe-forest",
+      "rect": [
+        1466,
+        453,
+        70,
+        57
+      ],
+      "w": 48,
+      "h": 40,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        24,
+        36
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 24,
+        "width": 62,
+        "height": 33
+      },
+      "backgroundPixelsRemoved": 2937,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "ac1b6460ddbb58c428a74907706b4343609cd80c633508b41dfa13f854fdb6e5",
+      "nativeBytes": 1729,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": false
+    },
+    {
+      "id": "camp-tent",
+      "sheet": "tahoe-forest",
+      "rect": [
+        521,
+        851,
+        173,
+        102
+      ],
+      "w": 112,
+      "h": 72,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        56,
+        68
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 173,
+        "height": 102
+      },
+      "backgroundPixelsRemoved": 2578,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "ffd911c30c593ce9633206d4b83abd07b8d49a9033663c80a3dc54741c8f7f16",
+      "nativeBytes": 17948,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "camp-lantern",
+      "sheet": "tahoe-forest",
+      "rect": [
+        454,
+        858,
+        75,
+        97
+      ],
+      "w": 40,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        20,
+        60
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 75,
+        "height": 91
+      },
+      "backgroundPixelsRemoved": 1294,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "cc0a016b4a6971e0a0478d4915547cf5d47f724eb2d6289998aeaf6680d1e3db",
+      "nativeBytes": 3863,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "camp-chairs",
+      "sheet": "tahoe-forest",
+      "rect": [
+        161,
+        511,
+        143,
+        77
+      ],
+      "w": 88,
+      "h": 48,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        44,
+        44
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 143,
+        "height": 77
+      },
+      "backgroundPixelsRemoved": 1132,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "dc57490ace3f1ffec1acba27790aed36a410f0202b41ff03934987914dee764d",
+      "nativeBytes": 8342,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "lamp",
+      "sheet": "tahoe-forest",
+      "rect": [
+        607,
+        448,
+        70,
+        137
+      ],
+      "w": 32,
+      "h": 88,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "largest": true,
+      "pivot": [
+        16,
+        84
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 70,
+        "height": 134
+      },
+      "backgroundPixelsRemoved": 3284,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "61e6e635244c79c118910128f71110f1e9268afbaa56f1957616203000ef6487",
+      "nativeBytes": 2701,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "string-lights",
+      "sheet": "tahoe-forest",
+      "rect": [
+        16,
+        458,
+        137,
+        56
+      ],
+      "w": 112,
+      "h": 48,
+      "role": "decorative",
+      "alpha": 247,
+      "matte": true,
+      "pivot": [
+        56,
+        44
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 7,
+        "top": 2,
+        "width": 126,
+        "height": 54
+      },
+      "backgroundPixelsRemoved": 5801,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "50a05f61dc3d7904b1fef6f2cddd1cc589484ba11c0adb5032ffbb8693815577",
+      "nativeBytes": 3931,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "lake-boat",
+      "sheet": "tahoe-forest",
+      "rect": [
+        174,
+        910,
+        182,
+        55
+      ],
+      "w": 112,
+      "h": 40,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        56,
+        36
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 178,
+        "height": 51
+      },
+      "backgroundPixelsRemoved": 3174,
+      "lowConfidenceRedFringeRemoved": 13,
+      "pngSha256": "d4856f842ceb1236f84476704cb689486637c550d7e53a2fe01c9ad297d49279",
+      "nativeBytes": 7660,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "rock-face",
+      "sheet": "tahoe-forest",
+      "rect": [
+        19,
+        640,
+        112,
+        94
+      ],
+      "w": 112,
+      "h": 88,
+      "role": "decorative",
+      "alpha": 235,
+      "matte": true,
+      "pivot": [
+        56,
+        84
+      ],
+      "masterSha256": "b9469a84a7d1935abd2c48c9ada76a2075cf7927eb38a30b0c50ad5bc52faae3",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 112,
+        "height": 93
+      },
+      "backgroundPixelsRemoved": 2683,
+      "lowConfidenceRedFringeRemoved": 0,
+      "pngSha256": "3159d819697a81036f1a47bef383f2622100ffe02028f935ec5400ef6644b8f2",
+      "nativeBytes": 20007,
+      "method": "uniform contain/cover; no independent-axis distortion",
+      "runtime": true
+    },
+    {
+      "id": "earth-a",
+      "w": 128,
+      "h": 192,
+      "pivot": [
+        0,
+        0
+      ],
+      "role": "ground-panel",
+      "sourceAssets": [
+        "bank-rock",
+        "bank-granite",
+        "bank-dark"
+      ],
+      "method": "Staggered authored rock pixels, matched earth palette, green roots reserved for the surface cap; no new terrain geometry",
+      "pngSha256": "8665594988c4d3b8e3b6379d739ef6f06c7862c5fa8ec4a3c9ea850af2a37932",
+      "nativeBytes": 74390,
+      "runtime": true
+    },
+    {
+      "id": "earth-b",
+      "w": 128,
+      "h": 192,
+      "pivot": [
+        0,
+        0
+      ],
+      "role": "ground-panel",
+      "sourceAssets": [
+        "bank-rock",
+        "bank-granite",
+        "bank-dark"
+      ],
+      "method": "Staggered authored rock pixels, matched earth palette, green roots reserved for the surface cap; no new terrain geometry",
+      "pngSha256": "0f5cd11e2538405f80964ea07c3df8238903efcf835ead54c5f28a99ec347076",
+      "nativeBytes": 74936,
+      "runtime": true
+    },
+    {
+      "id": "earth-c",
+      "w": 128,
+      "h": 192,
+      "pivot": [
+        0,
+        0
+      ],
+      "role": "ground-panel",
+      "sourceAssets": [
+        "bank-rock",
+        "bank-granite",
+        "bank-dark"
+      ],
+      "method": "Staggered authored rock pixels, matched earth palette, green roots reserved for the surface cap; no new terrain geometry",
+      "pngSha256": "69a4b4b824d3748a978a9d0e47042cc514643a6478ff5378919ec60a9a89d947",
+      "nativeBytes": 74054,
+      "runtime": true
+    }
+  ],
+  "derivedAnimations": [
+    {
+      "id": "pine-a-f0",
+      "w": 80,
+      "h": 168,
+      "pivot": [
+        40,
+        164
+      ],
+      "animation": {
+        "base": "pine-a",
+        "kind": "palm",
+        "frame": 0
+      },
+      "runtime": true
+    },
+    {
+      "id": "pine-a-f1",
+      "w": 80,
+      "h": 168,
+      "pivot": [
+        40,
+        164
+      ],
+      "animation": {
+        "base": "pine-a",
+        "kind": "palm",
+        "frame": 1
+      },
+      "runtime": true
+    },
+    {
+      "id": "pine-a-f2",
+      "w": 80,
+      "h": 168,
+      "pivot": [
+        40,
+        164
+      ],
+      "animation": {
+        "base": "pine-a",
+        "kind": "palm",
+        "frame": 2
+      },
+      "runtime": true
+    },
+    {
+      "id": "pine-a-f3",
+      "w": 80,
+      "h": 168,
+      "pivot": [
+        40,
+        164
+      ],
+      "animation": {
+        "base": "pine-a",
+        "kind": "palm",
+        "frame": 3
+      },
+      "runtime": true
+    },
+    {
+      "id": "pine-b-f0",
+      "w": 56,
+      "h": 152,
+      "pivot": [
+        28,
+        148
+      ],
+      "animation": {
+        "base": "pine-b",
+        "kind": "palm",
+        "frame": 0
+      },
+      "runtime": true
+    },
+    {
+      "id": "pine-b-f1",
+      "w": 56,
+      "h": 152,
+      "pivot": [
+        28,
+        148
+      ],
+      "animation": {
+        "base": "pine-b",
+        "kind": "palm",
+        "frame": 1
+      },
+      "runtime": true
+    },
+    {
+      "id": "pine-b-f2",
+      "w": 56,
+      "h": 152,
+      "pivot": [
+        28,
+        148
+      ],
+      "animation": {
+        "base": "pine-b",
+        "kind": "palm",
+        "frame": 2
+      },
+      "runtime": true
+    },
+    {
+      "id": "pine-b-f3",
+      "w": 56,
+      "h": 152,
+      "pivot": [
+        28,
+        148
+      ],
+      "animation": {
+        "base": "pine-b",
+        "kind": "palm",
+        "frame": 3
+      },
+      "runtime": true
+    },
+    {
+      "id": "forest-pine-f0",
+      "w": 64,
+      "h": 128,
+      "pivot": [
+        32,
+        124
+      ],
+      "animation": {
+        "base": "forest-pine",
+        "kind": "palm",
+        "frame": 0
+      },
+      "runtime": true
+    },
+    {
+      "id": "forest-pine-f1",
+      "w": 64,
+      "h": 128,
+      "pivot": [
+        32,
+        124
+      ],
+      "animation": {
+        "base": "forest-pine",
+        "kind": "palm",
+        "frame": 1
+      },
+      "runtime": true
+    },
+    {
+      "id": "forest-pine-f2",
+      "w": 64,
+      "h": 128,
+      "pivot": [
+        32,
+        124
+      ],
+      "animation": {
+        "base": "forest-pine",
+        "kind": "palm",
+        "frame": 2
+      },
+      "runtime": true
+    },
+    {
+      "id": "forest-pine-f3",
+      "w": 64,
+      "h": 128,
+      "pivot": [
+        32,
+        124
+      ],
+      "animation": {
+        "base": "forest-pine",
+        "kind": "palm",
+        "frame": 3
+      },
+      "runtime": true
+    },
+    {
+      "id": "lamp-f0",
+      "w": 32,
+      "h": 88,
+      "pivot": [
+        16,
+        84
+      ],
+      "animation": {
+        "base": "lamp",
+        "kind": "light",
+        "frame": 0
+      },
+      "runtime": true
+    },
+    {
+      "id": "lamp-f1",
+      "w": 32,
+      "h": 88,
+      "pivot": [
+        16,
+        84
+      ],
+      "animation": {
+        "base": "lamp",
+        "kind": "light",
+        "frame": 1
+      },
+      "runtime": true
+    },
+    {
+      "id": "lamp-f2",
+      "w": 32,
+      "h": 88,
+      "pivot": [
+        16,
+        84
+      ],
+      "animation": {
+        "base": "lamp",
+        "kind": "light",
+        "frame": 2
+      },
+      "runtime": true
+    },
+    {
+      "id": "lamp-f3",
+      "w": 32,
+      "h": 88,
+      "pivot": [
+        16,
+        84
+      ],
+      "animation": {
+        "base": "lamp",
+        "kind": "light",
+        "frame": 3
+      },
+      "runtime": true
+    },
+    {
+      "id": "string-lights-f0",
+      "w": 112,
+      "h": 48,
+      "pivot": [
+        56,
+        44
+      ],
+      "animation": {
+        "base": "string-lights",
+        "kind": "light",
+        "frame": 0
+      },
+      "runtime": true
+    },
+    {
+      "id": "string-lights-f1",
+      "w": 112,
+      "h": 48,
+      "pivot": [
+        56,
+        44
+      ],
+      "animation": {
+        "base": "string-lights",
+        "kind": "light",
+        "frame": 1
+      },
+      "runtime": true
+    },
+    {
+      "id": "string-lights-f2",
+      "w": 112,
+      "h": 48,
+      "pivot": [
+        56,
+        44
+      ],
+      "animation": {
+        "base": "string-lights",
+        "kind": "light",
+        "frame": 2
+      },
+      "runtime": true
+    },
+    {
+      "id": "string-lights-f3",
+      "w": 112,
+      "h": 48,
+      "pivot": [
+        56,
+        44
+      ],
+      "animation": {
+        "base": "string-lights",
+        "kind": "light",
+        "frame": 3
+      },
+      "runtime": true
+    },
+    {
+      "id": "water-f0",
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 0
+      },
+      "runtime": true
+    },
+    {
+      "id": "water-f1",
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 1
+      },
+      "runtime": true
+    },
+    {
+      "id": "water-f2",
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 2
+      },
+      "runtime": true
+    },
+    {
+      "id": "water-f3",
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 3
+      },
+      "runtime": true
+    },
+    {
+      "id": "waterfall-f0",
+      "w": 72,
+      "h": 128,
+      "pivot": [
+        36,
+        124
+      ],
+      "animation": {
+        "base": "waterfall",
+        "kind": "water",
+        "frame": 0
+      },
+      "runtime": true
+    },
+    {
+      "id": "waterfall-f1",
+      "w": 72,
+      "h": 128,
+      "pivot": [
+        36,
+        124
+      ],
+      "animation": {
+        "base": "waterfall",
+        "kind": "water",
+        "frame": 1
+      },
+      "runtime": true
+    },
+    {
+      "id": "waterfall-f2",
+      "w": 72,
+      "h": 128,
+      "pivot": [
+        36,
+        124
+      ],
+      "animation": {
+        "base": "waterfall",
+        "kind": "water",
+        "frame": 2
+      },
+      "runtime": true
+    },
+    {
+      "id": "waterfall-f3",
+      "w": 72,
+      "h": 128,
+      "pivot": [
+        36,
+        124
+      ],
+      "animation": {
+        "base": "waterfall",
+        "kind": "water",
+        "frame": 3
+      },
+      "runtime": true
+    },
+    {
+      "id": "water-toxic-f0",
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water-toxic",
+        "kind": "reflection",
+        "frame": 0
+      },
+      "runtime": true
+    },
+    {
+      "id": "water-toxic-f1",
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water-toxic",
+        "kind": "reflection",
+        "frame": 1
+      },
+      "runtime": true
+    },
+    {
+      "id": "water-toxic-f2",
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water-toxic",
+        "kind": "reflection",
+        "frame": 2
+      },
+      "runtime": true
+    },
+    {
+      "id": "water-toxic-f3",
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water-toxic",
+        "kind": "reflection",
+        "frame": 3
+      },
+      "runtime": true
+    }
+  ],
+  "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "count": 70,
+    "decodedBytes": 8388608
+  },
+  "exclusions": [
+    "Alaska artwork untouched",
+    "Painted skyline/mountains masked out of individual buildings; original game backgrounds retained",
+    "Dam, gondolas, animals, ice blocks and crystal props excluded; no new locations, transport, enemies or hazards",
+    "Unneeded catalog alternatives are preserved but not decoded during gameplay"
+  ]
+}

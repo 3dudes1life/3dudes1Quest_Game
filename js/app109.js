@@ -8,12 +8,12 @@
     async function prepare(){
       start.disabled=resume.disabled=enter.disabled=true;status.textContent='LOADING YOUR ADVENTURE…';fill.style.width='35%';
       const report=await QuestCore.preloadCastImages(window.__questGame.images);
-      try{await QuestMasterArt.ready;await Promise.all([...document.querySelectorAll('.questGameTitle img,.bootLogo img')].map(im=>im.decode()))}catch(error){report.ready=false;console.warn(error.message)}
+      try{await QuestMasterArt.ready;await QuestSoCalArt.ready;await Promise.all([...document.querySelectorAll('.questGameTitle img,.bootLogo img')].map(im=>im.decode()))}catch(error){report.ready=false;console.warn(error.message)}
       if(report.ready){
         fill.style.width='100%';status.textContent='ADVENTURE READY';start.disabled=resume.disabled=false;document.getElementById('ourStoryBtn').disabled=false;
         boot.classList.add('isHidden');boot.style.pointerEvents='none';setTimeout(()=>boot.style.display='none',550);
       }else{
-        status.textContent='Some character images could not load. Check your connection and retry.';
+        status.textContent='Some game artwork could not load. Check your connection and retry.';
         enter.disabled=false;enter.textContent='RETRY LOADING';enter.classList.add('isReady');enter.style.display='block';
       }
     }
@@ -1328,6 +1328,7 @@ class Adventure{
 
   drawSky(t){
     const artPanel=this.player.x<1450?0:this.player.x<3300?1:this.player.x<5000?2:this.player.x<5600?3:this.player.x<6600?4:5;
+    if(window.QuestSoCalArt?.backdrop(this.ctx,this,artPanel))return;
     if(QuestMasterArt.background(this.ctx,artPanel,this.camera,W,H)){if(artPanel===2&&!this.encounters.queenComplete){this.ctx.fillStyle='rgba(145,127,102,.38)';this.ctx.fillRect(0,0,W,H)}return;}
     const c=this.ctx,z=this.zone(),restoration=this.restorationLevel();
     const palettes={
@@ -1371,15 +1372,31 @@ class Adventure{
     }
   }
   drawWorld(t){
+    window.QuestSoCalArt?.begin();
     for(const z of ZONES)if(z.end>=this.camera-200&&z.start<=this.camera+W+200)this.drawZone(z,t);
     if(this.player.x>=5000&&this.player.x<5600){this.ctx.fillStyle='#27233e';this.ctx.fillRect(5060,340,235,35);this.ctx.fillStyle='#ffe5ae';this.ctx.font='bold 20px monospace';this.ctx.fillText('WEST HOLLYWOOD',5070,365)}
     this.drawGround();
-    for(const p of this.platforms){if(p.x+p.w<this.camera-160||p.x>this.camera+W+160)continue;QuestMaterials.slab(this.ctx,p.x,p.y,p.w,p.h,p.x>=6600?'roof':QuestMaterials.districtKind(p.x));}
+    QuestMaterials.atmosphere(this.ctx,'socal',this.camera,t,this.state.beacons>0||this.encounters.queenComplete);
+    for(const p of this.platforms){if(p.x+p.w<this.camera-160||p.x>this.camera+W+160)continue;if(window.QuestSoCalArt?.platform(this.ctx,this,p,t))continue;QuestMaterials.slab(this.ctx,p.x,p.y,p.w,p.h,p.x>=6600?'roof':QuestMaterials.districtKind(p.x));}
   }
   drawGround(){
-    for(const z of ZONES){const left=Math.max(z.start,Math.floor((this.camera-160)/64)*64),right=Math.min(z.end,Math.ceil((this.camera+W+160)/64)*64);if(right>left)QuestMaterials.districtGround(this.ctx,left,FLOOR,right-left,H-FLOOR,QuestMaterials.districtKind(z.start));}
+    for(const z of ZONES){if(window.QuestSoCalArt?.ground(this.ctx,this,z))continue;const left=Math.max(z.start,Math.floor((this.camera-160)/64)*64),right=Math.min(z.end,Math.ceil((this.camera+W+160)/64)*64);if(right>left)QuestMaterials.districtGround(this.ctx,left,FLOOR,right-left,H-FLOOR,QuestMaterials.districtKind(z.start));}
+    window.QuestSoCalArt?.groundJoins(this.ctx,this);
   }
-  drawZone(z,t){const c=this.ctx;if(z.id==='home'){const im=this.images.home;if(!QuestMasterArt.status().loaded){if(im?.complete&&im.naturalWidth)c.drawImage(im,0,0,1450,720);else this.house(150)}}else if(z.id==='hillcrest'){for(let x=z.start+80;x<z.end;x+=280)this.storefront(x,430,(x/280)%2?'#ff4fb8':'#3ce7d2');this.rainbowCrosswalk(2050);this.drawHillcrestSign()}else if(z.id==='pch'){c.fillStyle='#1aa8c7';c.fillRect(z.start,405,z.end-z.start,215);for(let x=z.start;x<z.end;x+=170){c.strokeStyle='rgba(255,255,255,.55)';c.lineWidth=5;c.beginPath();c.arc(x,470+Math.sin(t*.002+x)*18,90,3.5,5.9);c.stroke()}for(let x=z.start+180;x<z.end;x+=430)this.palm(x,520)}else if(z.id==='hollywood'){for(let x=z.start+100;x<z.end;x+=260)this.storefront(x,340,x<5600?'#c16caa':'#b99462',x<5600?'WEHO':'STUDIO');this.text('HOLLYWOOD',5580,290,42,'rgba(255,255,255,.8)','center')}else{this.drawLosAngeles(t,z)}}
+  drawZone(z,t){const c=this.ctx;if(window.QuestSoCalArt?.zone(c,this,z,t)){if(z.id==='hillcrest'){this.rainbowCrosswalk(2050);this.drawHillcrestSign()}else if(z.id==='hollywood')this.text('HOLLYWOOD',5580,290,42,'rgba(255,255,255,.8)','center');else if(z.id==='la')this.drawLosAngelesLandmarks();return}if(z.id==='home'){const im=this.images.home;if(!QuestMasterArt.status().loaded){if(im?.complete&&im.naturalWidth)c.drawImage(im,0,0,1450,720);else this.house(150)}}else if(z.id==='hillcrest'){for(let x=z.start+80;x<z.end;x+=280)this.storefront(x,430,(x/280)%2?'#ff4fb8':'#3ce7d2');this.rainbowCrosswalk(2050);this.drawHillcrestSign()}else if(z.id==='pch'){if(!QuestMasterArt.status().loaded){c.fillStyle='#1aa8c7';c.fillRect(z.start,405,z.end-z.start,215);}for(let x=z.start;x<z.end;x+=170){c.strokeStyle='rgba(255,255,255,.55)';c.lineWidth=5;c.beginPath();c.arc(x,470+Math.sin(t*.002+x)*18,90,3.5,5.9);c.stroke()}for(let x=z.start+180;x<z.end;x+=430)this.palm(x,520)}else if(z.id==='hollywood'){for(let x=z.start+100;x<z.end;x+=260)this.storefront(x,340,x<5600?'#c16caa':'#b99462',x<5600?'WEHO':'STUDIO');this.text('HOLLYWOOD',5580,290,42,'rgba(255,255,255,.8)','center')}else{this.drawLosAngeles(t,z)}}
+  drawLosAngelesLandmarks(){
+    const c=this.ctx;
+    const rainbow=['#ff4b4b','#ff9f43','#ffe66d','#49d17d','#45a3ff','#a55cff'];
+    // Original geographic gateway; scenery only, with no collision or progression changes.
+    c.save();c.fillStyle='#111327';c.fillRect(6780,354,360,108);rainbow.forEach((co,i)=>{c.fillStyle=co;c.fillRect(6786,360+i*7,348,7)});
+    c.fillStyle='#111327';c.fillRect(6786,404,348,52);c.font='bold 29px monospace';c.textAlign='center';c.textBaseline='middle';c.fillStyle='#fff5cf';c.fillText('CITY OF ANGELS',6960,430);
+    c.fillStyle='#14162b';c.fillRect(7380,298,400,160);c.fillRect(7394,458,12,60);c.fillRect(7754,458,12,60);
+    c.strokeStyle='#56e5ea';c.lineWidth=4;c.strokeRect(7386,304,388,148);c.strokeStyle='#ff69bd';c.lineWidth=3;c.strokeRect(7394,312,372,132);
+    c.font='bold 48px monospace';c.fillStyle='#e4ffff';c.fillText('DOWNTOWN LA',7580,347);c.font='bold 34px monospace';c.fillStyle='#ff8dcc';c.fillText('PRIDE LIVES HERE',7580,389);
+    c.font='bold 14px monospace';c.fillStyle='#fff5cf';c.fillText('3Dudes1Life  > CITY HALL',7580,425);c.restore();
+    this.text(this.state.cards===6&&this.state.beacons===3?'CITY HALL OPEN':'RESTORE COLOR',7902,600,12,'#fff','center');
+    c.save();c.fillStyle='rgba(30,23,37,.86)';c.fillRect(8200,311,300,27);this.text('LOS ANGELES CITY HALL',8350,331,18,'#fff5cf','center');c.restore();
+  }
   drawLosAngeles(t,z){
     const c=this.ctx;
     const skyline=[[6660,265,165,355],[6840,330,120,290],[6990,205,175,415],[7185,300,130,320],[7340,155,190,465],[7550,285,145,335],[7720,225,150,395],[8720,280,180,340],[8910,190,180,430]];
@@ -1698,7 +1715,7 @@ class Adventure{
     for(const px of [x-35,x+w+35]){c.fillStyle='#172235';c.fillRect(px,y+118,5,130);['#ee496c','#ffad54','#ffe887','#65d49a','#68bce6','#b279dd'].forEach((co,i)=>{c.fillStyle=co;c.fillRect(px+5,y+122+i*7,58,7)});}
   }
   rainbowCrosswalk(x){const colors=['#ff4b4b','#ff9f43','#ffe66d','#49d17d','#45a3ff','#a55cff'];colors.forEach((co,i)=>{this.ctx.fillStyle=co;this.ctx.fillRect(x+i*45,FLOOR-18,38,18)})}
-  palm(x,y){if(QuestMasterArt.prop(this.ctx,Math.floor(x/100)%2?4:5,x,y+100,270))return;const c=this.ctx;c.strokeStyle='#70513f';c.lineWidth=13;c.beginPath();c.moveTo(x,y+100);c.quadraticCurveTo(x-10,y+20,x,y-70);c.stroke();c.fillStyle='#20734f';for(let i=0;i<7;i++){c.save();c.translate(x,y-70);c.rotate(i*Math.PI/3.5);c.beginPath();c.ellipse(0,-48,12,58,0,0,Math.PI*2);c.fill();c.restore()}}
+  palm(x,y){if(QuestMasterArt.canopy(this.ctx,Math.floor(x/100)%2?4:5,x,y+100,250+Math.floor(x/100)%3*12,this.clock.time,Math.floor(x/100)))return;const c=this.ctx;c.strokeStyle='#70513f';c.lineWidth=13;c.beginPath();c.moveTo(x,y+100);c.quadraticCurveTo(x-10,y+20,x,y-70);c.stroke();c.fillStyle='#20734f';for(let i=0;i<7;i++){c.save();c.translate(x,y-70);c.rotate(i*Math.PI/3.5);c.beginPath();c.ellipse(0,-48,12,58,0,0,Math.PI*2);c.fill();c.restore()}}
   drawCollectibles(t){for(const c of this.cards){if(c.taken)continue;const y=c.y+Math.round(Math.sin(t*.004+c.x)*2)*4;this.ctx.save();this.ctx.shadowColor='#ffe66d';this.ctx.shadowBlur=0;this.ctx.fillStyle='#171128';this.ctx.beginPath();this.ctx.roundRect(c.x,y,c.w,c.h,7);this.ctx.fill();['#ff4b4b','#ff9f43','#ffe66d','#49d17d','#45a3ff','#a55cff'].forEach((co,i)=>{this.ctx.fillStyle=co;this.ctx.fillRect(c.x+7,y+8+i*5,c.w-14,5)});this.ctx.restore()}for(const b of this.beacons){const pulse=.8+.18*Math.sin(t*.006+b.x);this.ctx.save();this.ctx.translate(b.x+27,b.y+46);this.ctx.shadowColor=b.on?'#3ce7d2':'#7d708a';this.ctx.shadowBlur=0;this.ctx.fillStyle=b.on?'#3ce7d2':'#665a78';this.ctx.beginPath();this.ctx.moveTo(0,-45);this.ctx.lineTo(25,0);this.ctx.lineTo(0,45);this.ctx.lineTo(-25,0);this.ctx.closePath();this.ctx.fill();if(b.on){this.ctx.globalAlpha=.25;this.ctx.scale(1.5*pulse,1.5*pulse);this.ctx.fill()}this.ctx.restore()}}
   drawEnemies(t){
     const c=this.ctx;QuestMasterArt.drawDefeats(c,t);
