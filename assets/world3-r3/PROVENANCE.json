@@ -1,0 +1,2618 @@
+{
+  "masters": 2,
+  "assets": [
+    {
+      "id": "trail-cabin",
+      "sheet": "alaska-research",
+      "rect": [
+        8,
+        120,
+        334,
+        158
+      ],
+      "w": 184,
+      "h": 112,
+      "role": "decorative",
+      "alpha": 190,
+      "largest": true,
+      "pivot": [
+        92,
+        108
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 6,
+        "top": 0,
+        "width": 325,
+        "height": 157
+      },
+      "backgroundPixelsRemoved": 13377,
+      "pngSha256": "2468fea4e3b2d1f3fce5ebb779c33218e2a4f88867b7487c4bf7d6f6804dd54e",
+      "nativeBytes": 39104,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "ranger-station",
+      "sheet": "alaska-research",
+      "rect": [
+        350,
+        39,
+        351,
+        240
+      ],
+      "w": 200,
+      "h": 152,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        100,
+        148
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 1,
+        "width": 346,
+        "height": 234
+      },
+      "backgroundPixelsRemoved": 21050,
+      "pngSha256": "5cf4f111cacc68f4367a2e5b7c145298d7a77cbec4a465d8011077ace13b817f",
+      "nativeBytes": 64796,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "research-station",
+      "sheet": "alaska-research",
+      "rect": [
+        700,
+        4,
+        326,
+        275
+      ],
+      "w": 192,
+      "h": 176,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        96,
+        172
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 8,
+        "top": 4,
+        "width": 316,
+        "height": 269
+      },
+      "backgroundPixelsRemoved": 30301,
+      "pngSha256": "840f1fccc7cfba8d7ed0819e38a28323b8a106c556b4a07d3a7355e67180f972",
+      "nativeBytes": 67285,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "industrial-shelter",
+      "sheet": "alaska-frontier",
+      "rect": [
+        810,
+        78,
+        218,
+        162
+      ],
+      "w": 152,
+      "h": 128,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        76,
+        124
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 218,
+        "height": 161
+      },
+      "backgroundPixelsRemoved": 7387,
+      "pngSha256": "b846ff1c8d5749c65bbafebd276f00dab6bee13f8923960799bbb8b523025e7e",
+      "nativeBytes": 40874,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "watch-tower",
+      "sheet": "alaska-frontier",
+      "rect": [
+        1011,
+        0,
+        139,
+        235
+      ],
+      "w": 80,
+      "h": 160,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        40,
+        156
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 8,
+        "width": 139,
+        "height": 227
+      },
+      "backgroundPixelsRemoved": 10309,
+      "pngSha256": "2b5f38abfdb9894bb6ac02716d7548cfa338bbd770adafeb67bdb1bb27d81f23",
+      "nativeBytes": 20732,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "relay-tower",
+      "sheet": "alaska-research",
+      "rect": [
+        1348,
+        296,
+        79,
+        111
+      ],
+      "w": 48,
+      "h": 96,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        24,
+        92
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 79,
+        "height": 110
+      },
+      "backgroundPixelsRemoved": 3776,
+      "pngSha256": "dfee75495899fad58d482a592023c9c3a6668285ae47b69eac6e46bad8b8deb7",
+      "nativeBytes": 4753,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "dish",
+      "sheet": "alaska-research",
+      "rect": [
+        1423,
+        280,
+        109,
+        127
+      ],
+      "w": 72,
+      "h": 88,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        36,
+        84
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 6,
+        "width": 105,
+        "height": 120
+      },
+      "backgroundPixelsRemoved": 7269,
+      "pngSha256": "1862d776ac2d59ebf414462cb76c7356e3fbd7705978b187d225093dc0cc2ce9",
+      "nativeBytes": 8700,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "windsock",
+      "sheet": "alaska-research",
+      "rect": [
+        1230,
+        298,
+        81,
+        111
+      ],
+      "w": 56,
+      "h": 88,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        28,
+        84
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 2,
+        "width": 81,
+        "height": 106
+      },
+      "backgroundPixelsRemoved": 5874,
+      "pngSha256": "98364553c1540fe222cf84baa0068e07b7385e2de4cc773153c859670117afcc",
+      "nativeBytes": 4152,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "supply-crate",
+      "sheet": "alaska-research",
+      "rect": [
+        1240,
+        735,
+        55,
+        56
+      ],
+      "w": 40,
+      "h": 40,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        20,
+        36
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 3,
+        "top": 6,
+        "width": 52,
+        "height": 40
+      },
+      "backgroundPixelsRemoved": 1186,
+      "pngSha256": "a56e05bd70d24e2328d7fed5e455f88f16043ef2240dfb92675888edd30a5d56",
+      "nativeBytes": 2521,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "supply-case",
+      "sheet": "alaska-research",
+      "rect": [
+        1297,
+        743,
+        63,
+        50
+      ],
+      "w": 48,
+      "h": 40,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        24,
+        36
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 1,
+        "width": 59,
+        "height": 34
+      },
+      "backgroundPixelsRemoved": 1692,
+      "pngSha256": "6c0393de1a118d3f661d398fd3ec245d453dfba767c01537e7d9b7b7c8da8299",
+      "nativeBytes": 2420,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "work-lantern",
+      "sheet": "alaska-research",
+      "rect": [
+        1401,
+        718,
+        36,
+        74
+      ],
+      "w": 24,
+      "h": 48,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        12,
+        44
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 4,
+        "width": 32,
+        "height": 61
+      },
+      "backgroundPixelsRemoved": 1238,
+      "pngSha256": "3b1fe0af162cd560b6385a5be4ff6fa3419ad3c855d23e88e02c5d4e3971a403",
+      "nativeBytes": 1445,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "alaska-sign",
+      "sheet": "alaska-research",
+      "rect": [
+        11,
+        708,
+        147,
+        109
+      ],
+      "w": 112,
+      "h": 88,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        56,
+        84
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 2,
+        "top": 0,
+        "width": 142,
+        "height": 106
+      },
+      "backgroundPixelsRemoved": 4330,
+      "pngSha256": "6e6d9c5feb98e3854a053d9cefddd0b2711721b37213a288e91b8a23cafe3766",
+      "nativeBytes": 20702,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "ice-warning",
+      "sheet": "alaska-research",
+      "rect": [
+        499,
+        721,
+        79,
+        76
+      ],
+      "w": 48,
+      "h": 56,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        24,
+        52
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 8,
+        "top": 0,
+        "width": 66,
+        "height": 76
+      },
+      "backgroundPixelsRemoved": 2880,
+      "pngSha256": "ead86dcc65ae49f659aaa211b531ef4af1c4f76a9b5de05a032564397c37a1ad",
+      "nativeBytes": 3835,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "pipeline-sign",
+      "sheet": "alaska-research",
+      "rect": [
+        581,
+        720,
+        139,
+        83
+      ],
+      "w": 88,
+      "h": 56,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        44,
+        52
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 3,
+        "top": 0,
+        "width": 134,
+        "height": 83
+      },
+      "backgroundPixelsRemoved": 4779,
+      "pngSha256": "a228c7c069d69dd9c5dc7f40488a096c23588a2824a003f6fbe4e9914a7fb117",
+      "nativeBytes": 7762,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "pride-flag",
+      "sheet": "alaska-research",
+      "rect": [
+        725,
+        706,
+        77,
+        105
+      ],
+      "w": 48,
+      "h": 80,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        24,
+        76
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 4,
+        "top": 1,
+        "width": 67,
+        "height": 97
+      },
+      "backgroundPixelsRemoved": 4956,
+      "pngSha256": "89bcc3a952d5f7b3abdbc34d3575b9fab5e90f95efd5da3193e99d00862c16a3",
+      "nativeBytes": 4015,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "trail-directions",
+      "sheet": "alaska-research",
+      "rect": [
+        164,
+        696,
+        152,
+        122
+      ],
+      "w": 88,
+      "h": 88,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        44,
+        84
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 3,
+        "top": 0,
+        "width": 149,
+        "height": 119
+      },
+      "backgroundPixelsRemoved": 5096,
+      "pngSha256": "ffeb5d2cc22d9c87392d412d2dcc4dc1f204936927db1be4c4048d6b4bf1f63f",
+      "nativeBytes": 12846,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "snow-cap",
+      "sheet": "alaska-frontier",
+      "rect": [
+        17,
+        384,
+        140,
+        19
+      ],
+      "w": 128,
+      "h": 12,
+      "role": "cap",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 140,
+        "height": 19
+      },
+      "backgroundPixelsRemoved": 44,
+      "pngSha256": "72c6e0421075ac51512fb97244657be74790d3983a5f1d1dcb3b6c03662105d2",
+      "nativeBytes": 2801,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "rock-cap",
+      "sheet": "alaska-research",
+      "rect": [
+        148,
+        427,
+        123,
+        20
+      ],
+      "w": 128,
+      "h": 12,
+      "role": "cap",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 123,
+        "height": 20
+      },
+      "backgroundPixelsRemoved": 32,
+      "pngSha256": "c20e0f70d7518fd040c3a245b22f740f439469ef283d14357139e7a0ed9a1a7c",
+      "nativeBytes": 2797,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "ice-cap",
+      "sheet": "alaska-research",
+      "rect": [
+        529,
+        427,
+        102,
+        17
+      ],
+      "w": 128,
+      "h": 12,
+      "role": "cap",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 102,
+        "height": 17
+      },
+      "backgroundPixelsRemoved": 21,
+      "pngSha256": "8d6428bc109a695bf6d0a1f7769c697ebf1940cee52539f90e519df7c1e4f329",
+      "nativeBytes": 2588,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "timber-cap",
+      "sheet": "alaska-research",
+      "rect": [
+        1067,
+        427,
+        116,
+        17
+      ],
+      "w": 128,
+      "h": 12,
+      "role": "cap",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 116,
+        "height": 17
+      },
+      "backgroundPixelsRemoved": 0,
+      "pngSha256": "74daf36ba544d2b82c351798637dde0267d23cbfe1775c166208d4df4d8d6662",
+      "nativeBytes": 3456,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "steel-cap",
+      "sheet": "alaska-research",
+      "rect": [
+        1202,
+        425,
+        111,
+        18
+      ],
+      "w": 128,
+      "h": 12,
+      "role": "cap",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 110,
+        "height": 18
+      },
+      "backgroundPixelsRemoved": 63,
+      "pngSha256": "5181879941dec288e90142525026e589e7ca2f5964f327c9d1973b1046ba80ae",
+      "nativeBytes": 3095,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "rock-face-a",
+      "sheet": "alaska-frontier",
+      "rect": [
+        21,
+        407,
+        134,
+        35
+      ],
+      "w": 128,
+      "h": 96,
+      "role": "tile",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 134,
+        "height": 35
+      },
+      "backgroundPixelsRemoved": 0,
+      "pngSha256": "df59c3018d67dbf39cfbbbab70eeff32db794e76b81a8776472937599f0268c9",
+      "nativeBytes": 37071,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "rock-face-b",
+      "sheet": "alaska-research",
+      "rect": [
+        150,
+        449,
+        120,
+        42
+      ],
+      "w": 128,
+      "h": 96,
+      "role": "tile",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 120,
+        "height": 42
+      },
+      "backgroundPixelsRemoved": 0,
+      "pngSha256": "cebe4bf35d6abd4678392b834719fb37b32b490d566941e1e7c151eb73879290",
+      "nativeBytes": 36536,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "ice-face",
+      "sheet": "alaska-research",
+      "rect": [
+        534,
+        447,
+        91,
+        44
+      ],
+      "w": 128,
+      "h": 96,
+      "role": "tile",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 91,
+        "height": 44
+      },
+      "backgroundPixelsRemoved": 0,
+      "pngSha256": "f82b282481e03517dc061b831e95fa37e8aed50e3c799f65e614eb0f8986922d",
+      "nativeBytes": 38809,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "ice-cliff",
+      "sheet": "alaska-research",
+      "rect": [
+        768,
+        427,
+        124,
+        130
+      ],
+      "w": 128,
+      "h": 144,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        64,
+        140
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 124,
+        "height": 130
+      },
+      "backgroundPixelsRemoved": 855,
+      "pngSha256": "1e7bd7874020bc47439c0ebab28eb690bb6cd4fc53568635bf0f03cae47e5d54",
+      "nativeBytes": 46365,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "ice-cave",
+      "sheet": "alaska-research",
+      "rect": [
+        1278,
+        490,
+        199,
+        112
+      ],
+      "w": 192,
+      "h": 112,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        96,
+        108
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 199,
+        "height": 104
+      },
+      "backgroundPixelsRemoved": 5985,
+      "pngSha256": "eb2d2de617e97eff893dcd74e213ef2b4e3074ba9ceb1c854b51df8f15ef8f5c",
+      "nativeBytes": 46069,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "glacier-arch",
+      "sheet": "alaska-frontier",
+      "rect": [
+        268,
+        247,
+        223,
+        125
+      ],
+      "w": 192,
+      "h": 120,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        96,
+        116
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 219,
+        "height": 120
+      },
+      "backgroundPixelsRemoved": 9100,
+      "pngSha256": "47e0a20f92c1ec98cf9ebf9e73aaa074d7d45591cfc9928ece489a903e7e8ffb",
+      "nativeBytes": 42998,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "frozen-falls",
+      "sheet": "alaska-frontier",
+      "rect": [
+        494,
+        254,
+        237,
+        120
+      ],
+      "w": 200,
+      "h": 112,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        100,
+        108
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 2,
+        "top": 3,
+        "width": 235,
+        "height": 113
+      },
+      "backgroundPixelsRemoved": 3501,
+      "pngSha256": "9d87371936fdd63f409680ad1fa97ac569a605a0ef0cf315591111eb7d4f2874",
+      "nativeBytes": 51531,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "rock-arch",
+      "sheet": "alaska-frontier",
+      "rect": [
+        745,
+        253,
+        118,
+        120
+      ],
+      "w": 104,
+      "h": 112,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        52,
+        108
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 116,
+        "height": 115
+      },
+      "backgroundPixelsRemoved": 1751,
+      "pngSha256": "4eac0a25e1d67cddbf7ab1825bb7313c6b46f9ac9e5f67baa62d90268de2e4a4",
+      "nativeBytes": 28581,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "crystal-cluster",
+      "sheet": "alaska-frontier",
+      "rect": [
+        871,
+        249,
+        111,
+        120
+      ],
+      "w": 80,
+      "h": 104,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        40,
+        100
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 1,
+        "width": 108,
+        "height": 117
+      },
+      "backgroundPixelsRemoved": 5219,
+      "pngSha256": "4272c29f96c168a913bbe4a8c9b692504a2bd649e1a1dacc34590bef440750b4",
+      "nativeBytes": 11703,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "timber-support",
+      "sheet": "alaska-research",
+      "rect": [
+        917,
+        514,
+        136,
+        69
+      ],
+      "w": 96,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        48,
+        60
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 1,
+        "top": 0,
+        "width": 129,
+        "height": 65
+      },
+      "backgroundPixelsRemoved": 5086,
+      "pngSha256": "d634bbb0c01066def8e1a07bf376bb72395fc450b8ff7bb7767172040aeb7f14",
+      "nativeBytes": 7106,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "steel-support",
+      "sheet": "alaska-research",
+      "rect": [
+        1071,
+        515,
+        96,
+        63
+      ],
+      "w": 80,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        40,
+        60
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 90,
+        "height": 63
+      },
+      "backgroundPixelsRemoved": 2468,
+      "pngSha256": "a2f384f5dbca0c6da1dce3bc59e2e4fb909e1503074107b259cc62bc4a5b7a4d",
+      "nativeBytes": 8055,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "timber-rail",
+      "sheet": "alaska-research",
+      "rect": [
+        741,
+        306,
+        168,
+        100
+      ],
+      "w": 144,
+      "h": 80,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        72,
+        76
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 2,
+        "top": 0,
+        "width": 164,
+        "height": 100
+      },
+      "backgroundPixelsRemoved": 9196,
+      "pngSha256": "741e12f585ccda9c2e96c76a7820d587a3d8175b5b8802ef02ffadfd7fc51140",
+      "nativeBytes": 14089,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "rope-rail",
+      "sheet": "alaska-research",
+      "rect": [
+        924,
+        300,
+        217,
+        106
+      ],
+      "w": 160,
+      "h": 80,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        80,
+        76
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 217,
+        "height": 106
+      },
+      "backgroundPixelsRemoved": 14945,
+      "pngSha256": "132fed40a232bbcc0b619b440523fff3220e4a76ecd992a98a41db674686a571",
+      "nativeBytes": 13560,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "steel-fence",
+      "sheet": "alaska-research",
+      "rect": [
+        1060,
+        720,
+        112,
+        79
+      ],
+      "w": 80,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        40,
+        60
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 112,
+        "height": 79
+      },
+      "backgroundPixelsRemoved": 5330,
+      "pngSha256": "5b10202e0bd688af5d043648abcf968f911597c20881344dc12d534b7a3d409a",
+      "nativeBytes": 5078,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "pipeline",
+      "sheet": "alaska-frontier",
+      "rect": [
+        14,
+        531,
+        218,
+        70
+      ],
+      "w": 192,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        96,
+        60
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 3,
+        "top": 0,
+        "width": 215,
+        "height": 65
+      },
+      "backgroundPixelsRemoved": 6550,
+      "pngSha256": "8d0bf1e00de6d7f56f3e37c9bb7f356ead3e46217e1f996546ae80f31536f67b",
+      "nativeBytes": 21415,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "valve-pipe",
+      "sheet": "alaska-frontier",
+      "rect": [
+        236,
+        529,
+        240,
+        73
+      ],
+      "w": 160,
+      "h": 72,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        80,
+        68
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 236,
+        "height": 66
+      },
+      "backgroundPixelsRemoved": 9833,
+      "pngSha256": "12f7ac898251e47caa053dd31ceb0c00fb57b996bbb5c5fa9f1e674910e07fc5",
+      "nativeBytes": 10971,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "pipe-elbow",
+      "sheet": "alaska-research",
+      "rect": [
+        1182,
+        513,
+        87,
+        80
+      ],
+      "w": 64,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        32,
+        60
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 82,
+        "height": 64
+      },
+      "backgroundPixelsRemoved": 4509,
+      "pngSha256": "f56f3287a3276696776c972ef7a25cc40343c2df23fe59ab3223f79d0fcd8746",
+      "nativeBytes": 4063,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "generator",
+      "sheet": "alaska-frontier",
+      "rect": [
+        1097,
+        542,
+        44,
+        54
+      ],
+      "w": 40,
+      "h": 48,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        20,
+        44
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 44,
+        "height": 50
+      },
+      "backgroundPixelsRemoved": 404,
+      "pngSha256": "2bd842fa40d1a9e7d58c493155205bff0b2cd7a5af97065d15c931e6653a47a0",
+      "nativeBytes": 3619,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "steel-barrel",
+      "sheet": "alaska-frontier",
+      "rect": [
+        1147,
+        534,
+        35,
+        59
+      ],
+      "w": 32,
+      "h": 48,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        16,
+        44
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 4,
+        "top": 3,
+        "width": 31,
+        "height": 55
+      },
+      "backgroundPixelsRemoved": 587,
+      "pngSha256": "c6b0db2ed12deb88bb03d538cfbd9a7481d8a14d95b65942ddcbb7d4f03d32bc",
+      "nativeBytes": 2786,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "wood-crate",
+      "sheet": "alaska-frontier",
+      "rect": [
+        644,
+        538,
+        70,
+        65
+      ],
+      "w": 56,
+      "h": 56,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        28,
+        52
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 70,
+        "height": 61
+      },
+      "backgroundPixelsRemoved": 383,
+      "pngSha256": "e60c061e8a5703a7d058dc0ed72a8720c2598bfcf28a6657029710b1a7fbf0fe",
+      "nativeBytes": 6657,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "snow-log",
+      "sheet": "alaska-research",
+      "rect": [
+        1141,
+        606,
+        135,
+        75
+      ],
+      "w": 104,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        52,
+        60
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 9,
+        "width": 128,
+        "height": 66
+      },
+      "backgroundPixelsRemoved": 3448,
+      "pngSha256": "ab98169e62a2a403affeb5d07be2bc9a622f17f9905dcd44ee3e421f51ab2f28",
+      "nativeBytes": 12526,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "snow-stump",
+      "sheet": "alaska-research",
+      "rect": [
+        1299,
+        612,
+        71,
+        65
+      ],
+      "w": 48,
+      "h": 48,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        24,
+        44
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 1,
+        "width": 71,
+        "height": 64
+      },
+      "backgroundPixelsRemoved": 1309,
+      "pngSha256": "1204b856b0d52726da94df468a0c5087f2d1d8c2bd6509e03caf10c3e9cf6e62",
+      "nativeBytes": 3608,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "boulder-a",
+      "sheet": "alaska-research",
+      "rect": [
+        297,
+        513,
+        64,
+        47
+      ],
+      "w": 64,
+      "h": 48,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        32,
+        44
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 47
+      },
+      "backgroundPixelsRemoved": 717,
+      "pngSha256": "cb90389f88bc1535e412b2b2f3966c692f6953b4807d9a394483cb733c52fce6",
+      "nativeBytes": 5555,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "boulder-b",
+      "sheet": "alaska-research",
+      "rect": [
+        433,
+        506,
+        91,
+        62
+      ],
+      "w": 80,
+      "h": 56,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        40,
+        52
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 7,
+        "top": 6,
+        "width": 84,
+        "height": 49
+      },
+      "backgroundPixelsRemoved": 2502,
+      "pngSha256": "1220b6ba9c094e064b8ebb216440923a8aa2c0ddd0afce849fb93ef0cb897976",
+      "nativeBytes": 7466,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "boulder-c",
+      "sheet": "alaska-research",
+      "rect": [
+        940,
+        603,
+        121,
+        83
+      ],
+      "w": 104,
+      "h": 72,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        52,
+        68
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 121,
+        "height": 73
+      },
+      "backgroundPixelsRemoved": 4286,
+      "pngSha256": "89f0f96e18f61c3414cd54f8d893446265430485db11d694cfce6f60bcce0999",
+      "nativeBytes": 11950,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "snow-spruce-a",
+      "sheet": "alaska-research",
+      "rect": [
+        19,
+        564,
+        106,
+        123
+      ],
+      "w": 72,
+      "h": 112,
+      "role": "decorative",
+      "alpha": 190,
+      "largest": true,
+      "pivot": [
+        36,
+        108
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 106,
+        "height": 120
+      },
+      "backgroundPixelsRemoved": 4708,
+      "pngSha256": "276302ed3704b3a950769776bd6ba1959da235e0c32b63e6e9236598c988a313",
+      "nativeBytes": 10571,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "snow-spruce-b",
+      "sheet": "alaska-frontier",
+      "rect": [
+        99,
+        615,
+        75,
+        145
+      ],
+      "w": 64,
+      "h": 136,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        32,
+        132
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 71,
+        "height": 145
+      },
+      "backgroundPixelsRemoved": 5389,
+      "pngSha256": "1c9df769ea9dd722737e75f21956d8da6064dbc5ecebf32170be0006ab8d70c6",
+      "nativeBytes": 11768,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "snow-spruce-c",
+      "sheet": "alaska-frontier",
+      "rect": [
+        176,
+        619,
+        60,
+        139
+      ],
+      "w": 56,
+      "h": 128,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        28,
+        124
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 11,
+        "width": 60,
+        "height": 128
+      },
+      "backgroundPixelsRemoved": 3457,
+      "pngSha256": "4125681f1abb3443e3c0e607425189a6977ae83c2da1f4797394df71f4afc85d",
+      "nativeBytes": 10757,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "bare-tree",
+      "sheet": "alaska-research",
+      "rect": [
+        311,
+        583,
+        68,
+        100
+      ],
+      "w": 48,
+      "h": 88,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        24,
+        84
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 100
+      },
+      "backgroundPixelsRemoved": 5463,
+      "pngSha256": "4c1a916c864394d8a0150a22c19192f868e26bdeda06c9cf8550c2c6c4eb344b",
+      "nativeBytes": 1836,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "winter-shrub",
+      "sheet": "alaska-research",
+      "rect": [
+        382,
+        623,
+        56,
+        61
+      ],
+      "w": 48,
+      "h": 56,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        24,
+        52
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 4,
+        "top": 0,
+        "width": 52,
+        "height": 61
+      },
+      "backgroundPixelsRemoved": 1248,
+      "pngSha256": "83a722349a2ec0f61b786d68c93e2a38c919c2da556e3177174b4dc3e8387f3b",
+      "nativeBytes": 4548,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "red-berries",
+      "sheet": "alaska-research",
+      "rect": [
+        627,
+        614,
+        99,
+        75
+      ],
+      "w": 80,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        40,
+        60
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 99,
+        "height": 69
+      },
+      "backgroundPixelsRemoved": 3098,
+      "pngSha256": "e9ba4e944c538199e09ea3c1e1412f8801664e6c1948def554f9485d855941d1",
+      "nativeBytes": 8181,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "gold-shrub",
+      "sheet": "alaska-research",
+      "rect": [
+        733,
+        615,
+        78,
+        71
+      ],
+      "w": 64,
+      "h": 64,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        32,
+        60
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 2,
+        "width": 78,
+        "height": 63
+      },
+      "backgroundPixelsRemoved": 1690,
+      "pngSha256": "2a860d4aeee1ffd184120cfe7906d5327cbabc264f8737b2151cf676a0291e21",
+      "nativeBytes": 6791,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "frost-shrub",
+      "sheet": "alaska-research",
+      "rect": [
+        1380,
+        614,
+        152,
+        76
+      ],
+      "w": 112,
+      "h": 56,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        56,
+        52
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 9,
+        "top": 0,
+        "width": 132,
+        "height": 64
+      },
+      "backgroundPixelsRemoved": 7071,
+      "pngSha256": "c12cf1e36ce60a1821cb403faa093d5bc3319433472c1bbede898b2083e3be29",
+      "nativeBytes": 8814,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "snow-timber",
+      "sheet": "alaska-frontier",
+      "rect": [
+        1195,
+        535,
+        143,
+        64
+      ],
+      "w": 112,
+      "h": 56,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        56,
+        52
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 4,
+        "top": 2,
+        "width": 122,
+        "height": 54
+      },
+      "backgroundPixelsRemoved": 2886,
+      "pngSha256": "fe9456acdc2a615e7a19225a8997bfbad6f61f861e04db16827b13409c2e5506",
+      "nativeBytes": 14441,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "camp-tent",
+      "sheet": "alaska-frontier",
+      "rect": [
+        993,
+        247,
+        218,
+        128
+      ],
+      "w": 152,
+      "h": 96,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        76,
+        92
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 218,
+        "height": 124
+      },
+      "backgroundPixelsRemoved": 9825,
+      "pngSha256": "7b668ad2c8f2d2a5c44b71fab4763c89ba604f705d7b8f8f863df79287d0ae72",
+      "nativeBytes": 26846,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "sled",
+      "sheet": "alaska-frontier",
+      "rect": [
+        1286,
+        299,
+        141,
+        62
+      ],
+      "w": 104,
+      "h": 48,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        52,
+        44
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 3,
+        "width": 133,
+        "height": 59
+      },
+      "backgroundPixelsRemoved": 3453,
+      "pngSha256": "84df6c1abfca717a473dd71c07ed43d880d7577e4692c5445da735e3a4d7f591",
+      "nativeBytes": 8528,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "snow-drift",
+      "sheet": "alaska-frontier",
+      "rect": [
+        730,
+        398,
+        104,
+        47
+      ],
+      "w": 112,
+      "h": 32,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        56,
+        28
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 95,
+        "height": 39
+      },
+      "backgroundPixelsRemoved": 2907,
+      "pngSha256": "05d2d7f90f1aa058cb404e13b871e1b724f1f2eb6e3be9adf6e151a4479cb657",
+      "nativeBytes": 2638,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "aurora-curtain",
+      "sheet": "alaska-frontier",
+      "rect": [
+        328,
+        871,
+        287,
+        77
+      ],
+      "w": 256,
+      "h": 80,
+      "role": "sky",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 287,
+        "height": 77
+      },
+      "backgroundPixelsRemoved": 0,
+      "pngSha256": "5b719aa075a131a9bd424bb241889f63a50d773724a47b44b5c96829fd82ffbd",
+      "nativeBytes": 62684,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "water",
+      "sheet": "alaska-research",
+      "rect": [
+        547,
+        958,
+        56,
+        49
+      ],
+      "w": 96,
+      "h": 48,
+      "role": "reflection",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 49
+      },
+      "backgroundPixelsRemoved": 0,
+      "pngSha256": "652c2fff26ddd3cf4f662204cd2fae1c7f7ca79baf034f8a296fe84d68f55ddb",
+      "nativeBytes": 15671,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "snow-specks",
+      "sheet": "alaska-research",
+      "rect": [
+        554,
+        858,
+        54,
+        55
+      ],
+      "w": 64,
+      "h": 64,
+      "role": "particles",
+      "alpha": 190,
+      "pivot": [
+        0,
+        0
+      ],
+      "masterSha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01",
+      "tightSource": {
+        "left": 6,
+        "top": 28,
+        "width": 38,
+        "height": 5
+      },
+      "backgroundPixelsRemoved": 2951,
+      "pngSha256": "212cd54b46d9420ccd815661640639101b01c5cd78aa5a2ac7213b44392a56fa",
+      "nativeBytes": 232,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    },
+    {
+      "id": "valve-wheel",
+      "sheet": "alaska-frontier",
+      "rect": [
+        298,
+        531,
+        32,
+        31
+      ],
+      "w": 32,
+      "h": 32,
+      "role": "decorative",
+      "alpha": 190,
+      "pivot": [
+        16,
+        28
+      ],
+      "masterSha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec",
+      "tightSource": {
+        "left": 0,
+        "top": 1,
+        "width": 32,
+        "height": 30
+      },
+      "backgroundPixelsRemoved": 354,
+      "pngSha256": "4a5bbf8877fea54d4a9533c540442468a801efda89de6263bee599cee5ce5486",
+      "nativeBytes": 1360,
+      "method": "Uniform native preparation from supplied pixels; caps preserve ends and repeat interior"
+    }
+  ],
+  "derivedAnimations": [
+    {
+      "id": "work-lantern-f0",
+      "w": 24,
+      "h": 48,
+      "pivot": [
+        12,
+        44
+      ],
+      "animation": {
+        "base": "work-lantern",
+        "kind": "light",
+        "frame": 0
+      }
+    },
+    {
+      "id": "work-lantern-f1",
+      "w": 24,
+      "h": 48,
+      "pivot": [
+        12,
+        44
+      ],
+      "animation": {
+        "base": "work-lantern",
+        "kind": "light",
+        "frame": 1
+      }
+    },
+    {
+      "id": "work-lantern-f2",
+      "w": 24,
+      "h": 48,
+      "pivot": [
+        12,
+        44
+      ],
+      "animation": {
+        "base": "work-lantern",
+        "kind": "light",
+        "frame": 2
+      }
+    },
+    {
+      "id": "work-lantern-f3",
+      "w": 24,
+      "h": 48,
+      "pivot": [
+        12,
+        44
+      ],
+      "animation": {
+        "base": "work-lantern",
+        "kind": "light",
+        "frame": 3
+      }
+    },
+    {
+      "id": "work-lantern-f4",
+      "w": 24,
+      "h": 48,
+      "pivot": [
+        12,
+        44
+      ],
+      "animation": {
+        "base": "work-lantern",
+        "kind": "light",
+        "frame": 4
+      }
+    },
+    {
+      "id": "work-lantern-f5",
+      "w": 24,
+      "h": 48,
+      "pivot": [
+        12,
+        44
+      ],
+      "animation": {
+        "base": "work-lantern",
+        "kind": "light",
+        "frame": 5
+      }
+    },
+    {
+      "id": "work-lantern-f6",
+      "w": 24,
+      "h": 48,
+      "pivot": [
+        12,
+        44
+      ],
+      "animation": {
+        "base": "work-lantern",
+        "kind": "light",
+        "frame": 6
+      }
+    },
+    {
+      "id": "work-lantern-f7",
+      "w": 24,
+      "h": 48,
+      "pivot": [
+        12,
+        44
+      ],
+      "animation": {
+        "base": "work-lantern",
+        "kind": "light",
+        "frame": 7
+      }
+    },
+    {
+      "id": "relay-tower-f0",
+      "w": 48,
+      "h": 96,
+      "pivot": [
+        24,
+        92
+      ],
+      "animation": {
+        "base": "relay-tower",
+        "kind": "light",
+        "frame": 0
+      }
+    },
+    {
+      "id": "relay-tower-f1",
+      "w": 48,
+      "h": 96,
+      "pivot": [
+        24,
+        92
+      ],
+      "animation": {
+        "base": "relay-tower",
+        "kind": "light",
+        "frame": 1
+      }
+    },
+    {
+      "id": "relay-tower-f2",
+      "w": 48,
+      "h": 96,
+      "pivot": [
+        24,
+        92
+      ],
+      "animation": {
+        "base": "relay-tower",
+        "kind": "light",
+        "frame": 2
+      }
+    },
+    {
+      "id": "relay-tower-f3",
+      "w": 48,
+      "h": 96,
+      "pivot": [
+        24,
+        92
+      ],
+      "animation": {
+        "base": "relay-tower",
+        "kind": "light",
+        "frame": 3
+      }
+    },
+    {
+      "id": "relay-tower-f4",
+      "w": 48,
+      "h": 96,
+      "pivot": [
+        24,
+        92
+      ],
+      "animation": {
+        "base": "relay-tower",
+        "kind": "light",
+        "frame": 4
+      }
+    },
+    {
+      "id": "relay-tower-f5",
+      "w": 48,
+      "h": 96,
+      "pivot": [
+        24,
+        92
+      ],
+      "animation": {
+        "base": "relay-tower",
+        "kind": "light",
+        "frame": 5
+      }
+    },
+    {
+      "id": "relay-tower-f6",
+      "w": 48,
+      "h": 96,
+      "pivot": [
+        24,
+        92
+      ],
+      "animation": {
+        "base": "relay-tower",
+        "kind": "light",
+        "frame": 6
+      }
+    },
+    {
+      "id": "relay-tower-f7",
+      "w": 48,
+      "h": 96,
+      "pivot": [
+        24,
+        92
+      ],
+      "animation": {
+        "base": "relay-tower",
+        "kind": "light",
+        "frame": 7
+      }
+    },
+    {
+      "id": "snow-spruce-a-f0",
+      "w": 72,
+      "h": 112,
+      "pivot": [
+        36,
+        108
+      ],
+      "animation": {
+        "base": "snow-spruce-a",
+        "kind": "palm",
+        "frame": 0
+      }
+    },
+    {
+      "id": "snow-spruce-a-f1",
+      "w": 72,
+      "h": 112,
+      "pivot": [
+        36,
+        108
+      ],
+      "animation": {
+        "base": "snow-spruce-a",
+        "kind": "palm",
+        "frame": 1
+      }
+    },
+    {
+      "id": "snow-spruce-a-f2",
+      "w": 72,
+      "h": 112,
+      "pivot": [
+        36,
+        108
+      ],
+      "animation": {
+        "base": "snow-spruce-a",
+        "kind": "palm",
+        "frame": 2
+      }
+    },
+    {
+      "id": "snow-spruce-a-f3",
+      "w": 72,
+      "h": 112,
+      "pivot": [
+        36,
+        108
+      ],
+      "animation": {
+        "base": "snow-spruce-a",
+        "kind": "palm",
+        "frame": 3
+      }
+    },
+    {
+      "id": "snow-spruce-a-f4",
+      "w": 72,
+      "h": 112,
+      "pivot": [
+        36,
+        108
+      ],
+      "animation": {
+        "base": "snow-spruce-a",
+        "kind": "palm",
+        "frame": 4
+      }
+    },
+    {
+      "id": "snow-spruce-a-f5",
+      "w": 72,
+      "h": 112,
+      "pivot": [
+        36,
+        108
+      ],
+      "animation": {
+        "base": "snow-spruce-a",
+        "kind": "palm",
+        "frame": 5
+      }
+    },
+    {
+      "id": "snow-spruce-a-f6",
+      "w": 72,
+      "h": 112,
+      "pivot": [
+        36,
+        108
+      ],
+      "animation": {
+        "base": "snow-spruce-a",
+        "kind": "palm",
+        "frame": 6
+      }
+    },
+    {
+      "id": "snow-spruce-a-f7",
+      "w": 72,
+      "h": 112,
+      "pivot": [
+        36,
+        108
+      ],
+      "animation": {
+        "base": "snow-spruce-a",
+        "kind": "palm",
+        "frame": 7
+      }
+    },
+    {
+      "id": "windsock-f0",
+      "w": 56,
+      "h": 88,
+      "pivot": [
+        28,
+        84
+      ],
+      "animation": {
+        "base": "windsock",
+        "kind": "flag",
+        "frame": 0
+      }
+    },
+    {
+      "id": "windsock-f1",
+      "w": 56,
+      "h": 88,
+      "pivot": [
+        28,
+        84
+      ],
+      "animation": {
+        "base": "windsock",
+        "kind": "flag",
+        "frame": 1
+      }
+    },
+    {
+      "id": "windsock-f2",
+      "w": 56,
+      "h": 88,
+      "pivot": [
+        28,
+        84
+      ],
+      "animation": {
+        "base": "windsock",
+        "kind": "flag",
+        "frame": 2
+      }
+    },
+    {
+      "id": "windsock-f3",
+      "w": 56,
+      "h": 88,
+      "pivot": [
+        28,
+        84
+      ],
+      "animation": {
+        "base": "windsock",
+        "kind": "flag",
+        "frame": 3
+      }
+    },
+    {
+      "id": "windsock-f4",
+      "w": 56,
+      "h": 88,
+      "pivot": [
+        28,
+        84
+      ],
+      "animation": {
+        "base": "windsock",
+        "kind": "flag",
+        "frame": 4
+      }
+    },
+    {
+      "id": "windsock-f5",
+      "w": 56,
+      "h": 88,
+      "pivot": [
+        28,
+        84
+      ],
+      "animation": {
+        "base": "windsock",
+        "kind": "flag",
+        "frame": 5
+      }
+    },
+    {
+      "id": "windsock-f6",
+      "w": 56,
+      "h": 88,
+      "pivot": [
+        28,
+        84
+      ],
+      "animation": {
+        "base": "windsock",
+        "kind": "flag",
+        "frame": 6
+      }
+    },
+    {
+      "id": "windsock-f7",
+      "w": 56,
+      "h": 88,
+      "pivot": [
+        28,
+        84
+      ],
+      "animation": {
+        "base": "windsock",
+        "kind": "flag",
+        "frame": 7
+      }
+    },
+    {
+      "id": "water-f0",
+      "w": 96,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 0
+      }
+    },
+    {
+      "id": "water-f1",
+      "w": 96,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 1
+      }
+    },
+    {
+      "id": "water-f2",
+      "w": 96,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 2
+      }
+    },
+    {
+      "id": "water-f3",
+      "w": 96,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 3
+      }
+    },
+    {
+      "id": "water-f4",
+      "w": 96,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 4
+      }
+    },
+    {
+      "id": "water-f5",
+      "w": 96,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 5
+      }
+    },
+    {
+      "id": "water-f6",
+      "w": 96,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 6
+      }
+    },
+    {
+      "id": "water-f7",
+      "w": 96,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "water",
+        "kind": "reflection",
+        "frame": 7
+      }
+    },
+    {
+      "id": "aurora-curtain-f0",
+      "w": 256,
+      "h": 80,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "aurora-curtain",
+        "kind": "curtain",
+        "frame": 0
+      }
+    },
+    {
+      "id": "aurora-curtain-f1",
+      "w": 256,
+      "h": 80,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "aurora-curtain",
+        "kind": "curtain",
+        "frame": 1
+      }
+    },
+    {
+      "id": "aurora-curtain-f2",
+      "w": 256,
+      "h": 80,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "aurora-curtain",
+        "kind": "curtain",
+        "frame": 2
+      }
+    },
+    {
+      "id": "aurora-curtain-f3",
+      "w": 256,
+      "h": 80,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "aurora-curtain",
+        "kind": "curtain",
+        "frame": 3
+      }
+    },
+    {
+      "id": "aurora-curtain-f4",
+      "w": 256,
+      "h": 80,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "aurora-curtain",
+        "kind": "curtain",
+        "frame": 4
+      }
+    },
+    {
+      "id": "aurora-curtain-f5",
+      "w": 256,
+      "h": 80,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "aurora-curtain",
+        "kind": "curtain",
+        "frame": 5
+      }
+    },
+    {
+      "id": "aurora-curtain-f6",
+      "w": 256,
+      "h": 80,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "aurora-curtain",
+        "kind": "curtain",
+        "frame": 6
+      }
+    },
+    {
+      "id": "aurora-curtain-f7",
+      "w": 256,
+      "h": 80,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "aurora-curtain",
+        "kind": "curtain",
+        "frame": 7
+      }
+    },
+    {
+      "id": "snow-specks-f0",
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "snow-specks",
+        "kind": "snow",
+        "frame": 0
+      }
+    },
+    {
+      "id": "snow-specks-f1",
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "snow-specks",
+        "kind": "snow",
+        "frame": 1
+      }
+    },
+    {
+      "id": "snow-specks-f2",
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "snow-specks",
+        "kind": "snow",
+        "frame": 2
+      }
+    },
+    {
+      "id": "snow-specks-f3",
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "snow-specks",
+        "kind": "snow",
+        "frame": 3
+      }
+    },
+    {
+      "id": "snow-specks-f4",
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "snow-specks",
+        "kind": "snow",
+        "frame": 4
+      }
+    },
+    {
+      "id": "snow-specks-f5",
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "snow-specks",
+        "kind": "snow",
+        "frame": 5
+      }
+    },
+    {
+      "id": "snow-specks-f6",
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "snow-specks",
+        "kind": "snow",
+        "frame": 6
+      }
+    },
+    {
+      "id": "snow-specks-f7",
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0,
+        0
+      ],
+      "animation": {
+        "base": "snow-specks",
+        "kind": "snow",
+        "frame": 7
+      }
+    }
+  ],
+  "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "count": 111,
+    "decodedBytes": 4194304
+  },
+  "exclusions": [
+    "Dogs/wolves, snowmobiles, new mining location and ladders excluded as gameplay; only existing encounter layout used",
+    "Supplied differing aurora/snow/water panels treated as reference; genuine loops derive one coherent sample"
+  ],
+  "sourceMasters": [
+    {
+      "id": "alaska-frontier",
+      "source": "/Users/williamzakrajshek/Development-Recovery/3Dudes1Quest-v41a-3826bf9-20270101/revision3/owner-art-inbox/4192b7e3-a537-412a-bf94-6bf8aefb7755.png",
+      "preserved": "/Users/williamzakrajshek/Development-Recovery/3Dudes1Quest-v41a-3826bf9-20270101/revision3/alaska-integration/masters/alaska-frontier.png",
+      "bytes": 3689005,
+      "sha256": "af2d2186ff5259b4e37860d3ae58cdd7e0085c2cff1aef37d63a870471dcb6ec"
+    },
+    {
+      "id": "alaska-research",
+      "source": "/Users/williamzakrajshek/Development-Recovery/3Dudes1Quest-v41a-3826bf9-20270101/revision3/owner-art-inbox/a893728c-1a20-4f63-97d9-6872116a24a5.png",
+      "preserved": "/Users/williamzakrajshek/Development-Recovery/3Dudes1Quest-v41a-3826bf9-20270101/revision3/alaska-integration/masters/alaska-research.png",
+      "bytes": 3281581,
+      "sha256": "cd074520233264acf22488236f91a390df93a9d1662ebaf54c42817f69f2fd01"
+    }
+  ],
+  "auroraPreparation": "Complete authored sky-curtain sample with feathered edges and screen compositing; no destructive colour key or cycling unrelated panels."
+}

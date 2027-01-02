@@ -64,11 +64,11 @@
    }
   }
   function drawPipeline(){const p=s.encounters.pipeline;if(player.x<2400||player.x>6200)return;
-   QuestMaterials.slab(ctx,3320,520,1080,32,'steel');for(let x=3340;x<4400;x+=100){ctx.fillStyle='#536a77';ctx.fillRect(x,520,12,100)}
-   for(const v of valves){ctx.fillStyle=v.hp?'#b82b58':'#2ca878';ctx.fillRect(v.x,v.y,v.w,v.h);ctx.strokeStyle='#ffe7a7';ctx.lineWidth=6;ctx.strokeRect(v.x+10,v.y+12,40,40);label(v.hp?'VALVE '+v.hp+'/2':'SEALED',v.x+30,v.y-16,16,v.hp?'#ffdda0':'#96ffc0');}
+   if(!window.QuestAlaskaArt?.loaded()){QuestMaterials.slab(ctx,3320,520,1080,32,'steel');for(let x=3340;x<4400;x+=100){ctx.fillStyle='#536a77';ctx.fillRect(x,520,12,100)}}
+   for(const v of valves){if(!window.QuestAlaskaArt?.valve(ctx,v,clock.time)){ctx.fillStyle=v.hp?'#b82b58':'#2ca878';ctx.fillRect(v.x,v.y,v.w,v.h);ctx.strokeStyle='#ffe7a7';ctx.lineWidth=6;ctx.strokeRect(v.x+10,v.y+12,40,40);}label(v.hp?'VALVE '+v.hp+'/2':'SEALED',v.x+30,v.y-16,16,v.hp?'#ffdda0':'#96ffc0');}
    if(p.stage===1){ctx.fillStyle='#171c30';for(let i=0;i<8;i++)ctx.fillRect(3580+i*4,552+(s.tick+i*11)%68,8,18);label('OIL LEAK · SHUTOFF VALVES →',3890,470,21,'#ffe3a0');}
    if(p.stage===2)label('GLACIER BREAKING · GET ON THE BLUE LEDGES!',s.camera+640,170,22,'#ffe3a0');
-   if(p.stage===3){const water=620-Math.min(95,p.floodTicks*.08);ctx.fillStyle='rgba(27,119,170,.65)';ctx.fillRect(4500,water,1030,720-water);ctx.fillStyle='#b4f1ff';for(let x=4500;x<5530;x+=30)ctx.fillRect(x,water+Math.round(Math.sin(s.tick*.1+x)*4),22,4);label('RISING WATER · HIGH GROUND →',s.camera+640,170,22,'#ffe3a0');}
+   if(p.stage===3){const water=620-Math.min(95,p.floodTicks*.08);ctx.fillStyle='rgba(27,119,170,.65)';ctx.fillRect(4500,water,1030,720-water);ctx.fillStyle='#b4f1ff';for(let x=4500;x<5530;x+=30)ctx.fillRect(x,water+Math.round(Math.sin(s.tick*.1+x)*4),22,4);window.QuestAlaskaArt?.flood(ctx,s);label('RISING WATER · HIGH GROUND →',s.camera+640,170,22,'#ffe3a0');}
   }
   function setDude(n, {cycle=false, restoring=false}={}){
    const previous=s.dude;
@@ -176,9 +176,11 @@
   function draw(time){
    ctx.clearRect(0,0,1280,720);ctx.drawImage(backdrop,-Math.round(s.camera*.14)%1280,0);ctx.drawImage(backdrop,1280-Math.round(s.camera*.14)%1280,0);
    QuestMasterArt.background(ctx,s.bossDefeated?5:s.encounters.pipeline.complete&&player.x<6200?5:s.encounters.pipeline.stage>=2&&!s.encounters.pipeline.complete?3:s.encounters.pipeline.stage===1?2:player.x<2400?0:player.x<6200?1:4,s.camera,1280,720);
+   window.QuestAlaskaArt?.sky(ctx,s);
    QuestMaterials.aurora(ctx,time,s.bossDefeated,s.bossDefeated||player.x>5800||s.relays.some(r=>r.hp===0),s.relays.filter(r=>r.hp===0).length);
-   QuestMaterials.atmosphere(ctx,'alaska',s.camera,time,s.bossDefeated);
+   QuestMaterials.atmosphere(ctx,'alaska',s.camera,time,s.bossDefeated);window.QuestAlaskaArt?.atmosphere(ctx,s,time);
    ctx.save();ctx.translate(-Math.round(s.camera),0);
+   if(!window.QuestAlaskaArt?.scene(ctx,s,player,world,time)){
    QuestMasterArt.prop(ctx,6,4620,620,160);QuestMasterArt.prop(ctx,6,5410,620,185);
    // Distinct landmarks sit behind the collision surfaces and actors.
    ctx.fillStyle='#779fc0';ctx.beginPath();ctx.moveTo(4340,620);ctx.lineTo(4590,300);ctx.lineTo(4810,450);ctx.lineTo(5060,240);ctx.lineTo(5480,620);ctx.fill();
@@ -186,13 +188,15 @@
    ctx.strokeStyle='#4e86a5';ctx.lineWidth=5;for(let i=0;i<5;i++){ctx.beginPath();ctx.moveTo(4560+i*120,420);ctx.lineTo(4500+i*120,520);ctx.lineTo(4570+i*120,595);ctx.stroke()}
    if(s.camera<600){ctx.fillStyle='#294252';ctx.fillRect(90,420,330,200);ctx.fillStyle='#8f6c65';ctx.fillRect(100,430,310,184);QuestMaterials.slab(ctx,100,430,310,184,'timber');ctx.fillStyle='#152d46';ctx.beginPath();ctx.moveTo(70,425);ctx.lineTo(255,325);ctx.lineTo(440,425);ctx.fill();ctx.fillStyle='#f1f6eb';ctx.beginPath();ctx.moveTo(85,411);ctx.lineTo(255,325);ctx.lineTo(425,411);ctx.lineTo(410,407);ctx.lineTo(255,347);ctx.lineTo(99,420);ctx.fill();ctx.fillStyle='#243b4e';ctx.fillRect(215,492,70,128);ctx.fillStyle='#fff0b3';ctx.fillRect(126,469,58,55);ctx.fillRect(320,469,58,55);ctx.fillStyle='#407084';ctx.fillRect(152,469,5,55);ctx.fillRect(126,493,58,5);ctx.fillRect(346,469,5,55);ctx.fillRect(320,493,58,5);label('TRAIL STATION',255,457,18,'#fff2c5')}
    for(let i=Math.floor(s.camera/160);i<Math.ceil((s.camera+1280)/160);i++)if(i*160+40<80||i*160+40>450)tree(i*160+40,620);
-   QuestMaterials.districtGround(ctx,Math.floor(s.camera/64)*64,world.floor,1408,100,'snow');
+
+   }
+   if(!window.QuestAlaskaArt?.ground(ctx,s,world))QuestMaterials.districtGround(ctx,Math.floor(s.camera/64)*64,world.floor,1408,100,'snow');
    for(const r of world.ice){if(r.x+r.w<s.camera-100||r.x>s.camera+1380)continue;QuestMaterials.thinIce(ctx,r.x,world.floor,r.w,35);label('THIN ICE',r.x+r.w/2,world.floor-12,18,'#ffe887')}
-   for(const p of routePlatforms){if(p.x+p.w<s.camera-100||p.x>s.camera+1380)continue;QuestMaterials.slab(ctx,p.x,p.y,p.w,24,'ice')}
+   for(const p of routePlatforms){if(p.x+p.w<s.camera-100||p.x>s.camera+1380)continue;if(!window.QuestAlaskaArt?.platform(ctx,s,p,movingIce.includes(p),time))QuestMaterials.slab(ctx,p.x,p.y,p.w,24,'ice')}
    for(const cp of world.checkpoints){ctx.fillStyle='#223d51';ctx.fillRect(cp.x,460,8,160);ctx.fillStyle=s.checkpoint>=cp.x?'#7cffc6':'#ffd384';ctx.fillRect(cp.x+8,466,64,35);label(cp.name,cp.x+40,450)}
    const section=world.sections.findLast(z=>player.x>=z.x);label(section.name,s.camera+640,45,24,'#d1f4ff');
    drawPipeline();
-   for(const r of s.relays){ctx.fillStyle='#16364d';ctx.fillRect(r.x,550,64,70);ctx.fillStyle=r.hp?'#a1dceb':'#5fefbd';ctx.fillRect(r.x+5,555,54,58);ctx.fillStyle='#f4feff';ctx.fillRect(r.x+9,560,4,42);ctx.fillStyle=r.hp?'#477b9e':'#276b57';ctx.fillRect(r.x+20,570,25,24);QuestMaterials.relay(ctx,r.x,550,r.hp===0,time);label(r.hp?`RELAY ${r.hp}/2`:'RESTORED',r.x+32,535,18,r.hp?'#fff0a5':'#8dffc8')}
+   for(const r of s.relays){if(!window.QuestAlaskaArt?.relay(ctx,r,time)){ctx.fillStyle='#16364d';ctx.fillRect(r.x,550,64,70);ctx.fillStyle=r.hp?'#a1dceb':'#5fefbd';ctx.fillRect(r.x+5,555,54,58);ctx.fillStyle='#f4feff';ctx.fillRect(r.x+9,560,4,42);ctx.fillStyle=r.hp?'#477b9e':'#276b57';ctx.fillRect(r.x+20,570,25,24);QuestMaterials.relay(ctx,r.x,550,r.hp===0,time);}label(r.hp?`RELAY ${r.hp}/2`:'RESTORED',r.x+32,535,18,r.hp?'#fff0a5':'#8dffc8')}
    for(const r of s.shards)if(!r.got){const y=r.y+Math.round(Math.sin(time*.004+r.x)*3);ctx.fillStyle='#172e58';ctx.fillRect(r.x-12,y-16,24,32);ctx.fillStyle='#91ffe1';ctx.beginPath();ctx.moveTo(r.x,y-15);ctx.lineTo(r.x+10,y);ctx.lineTo(r.x,y+15);ctx.lineTo(r.x-10,y);ctx.fill();ctx.fillStyle='#fff';ctx.fillRect(r.x-3,y-8,4,8)}
    for(const r of s.caches)if(!r.got){ctx.fillStyle='#5c3a42';ctx.fillRect(r.x-18,r.y-15,36,30);ctx.fillStyle='#ffd290';ctx.fillRect(r.x-16,r.y-12,32,5);ctx.fillStyle='#fff1ce';ctx.fillRect(r.x-3,r.y,6,9)}
    for(const e of s.enemies)if(e.alive){if(!e.normal&&QuestMasterArt.draw(ctx,e.pipeline?({worker:'pipeline-worker',drone:'surveillance-drone',turret:'security-turret',machine:'machinery',oil:'oil-slime'}[e.type]):e.type==='owl'?'alaskan-owl':'zombie-salmon',e.x+e.w/2,e.y+e.h,time,e.type==='owl'?76:70,{flip:e.windup||time<(e.animUntil||0)?player.x<e.x:e.dir<0,flash:e.flash>0,pose:e.flash>0?'hurt':e.windup?'prepare':time<(e.animUntil||0)?'attack':null})){if(e.windup)label('!',e.x+20,e.y-15,26,'#ffe785');continue;}ctx.save();if(e.flash&&s.tick%4<2)ctx.globalAlpha=.35;const x=Math.round(e.x),y=Math.round(e.y);
@@ -204,7 +208,7 @@
     ctx.fillStyle='#14273c';ctx.fillRect(x+24,y+30,82,138);ctx.fillStyle='#5576ac';ctx.fillRect(x+28,y+70,74,94);ctx.fillStyle='#c8edff';ctx.fillRect(x+37,y+83,56,6);ctx.fillRect(x+33,y+142,64,14);ctx.fillStyle='#e6bda6';ctx.fillRect(x+43,y+22,44,45);ctx.fillStyle='#e1f7ff';ctx.fillRect(x+38,y+18,8,45);ctx.fillRect(x+87,y+18,8,45);ctx.fillStyle='#14273c';ctx.fillRect(x+50,y+35,6,5);ctx.fillRect(x+74,y+35,6,5);ctx.fillStyle='#ba528f';ctx.fillRect(x+58,y+53,14,4);
     ctx.fillStyle='#7cf1ef';ctx.fillRect(x+36,y+8,60,12);ctx.fillRect(x+36,y-5,9,18);ctx.fillRect(x+61,y-13,9,25);ctx.fillRect(x+87,y-5,9,18);ctx.fillStyle='#d7f8ff';ctx.fillRect(x+9,y+70,17,68);ctx.fillRect(x+106,y+70,17,68);ctx.fillStyle='#435b86';ctx.fillRect(x+123,y+30,7,122);ctx.fillStyle='#8cffff';ctx.fillRect(x+114,y+20,24,16);
     }
-    if(boss.shield){ctx.strokeStyle='#b3f6ff';ctx.lineWidth=7;ctx.strokeRect(x-12,y-20,154,195);label('ICE SHIELD '+boss.shield,x+65,y-42,20,'#ccf9ff')}
+    if(boss.shield){if(!window.QuestAlaskaArt?.shield(ctx,boss,time)){ctx.strokeStyle='#b3f6ff';ctx.lineWidth=7;ctx.strokeRect(x-12,y-20,154,195);}label('ICE SHIELD '+boss.shield,x+65,y-42,20,'#ccf9ff')}
     ctx.restore();if(boss.windup){label(boss.phase===1?'SNOWBALLS + SALMON!':'BLIZZARD + ICICLES!',boss.x+60,boss.y-25,21,'#ffe887');if(boss.phase>=2)for(const x of boss.markers||[]){ctx.fillStyle='#ffe66d';ctx.fillRect(x,110,18,8);label('↓',x+9,95,24,'#ffe66d')}}
    }
    for(const ice of s.icePatches)QuestMaterials.thinIce(ctx,ice.x,ice.y,ice.w,ice.h);
@@ -227,7 +231,7 @@
   for(const type of ['blur','pagehide'])addEventListener(type,()=>{if(s.started&&!s.paused&&!s.completed)pause(true)});document.addEventListener('visibilitychange',()=>{if(document.hidden&&s.started&&!s.completed)pause(true)});
   window.__QUEST_SESSION__={isActive:()=>s.started&&!s.completed,save,pause:()=>pause(true),suspendViewport(){const paused=s.paused;s.paused=true;input.releaseAll();save();QuestAudio.sync();return()=>{s.paused=paused;clock.reset();QuestAudio.sync()}}};
   QuestAudio.bind(()=>({track:!s.started?'title':s.bossDefeated?'victory':s.bossStarted||s.encounters.pipeline.stage>0&&!s.encounters.pipeline.complete?world.bossMusic:world.music,paused:s.paused}));
-  const castPreparation=Promise.all([QuestCore.preloadCastImages(imgs),QuestMasterArt.ready]).then(([report])=>{ready=report.ready&&QuestCore.verifyCastRenderer(imgs).ready;$('beginAdventure').disabled=!ready;$('continueAdventure').disabled=!ready||!QuestRuntime.readSave(world.saveKey);if(!ready)message('Characters could not load. Reload when online.');draw(0)}).catch(error=>{ready=false;$('beginAdventure').disabled=true;$('continueAdventure').disabled=true;message('Artwork could not load. Reconnect and reload.');console.error(error.message)});
+  const castPreparation=Promise.all([QuestCore.preloadCastImages(imgs),QuestMasterArt.ready,window.QuestAlaskaArt?.ready]).then(([report])=>{ready=report.ready&&QuestCore.verifyCastRenderer(imgs).ready;$('beginAdventure').disabled=!ready;$('continueAdventure').disabled=!ready||!QuestRuntime.readSave(world.saveKey);if(!ready)message('Characters could not load. Reload when online.');draw(0)}).catch(error=>{ready=false;$('beginAdventure').disabled=true;$('continueAdventure').disabled=true;message('Artwork could not load. Reconnect and reload.');console.error(error.message)});
   QuestJourney.arrive(world.id,{panel:$('openingCard'),ready:castPreparation.then(()=>ready),start:dude=>start(false,dude),save,pause:notice=>{pause(true);$('adventureSaveStatus').textContent=notice}});
   const api={state:s,player,boss,valves,movingIce,pipelineUpdate,startPipelineReplay,returnPipelineReplay,input,clock,save,load,update,draw,start,hit,hurt,fire,setDude,world,renderer};
   window.__ADVENTURE_DEBUG__={state:s,player,version:window.QuestRelease.version};if(new URLSearchParams(location.search).has('qa'))window.__ADVENTURE_TEST__=api;

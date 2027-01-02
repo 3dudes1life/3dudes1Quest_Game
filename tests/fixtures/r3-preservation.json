@@ -1,0 +1,1971 @@
+{
+  "baseline": "1c8277f77311a4cae2f6f815aa0a8c0b43c70940",
+  "originalAssets": [
+    {
+      "path": "assets/caleb.png",
+      "bytes": 308,
+      "sha256": "f8e4015bce9e32495a6ba21a139fc936e70b56912b37edd957b9067d2fd5c9d3"
+    },
+    {
+      "path": "assets/cast340/alaska.png",
+      "bytes": 1421558,
+      "sha256": "8f51445ab3af41025335e69091bd88c42a426c4a2bcef3e18ae51f85dd80cce9"
+    },
+    {
+      "path": "assets/cast340/socal.png",
+      "bytes": 1382058,
+      "sha256": "e1a66fdd1e0eff005382a6352b746b62df1286b2a0c9e18802b872a903fc64c7"
+    },
+    {
+      "path": "assets/cast340/tahoe.png",
+      "bytes": 1367829,
+      "sha256": "70c4e1bdf5030a26f4df066f1fed8059705fb8817c2331c843e0698297c9b0f7"
+    },
+    {
+      "path": "assets/cast341/caleb.png",
+      "bytes": 2428751,
+      "sha256": "a9b3e72959fcf8eabf0c4b0e4f0b6a7fa38c61d066cfec9cc5f425d6873d809b"
+    },
+    {
+      "path": "assets/cast341/daniel.png",
+      "bytes": 1802247,
+      "sha256": "ca214509e4f72ff7a4f7f3fc7f193a4b160cd88bae014bf07486d0bd536a933a"
+    },
+    {
+      "path": "assets/cast341/will.png",
+      "bytes": 1886618,
+      "sha256": "d3bc28d91762fb570678e196517a6b56641d43fcc511fe53aee46a9d91f61b8d"
+    },
+    {
+      "path": "assets/daniel.png",
+      "bytes": 305,
+      "sha256": "0bcdee0618edcd5005467df868011e650207db5b22d609bf172378d2a7c256b5"
+    },
+    {
+      "path": "assets/effects/beige_bloom.png",
+      "bytes": 62457,
+      "sha256": "a029bc2ccd36ca3f83c8c6e6fcdf649f44ed592adbd9724825ebb952afe3840c"
+    },
+    {
+      "path": "assets/effects/cookie_bloom.png",
+      "bytes": 62954,
+      "sha256": "fcd575a7540c60c0757fe759b6d9b2ca1c83b3f61d22f7f7c87f658800d0a3b8"
+    },
+    {
+      "path": "assets/effects/prism_bloom.png",
+      "bytes": 67942,
+      "sha256": "a1714889c5ad4c7494c23ab0710e01db9e2b76ed68453b530e3c0471c68f927d"
+    },
+    {
+      "path": "assets/effects/rainbow_bloom.png",
+      "bytes": 67053,
+      "sha256": "cea2f693affe606b315c9e3a113c2184e588f6bed61628bc589ae8d043a00dce"
+    },
+    {
+      "path": "assets/effects/shield_bloom.png",
+      "bytes": 66649,
+      "sha256": "9d7e1a6cc603b17ab67ebd64e295ef3fd54bd281fdd8a912485c6eacc6a2fba7"
+    },
+    {
+      "path": "assets/environments/hillcrest_fg.png",
+      "bytes": 7574,
+      "sha256": "d0071baa337a6db93ade1b3d75721c919099bd17b287e9e81faa3fcb552359ff"
+    },
+    {
+      "path": "assets/environments/hillcrest_hd.png",
+      "bytes": 15163,
+      "sha256": "1be3f46ce05b13ef06f9631c638fc15b89fd699de07604c62c93dc689db87f7c"
+    },
+    {
+      "path": "assets/environments/hoa_arena_fg.png",
+      "bytes": 5320,
+      "sha256": "71d047f1cb2e5f0f335f6901af8fbeb2b547693de3153451e66d986cf84604d9"
+    },
+    {
+      "path": "assets/environments/hoa_arena_hd.png",
+      "bytes": 96043,
+      "sha256": "5213f5a826926e3bd54af60601495f4de50ffc652cd818538820408998f64fee"
+    },
+    {
+      "path": "assets/environments/home_base_fg.png",
+      "bytes": 9494,
+      "sha256": "40cd612ccbacc789cdcd521b2be51b16d93e2eb2e65dd79e4ee02a9e9a0ae8f7"
+    },
+    {
+      "path": "assets/environments/home_base_hd.png",
+      "bytes": 16974,
+      "sha256": "79848d80551cb09aaeef27e16e3695367799c7724696b923d9131891c1d2a297"
+    },
+    {
+      "path": "assets/environments/home_base_remastered.svg",
+      "bytes": 6412,
+      "sha256": "132c171f9931f26190b236f3ea5fd3acc2d1216b9506318a298602fda0f89da2"
+    },
+    {
+      "path": "assets/environments/los_angeles_fg.png",
+      "bytes": 5392,
+      "sha256": "ef0ab87a8db1165a45322b0507e99158e77679c0e2e21e7b8cd72c032e23cf4f"
+    },
+    {
+      "path": "assets/environments/los_angeles_hd.png",
+      "bytes": 18872,
+      "sha256": "ef083d8a23c911b238505f4e8fd1647e6d1fdbcf9553c647bcb475324b657c1b"
+    },
+    {
+      "path": "assets/environments/pch_fg.png",
+      "bytes": 7768,
+      "sha256": "91a0b56b76e1ced5792ff53f145535eb3ad234d60c2028fc948ffbe3e6700a85"
+    },
+    {
+      "path": "assets/environments/pch_hd.png",
+      "bytes": 18578,
+      "sha256": "523f0fb7134df036d38655bf9972360e9e6dbc1e33a65fa1f0c7c4aa31ede13e"
+    },
+    {
+      "path": "assets/hoa_queen.png",
+      "bytes": 305,
+      "sha256": "75580c74b211e9f62e83425670a1787e4fc5f260b9d35688f77316ba122b4cf8"
+    },
+    {
+      "path": "assets/master-build/actors/alaskan-owl-actions.png",
+      "bytes": 153874,
+      "sha256": "a5ef345c33916a4e1424b78e6cc292cb4700fc325a480ad75af5eb3ed8c001ee"
+    },
+    {
+      "path": "assets/master-build/actors/alaskan-owl-actions.webp",
+      "bytes": 103660,
+      "sha256": "7dfb98ace64a990c2e43e1fa03b54b7c3b7322d17f186bd2dce6024e816fd2fe"
+    },
+    {
+      "path": "assets/master-build/actors/alaskan-owl.png",
+      "bytes": 128166,
+      "sha256": "db26313500d1075263e904ad715352cb685543abfb77f66e461b8bb4f946f5e5"
+    },
+    {
+      "path": "assets/master-build/actors/alaskan-owl.webp",
+      "bytes": 90996,
+      "sha256": "6b109ac26ab77b360b5746c7dc5eb5d7820f6b2725513273853661fb7f8b9bee"
+    },
+    {
+      "path": "assets/master-build/actors/algae-slime-actions.png",
+      "bytes": 112308,
+      "sha256": "bc5c73556f8450e6e3a3bc1637b508f90c240e5a6068d9cb6ba56e152e599e88"
+    },
+    {
+      "path": "assets/master-build/actors/algae-slime-actions.webp",
+      "bytes": 72010,
+      "sha256": "040704320bd2da769d6d52a0a8e03276715344fc83dc3879d3e39d043aa38b4f"
+    },
+    {
+      "path": "assets/master-build/actors/algae-slime.png",
+      "bytes": 90484,
+      "sha256": "9d25e10d121dab6a88c78032e7c1c82950f7d77fb8d05f47433d858a5ca73c32"
+    },
+    {
+      "path": "assets/master-build/actors/algae-slime.webp",
+      "bytes": 60768,
+      "sha256": "1b5583d5b5dadd81658bf124b2770ea1ed0eee59aa5f072134eeca7799ef984a"
+    },
+    {
+      "path": "assets/master-build/actors/beige-bot-actions.png",
+      "bytes": 226812,
+      "sha256": "2a045dda0eec7fbcc4029db677d84717d201525c1d432115470ed070638f02f2"
+    },
+    {
+      "path": "assets/master-build/actors/beige-bot-actions.webp",
+      "bytes": 148430,
+      "sha256": "dd6923a4793c97b74334197ee6c430bc78e39c6a95f9e489d47b7e730795d795"
+    },
+    {
+      "path": "assets/master-build/actors/beige-bot.png",
+      "bytes": 187633,
+      "sha256": "ecfd98cadf57fbbfad9d31b398d0f38233e37f0a997e811fdbcba69e2b28c89c"
+    },
+    {
+      "path": "assets/master-build/actors/beige-bot.webp",
+      "bytes": 118806,
+      "sha256": "536bef1a6fc5cf3e0871a86f1c6bdc2bd6ba05aabc0179fa7e1c8b2bfd632fba"
+    },
+    {
+      "path": "assets/master-build/actors/court-judge-actions.png",
+      "bytes": 266287,
+      "sha256": "80734ab044af2f205860fb7b5b895e64545728be6771ae235e7b0a00004a739e"
+    },
+    {
+      "path": "assets/master-build/actors/court-judge-actions.webp",
+      "bytes": 174862,
+      "sha256": "8e861a80f44391fa54e0ac08d13abd64d286cce0df0ba08524734cc5c04309b8"
+    },
+    {
+      "path": "assets/master-build/actors/court-judge.png",
+      "bytes": 212675,
+      "sha256": "b46cbcc9317e6125f6bba580a175086274c38c557352a9fe8566440d3ee9de8d"
+    },
+    {
+      "path": "assets/master-build/actors/court-judge.webp",
+      "bytes": 139460,
+      "sha256": "d011d5aa0c992160a197237c47bbf39e3a9e83e7146e20b9260651f751eda57e"
+    },
+    {
+      "path": "assets/master-build/actors/flaming-law-actions.png",
+      "bytes": 195320,
+      "sha256": "7fab66811b058f988abb08aadc03ab048c3ecb1e82b49936a5ca7a0a5c66fa4c"
+    },
+    {
+      "path": "assets/master-build/actors/flaming-law-actions.webp",
+      "bytes": 137808,
+      "sha256": "3d67f286a41073f7765df944d2b30bf944828411df2b57bff14c0292a97ddf66"
+    },
+    {
+      "path": "assets/master-build/actors/flaming-law.png",
+      "bytes": 163985,
+      "sha256": "0ffa265b7d768fe2ad67ed4f209086aa1ab31ff731ac6a564728d384f203b07d"
+    },
+    {
+      "path": "assets/master-build/actors/flaming-law.webp",
+      "bytes": 116190,
+      "sha256": "8a2cc6c58e1713361a0b687217240bef1d4d0d47b3c448adb562b758432081e6"
+    },
+    {
+      "path": "assets/master-build/actors/flying-beetle-actions.png",
+      "bytes": 133023,
+      "sha256": "db1c398761ba93dfadd1f5a241757d630abce995279d8498e2882abfa8fc3d77"
+    },
+    {
+      "path": "assets/master-build/actors/flying-beetle-actions.webp",
+      "bytes": 93228,
+      "sha256": "2c14fe6fc835706a614f4c6adcd68fee3d521321a3fdea9d786af8933e1b9489"
+    },
+    {
+      "path": "assets/master-build/actors/flying-beetle.png",
+      "bytes": 128336,
+      "sha256": "fc485c6be1cc8b0cb9e22ce62bf640ac4de2ee08e46b99dd266c10f91afa54d3"
+    },
+    {
+      "path": "assets/master-build/actors/flying-beetle.webp",
+      "bytes": 93134,
+      "sha256": "5c5b81278d5433ad96f51437d7ea101c75d55fc9375b6a9ce5a2425e136efc67"
+    },
+    {
+      "path": "assets/master-build/actors/frost-queen-actions.png",
+      "bytes": 204671,
+      "sha256": "852a90837a7967a50330d4ebe0855024757d7d79930f00d28a7a3747edeabcd9"
+    },
+    {
+      "path": "assets/master-build/actors/frost-queen-actions.webp",
+      "bytes": 154894,
+      "sha256": "fa11f0caa205bce4a1380367e54770ba0b8559eb3f666c21e6e7013530afb582"
+    },
+    {
+      "path": "assets/master-build/actors/frost-queen.png",
+      "bytes": 188801,
+      "sha256": "df8ee5f2795c9a504729b5cf18a24e01bb7e12e61f013630ed6d13bcca8df33b"
+    },
+    {
+      "path": "assets/master-build/actors/frost-queen.webp",
+      "bytes": 148284,
+      "sha256": "6ef7fb18f42c14d1d77f7c22e4ea7fc83c7a6d7dc127c2ba71e9d2b1be5167de"
+    },
+    {
+      "path": "assets/master-build/actors/hoa-drone-actions.png",
+      "bytes": 231237,
+      "sha256": "77f1b2dba30a4594d2c2db960c1db0fdb00f288bd74f94bde82f3ac6b779883c"
+    },
+    {
+      "path": "assets/master-build/actors/hoa-drone-actions.webp",
+      "bytes": 145792,
+      "sha256": "4bb6de1086ee179089df910b68db5eb5eaddaa3d595d69357901d6aae543d04b"
+    },
+    {
+      "path": "assets/master-build/actors/hoa-drone.png",
+      "bytes": 179606,
+      "sha256": "31eaff20a780f2658dcd378d37c8a48824390a634c4951dc03b85343b0ef8736"
+    },
+    {
+      "path": "assets/master-build/actors/hoa-drone.webp",
+      "bytes": 106274,
+      "sha256": "712e8a67d2bd7a350f61a32adc4ca901d89cf754300cecc5f2d5150aa2c05cc2"
+    },
+    {
+      "path": "assets/master-build/actors/larva-actions.png",
+      "bytes": 130809,
+      "sha256": "c4eeb6f7131c743d46ddea725cd736a5b045f0d4fe58d1d92b01c6032a65113a"
+    },
+    {
+      "path": "assets/master-build/actors/larva-actions.webp",
+      "bytes": 89360,
+      "sha256": "c370ec57e1ca41c546dd3a4f9dfb5136749fa478eae7033ef97f99f890ee04c9"
+    },
+    {
+      "path": "assets/master-build/actors/larva.png",
+      "bytes": 123750,
+      "sha256": "cc4eec4eb3c5b2df384d773fd37e7a79b7b06c9e130a2086be639bd3e7eec81c"
+    },
+    {
+      "path": "assets/master-build/actors/larva.webp",
+      "bytes": 87244,
+      "sha256": "7c781a024691d9b7b758d36d37cf9f06b58f09146e20774b362318bc06adfeba"
+    },
+    {
+      "path": "assets/master-build/actors/machinery-actions.png",
+      "bytes": 169689,
+      "sha256": "a2995433e8b757221d5f9f778b922999afa6e102f63bda6749fdd8950cef6735"
+    },
+    {
+      "path": "assets/master-build/actors/machinery-actions.webp",
+      "bytes": 117598,
+      "sha256": "f5a09f80c88fea45696742afa9a82ab3ed067f8cd4886f1416a175c6fa41f98a"
+    },
+    {
+      "path": "assets/master-build/actors/machinery.png",
+      "bytes": 137292,
+      "sha256": "d42587dd613afa4c21150422bf3b03d0a208f1454f6af33d4a98afb5c711d8e0"
+    },
+    {
+      "path": "assets/master-build/actors/machinery.webp",
+      "bytes": 96756,
+      "sha256": "3fefc27f9ca6c366e036b45a1298f73a3ae6c6309020a56ee6595935eef8993c"
+    },
+    {
+      "path": "assets/master-build/actors/oil-slime-actions.png",
+      "bytes": 128483,
+      "sha256": "957bd2dc4dc1abe23d85b4238f1f73314e96c992addb27de1a93f467ef253d5e"
+    },
+    {
+      "path": "assets/master-build/actors/oil-slime-actions.webp",
+      "bytes": 80004,
+      "sha256": "7fdaf7d5b74294a09d8931d4a1851fd1f85f633a112466b61a212ea2a4a332e6"
+    },
+    {
+      "path": "assets/master-build/actors/oil-slime.png",
+      "bytes": 84296,
+      "sha256": "d390c7b50e82ccee24c83311c4e8d28c398ee4d3bbde51577e1424037702da9c"
+    },
+    {
+      "path": "assets/master-build/actors/oil-slime.webp",
+      "bytes": 54836,
+      "sha256": "98dbbc737cfad3e772b9f888dcb6a5013b15de35cf3e3a43d33870bfe473ba83"
+    },
+    {
+      "path": "assets/master-build/actors/pine-beetle-actions.png",
+      "bytes": 141995,
+      "sha256": "c321ad282559b83441b273796c17d7f6f2a4647f4f7c2a9cb9bce803c15dc816"
+    },
+    {
+      "path": "assets/master-build/actors/pine-beetle-actions.webp",
+      "bytes": 100800,
+      "sha256": "4a968b9a31bbd05cd1de4309e6d85750cf86acf1ebbb0b546b8c310451943906"
+    },
+    {
+      "path": "assets/master-build/actors/pine-beetle.png",
+      "bytes": 128704,
+      "sha256": "8727556908679db79063c2d4219b3c17cdf70016fe214bb8a257509bddab8cfb"
+    },
+    {
+      "path": "assets/master-build/actors/pine-beetle.webp",
+      "bytes": 94378,
+      "sha256": "f196b034294befdcb4b584e8c07b02781d0d429582a67abd92d18d0361e5321d"
+    },
+    {
+      "path": "assets/master-build/actors/pine-queen-actions.png",
+      "bytes": 267281,
+      "sha256": "6e944ac1e77e58e63125878edca2f3715cda1a8e77752f84f368cd7940ed5ecb"
+    },
+    {
+      "path": "assets/master-build/actors/pine-queen-actions.webp",
+      "bytes": 204222,
+      "sha256": "77a2b47a1217edef01c17ad748082f6d81a5e3d3678d6ce2aa82ac8b1e446a95"
+    },
+    {
+      "path": "assets/master-build/actors/pine-queen.png",
+      "bytes": 249777,
+      "sha256": "8a86b08863ba45de18456fad147a470437a498f30953b1193477b7e1bb8bea39"
+    },
+    {
+      "path": "assets/master-build/actors/pine-queen.webp",
+      "bytes": 190186,
+      "sha256": "14e205dd0f98178868685e9b85a16bd5cb6ae7d68dd4734ad45be359447ca99b"
+    },
+    {
+      "path": "assets/master-build/actors/pipeline-worker-actions.png",
+      "bytes": 142226,
+      "sha256": "e8e45a7cceec9bf82e9f8e1bd35970c95b7163638349e5f7a5f7d26341817162"
+    },
+    {
+      "path": "assets/master-build/actors/pipeline-worker-actions.webp",
+      "bytes": 99940,
+      "sha256": "df06afac6843597e6f403a54f8946a0ede3328e6ffc39534abafa3f61c1c7787"
+    },
+    {
+      "path": "assets/master-build/actors/pipeline-worker.png",
+      "bytes": 121771,
+      "sha256": "125995ba61df8da789f60c2bdf3762d154da1220e81c820549cbab068add4aec"
+    },
+    {
+      "path": "assets/master-build/actors/pipeline-worker.webp",
+      "bytes": 89518,
+      "sha256": "49cb597f9d39eaf1f03a29265dc1b48555679d24d4f8b470eb92325040d75f86"
+    },
+    {
+      "path": "assets/master-build/actors/queen-beige-actions.png",
+      "bytes": 226439,
+      "sha256": "86c3eabf94879624b585551c21e86bd0f486792badacbeffcc89d3659eabe39f"
+    },
+    {
+      "path": "assets/master-build/actors/queen-beige-actions.webp",
+      "bytes": 160440,
+      "sha256": "2f25a344fac58924b10fc76f1a19fa1c98841648dde1b73ce26fef37e401e57b"
+    },
+    {
+      "path": "assets/master-build/actors/queen-beige.png",
+      "bytes": 208248,
+      "sha256": "69c3230fa674b9493c937b1cc895b4d5067e20180381a62427aa6793ba6dbc81"
+    },
+    {
+      "path": "assets/master-build/actors/queen-beige.webp",
+      "bytes": 149090,
+      "sha256": "32c17be862aeaf400dbaf1134ab68dae4a3a55cf61cd93cb183fab81bbdcad85"
+    },
+    {
+      "path": "assets/master-build/actors/security-turret-actions.png",
+      "bytes": 139533,
+      "sha256": "6b45d77609c348d852398b58fe10df06ba2ada00c15c144df5b111f54918ee92"
+    },
+    {
+      "path": "assets/master-build/actors/security-turret-actions.webp",
+      "bytes": 86996,
+      "sha256": "86bf31dfe18163d199fc40f3ef8b887a6e51b92fdb513a0c595df01a551ca561"
+    },
+    {
+      "path": "assets/master-build/actors/security-turret.png",
+      "bytes": 112859,
+      "sha256": "0aad37480fcb40b8d9827b9ae0cd5c2a82fbef57e806ccc2779f48302cb4850d"
+    },
+    {
+      "path": "assets/master-build/actors/security-turret.webp",
+      "bytes": 72360,
+      "sha256": "7d973ae472b842518416c175a2c8646140b2ef32ec627a48501618ee7dba0521"
+    },
+    {
+      "path": "assets/master-build/actors/surveillance-drone-actions.png",
+      "bytes": 124148,
+      "sha256": "87794eb14c801531a210f32d149f283fac2c04a3da24350d35781fd7452d3f51"
+    },
+    {
+      "path": "assets/master-build/actors/surveillance-drone-actions.webp",
+      "bytes": 79416,
+      "sha256": "304109648e69f7c76107a0c1a33bc857bdc7490c977cbd03aa8051cb24213795"
+    },
+    {
+      "path": "assets/master-build/actors/surveillance-drone.png",
+      "bytes": 94947,
+      "sha256": "21e0174e66e926f14c3c7b12de36b1a8262349912c548c464d8dc0f241afd9f7"
+    },
+    {
+      "path": "assets/master-build/actors/surveillance-drone.webp",
+      "bytes": 62598,
+      "sha256": "eae8feb635792a2442fe36db4545316974419eb9cf1eedd88773ede33ae8752c"
+    },
+    {
+      "path": "assets/master-build/actors/toxic-bloom-actions.png",
+      "bytes": 189977,
+      "sha256": "f00cd4e30413459ffc958b473b8ed2c7c5db39bf9d1d70a77c0927c25f978287"
+    },
+    {
+      "path": "assets/master-build/actors/toxic-bloom-actions.webp",
+      "bytes": 139758,
+      "sha256": "fc9390dc658dda43b3520cb77dc6ccac7d27dc62c8532023151d16fda3d20d77"
+    },
+    {
+      "path": "assets/master-build/actors/toxic-bloom.png",
+      "bytes": 235118,
+      "sha256": "330aa7d589d5ffbe68f79ee0aa9d084de84fd392b8ecfd54c3a1f409b479673b"
+    },
+    {
+      "path": "assets/master-build/actors/toxic-bloom.webp",
+      "bytes": 180510,
+      "sha256": "70d13f51d1c0a0a571f18f06cc0e2f3bae013327b799343587912da82a976444"
+    },
+    {
+      "path": "assets/master-build/actors/zombie-salmon-actions.png",
+      "bytes": 122739,
+      "sha256": "6ba5cee9201d0ad449d4b7adbe3221aed7f996d3ea194c23ef09583633cb95d4"
+    },
+    {
+      "path": "assets/master-build/actors/zombie-salmon-actions.webp",
+      "bytes": 81546,
+      "sha256": "276eff020fa13d7eb79e75b613ce623d1a3a9882a8d3257f78dc1d148054266e"
+    },
+    {
+      "path": "assets/master-build/actors/zombie-salmon.png",
+      "bytes": 116915,
+      "sha256": "6cd70fbe45faed7739903707a658dd0c8ed1fe3045cbbd35bdd063b594892241"
+    },
+    {
+      "path": "assets/master-build/actors/zombie-salmon.webp",
+      "bytes": 81250,
+      "sha256": "ee91725c95fde2ad61ed041521f8559ef9ad7dac70114e66ee224ed2e3751461"
+    },
+    {
+      "path": "assets/master-build/alaska-scenes.png",
+      "bytes": 3833278,
+      "sha256": "58ddebb326a24e2f25102a6b0b076d9dde5156f80dd755b89d5177f7493da37b"
+    },
+    {
+      "path": "assets/master-build/alaska-scenes.webp",
+      "bytes": 2248612,
+      "sha256": "2340fd0a37510f391d908e6b976683c0752844160c374a4e4892dc1fa73467d1"
+    },
+    {
+      "path": "assets/master-build/foreground.png",
+      "bytes": 770778,
+      "sha256": "d89588de3406dd66eb3240e3dddb9a1fe808b71094676ac8184527e057c71f57"
+    },
+    {
+      "path": "assets/master-build/foreground.webp",
+      "bytes": 556260,
+      "sha256": "c9947ca63532c289f0239c23b7d28ab835eb24ac1280864e93473234d074f8ac"
+    },
+    {
+      "path": "assets/master-build/manifest.json",
+      "bytes": 92944,
+      "sha256": "9880f02953ee59b5dae45f7e17279650e783f2e1dea134d43f05ed2213d08a0f"
+    },
+    {
+      "path": "assets/master-build/socal-scenes.png",
+      "bytes": 3323775,
+      "sha256": "d38f0d140e8c9c35c97ccdd2b15b5b6a8ca39541511faf2b4207f94faf88a00b"
+    },
+    {
+      "path": "assets/master-build/socal-scenes.webp",
+      "bytes": 1922106,
+      "sha256": "794ada0bfb49a1e3a7a8f570a5ce38cde04510e7068520aee037d473fa21015a"
+    },
+    {
+      "path": "assets/master-build/tahoe-scenes.png",
+      "bytes": 3998761,
+      "sha256": "80bf0ba991a76131b63511aea2b86725be526daf70ad349a76d36965bd98588b"
+    },
+    {
+      "path": "assets/master-build/tahoe-scenes.webp",
+      "bytes": 2295016,
+      "sha256": "2095c1d42d677f191b3c0a9ee0f58dad2350e4cd5ed5fd680a7a8923d5bb644a"
+    },
+    {
+      "path": "assets/npc_pride.png",
+      "bytes": 306,
+      "sha256": "dd698f6bd3b49f833f8282b06996df777f7615ef91da0e39f111c780d6276fe6"
+    },
+    {
+      "path": "assets/portraits/cafe_regular.png",
+      "bytes": 1623,
+      "sha256": "7c06f73eecb9e5733d8eac11c50edd574c447d17e3b6498e3d7221830ce53f55"
+    },
+    {
+      "path": "assets/portraits/cafe\u0301 regular.png",
+      "bytes": 1623,
+      "sha256": "7c06f73eecb9e5733d8eac11c50edd574c447d17e3b6498e3d7221830ce53f55"
+    },
+    {
+      "path": "assets/portraits/cafe\u2560u\u0308 regular.png",
+      "bytes": 1623,
+      "sha256": "7c06f73eecb9e5733d8eac11c50edd574c447d17e3b6498e3d7221830ce53f55"
+    },
+    {
+      "path": "assets/portraits/cafe\u2560\u00fc regular.png",
+      "bytes": 1623,
+      "sha256": "7c06f73eecb9e5733d8eac11c50edd574c447d17e3b6498e3d7221830ce53f55"
+    },
+    {
+      "path": "assets/portraits/caf\u00e9 regular.png",
+      "bytes": 1623,
+      "sha256": "7c06f73eecb9e5733d8eac11c50edd574c447d17e3b6498e3d7221830ce53f55"
+    },
+    {
+      "path": "assets/portraits/caleb.png",
+      "bytes": 1622,
+      "sha256": "54db949f7fe7dc3d296b8d9ed158d0aa34e85e3b3723eb77dd659aefeb3d1c95"
+    },
+    {
+      "path": "assets/portraits/coastal local.png",
+      "bytes": 1630,
+      "sha256": "7c16be35d62978cd9c12aba88aad0d410379f2334b233fd710f83ad64353ee33"
+    },
+    {
+      "path": "assets/portraits/coastal_local.png",
+      "bytes": 1630,
+      "sha256": "7c16be35d62978cd9c12aba88aad0d410379f2334b233fd710f83ad64353ee33"
+    },
+    {
+      "path": "assets/portraits/daniel.png",
+      "bytes": 1633,
+      "sha256": "ac9ee4161ad46a6a2281ed51abb1034be8886d63c0127f3c5a0dfb873816b93a"
+    },
+    {
+      "path": "assets/portraits/hillcrest local.png",
+      "bytes": 1630,
+      "sha256": "00dac08da89d35ae92ffebb564e07d7cf6cb59e90d937f31112d16e9a4f40144"
+    },
+    {
+      "path": "assets/portraits/hillcrest_local.png",
+      "bytes": 1630,
+      "sha256": "00dac08da89d35ae92ffebb564e07d7cf6cb59e90d937f31112d16e9a4f40144"
+    },
+    {
+      "path": "assets/portraits/hoa queen.png",
+      "bytes": 1622,
+      "sha256": "da452d1a2ad8a31bdbc21bdfeef4096a602cb61360b128e8f45b151b66e8079a"
+    },
+    {
+      "path": "assets/portraits/hoa_queen.png",
+      "bytes": 1622,
+      "sha256": "da452d1a2ad8a31bdbc21bdfeef4096a602cb61360b128e8f45b151b66e8079a"
+    },
+    {
+      "path": "assets/portraits/la local.png",
+      "bytes": 1630,
+      "sha256": "2b25cb277b7715f0daf799c83b7f78391fd1e89cbc3d35a075cb02c0b544294d"
+    },
+    {
+      "path": "assets/portraits/la_local.png",
+      "bytes": 1630,
+      "sha256": "2b25cb277b7715f0daf799c83b7f78391fd1e89cbc3d35a075cb02c0b544294d"
+    },
+    {
+      "path": "assets/portraits/neighbor.png",
+      "bytes": 1621,
+      "sha256": "1c9bc9b06b88e0f2e20be3c730fa2ceb89c69a454ee637f6a143c5d71d60a7ed"
+    },
+    {
+      "path": "assets/portraits/will.png",
+      "bytes": 1819,
+      "sha256": "7c1449bbde56b0d8f70b63780c97c92a80ef4d69d980bd556f7dc096b10530d7"
+    },
+    {
+      "path": "assets/share-card.jpg",
+      "bytes": 90634,
+      "sha256": "7b71fd70f8bbfa5dfb127a7642405863d5404a6d1b0aad8d917461178849f232"
+    },
+    {
+      "path": "assets/sprites/caleb_walk.png",
+      "bytes": 1637,
+      "sha256": "7199c9d17226a0e5f3c0f372cf44d34218cd441f19f7c3a533f3de3ff0a7e754"
+    },
+    {
+      "path": "assets/sprites/daniel_walk.png",
+      "bytes": 1519,
+      "sha256": "9f095cfc2fde2ac87e2605c94eff541bfe3f4bbb4a8514eb83448b1c8480573e"
+    },
+    {
+      "path": "assets/sprites/enemy_beigeBot.png",
+      "bytes": 620,
+      "sha256": "6586979831e04f623c5a8c57fa02f26a43674d3e6ca50698d8fdddb0e980e79c"
+    },
+    {
+      "path": "assets/sprites/enemy_hoaDrone.png",
+      "bytes": 525,
+      "sha256": "4ca97dc1225548756c9643a523b0ecfada625a840f6742fb4fa9170c6c0d2542"
+    },
+    {
+      "path": "assets/sprites/enemy_scooter.png",
+      "bytes": 725,
+      "sha256": "d992ef5ccec81c7fe7eb0e8ac8cf8bed2ff9f4b379fed9ec7ee400345359714c"
+    },
+    {
+      "path": "assets/sprites/enemy_troll.png",
+      "bytes": 616,
+      "sha256": "03928fca89173067554ea654017887c68d8bf16efd5e0198a688aba2f32451fd"
+    },
+    {
+      "path": "assets/sprites/hoa_queen_boss.png",
+      "bytes": 3552,
+      "sha256": "9ed18d15fa4ba020e6cdd91f664ebea9c2374ca3b847735fac3cd74a6f62f656"
+    },
+    {
+      "path": "assets/sprites/npc_cafe.png",
+      "bytes": 1427,
+      "sha256": "673076571bd807f3c208cdf7142977febbb57705742d4f2310fe1bb04cba6ba1"
+    },
+    {
+      "path": "assets/sprites/npc_coastal.png",
+      "bytes": 1368,
+      "sha256": "01324b87c289ee88c4cee9c022d9ff8cc98fceb1ff50030fe55ae09c898b2bea"
+    },
+    {
+      "path": "assets/sprites/npc_hillcrest.png",
+      "bytes": 1402,
+      "sha256": "de934f6176776ff05d0bc190b6f43278297327082012a9a4f00746c323f1f46f"
+    },
+    {
+      "path": "assets/sprites/npc_la.png",
+      "bytes": 1385,
+      "sha256": "f3becc1ec4d0007a4969fc4cc737007681effb516f1bb81dfe777d7dc54c37d2"
+    },
+    {
+      "path": "assets/sprites/npc_neighbor.png",
+      "bytes": 1414,
+      "sha256": "e4ff1eebcc757e4214a04c498f13e6b903da707ae98d7b891604737f669695b7"
+    },
+    {
+      "path": "assets/sprites/rigsby_walk.png",
+      "bytes": 934,
+      "sha256": "b6feb62b8b0e9c9b67ecce7bedf28c2627790704d59b0a8e1f94659a12cea4bf"
+    },
+    {
+      "path": "assets/sprites/will_walk.png",
+      "bytes": 1549,
+      "sha256": "a1318abd20c6bb5254db9a27efc2ef051d80dc307596448eafe2edb768513f1e"
+    },
+    {
+      "path": "assets/sprites_hd/caleb_attack.png",
+      "bytes": 39954,
+      "sha256": "6e87721fc7520519e7f6354fd3a25361c4bc79a00ac475b032cc658d356b0a39"
+    },
+    {
+      "path": "assets/sprites_hd/caleb_celebrate.png",
+      "bytes": 49527,
+      "sha256": "bd4dee8f7680ace81106e4bb2cda320ababe44ec6ffb4c0cc6cc940c56a21af9"
+    },
+    {
+      "path": "assets/sprites_hd/caleb_hurt.png",
+      "bytes": 56029,
+      "sha256": "98bf232ae707f380a1fd76369cc9b58e66008560f2cee3d23e2993616747bab1"
+    },
+    {
+      "path": "assets/sprites_hd/caleb_idle.png",
+      "bytes": 33587,
+      "sha256": "6357f75abdef28d067a478c9076505bab0861cfcc54947a241b90ca144460c43"
+    },
+    {
+      "path": "assets/sprites_hd/caleb_jump.png",
+      "bytes": 34453,
+      "sha256": "9d1f2f93cc0b7223c77061878537e8432faeeb7ea1cf8cfc7b5c8f9d35f3f771"
+    },
+    {
+      "path": "assets/sprites_hd/caleb_walk.png",
+      "bytes": 49989,
+      "sha256": "f725d3a9288ccc7f0587854b5e114c0ff1bf64ffcc57e99dc6c892f0991cb3ab"
+    },
+    {
+      "path": "assets/sprites_hd/daniel_attack.png",
+      "bytes": 46861,
+      "sha256": "d0eae8ba8e346dbe0b6a7dc9dd7edde24c94ff5d18947633b8420c9a5e6423bf"
+    },
+    {
+      "path": "assets/sprites_hd/daniel_celebrate.png",
+      "bytes": 58815,
+      "sha256": "fd80b0dad1c65b3305b883b75af818ce0ea9a9483ff941cc0aedab4e6c4e45c9"
+    },
+    {
+      "path": "assets/sprites_hd/daniel_hurt.png",
+      "bytes": 60497,
+      "sha256": "cade6fa00702b4bbc0a281edb1d2335991957a6988160cc60a8ee4a0a7beb2f1"
+    },
+    {
+      "path": "assets/sprites_hd/daniel_idle.png",
+      "bytes": 38250,
+      "sha256": "a06d585e9e28ef5c554b9835a6d92114e09cbecfb25970852e285fa277bbef69"
+    },
+    {
+      "path": "assets/sprites_hd/daniel_jump.png",
+      "bytes": 39700,
+      "sha256": "1211bf7df835130741b944096b8f28eeaac4cbb7bc5c1d55eecf3b33b61f6b22"
+    },
+    {
+      "path": "assets/sprites_hd/daniel_walk.png",
+      "bytes": 58608,
+      "sha256": "52bde2ab8d81e4257d513fc707e4fb56c2dec90962eea652ab2f3d55c85a0f00"
+    },
+    {
+      "path": "assets/sprites_hd/hoa_queen_attack.png",
+      "bytes": 50136,
+      "sha256": "5495feb5f70ada06f7d6e4b2ecfbe9db55eb624ba7de604e44f48a9a32c6ec1f"
+    },
+    {
+      "path": "assets/sprites_hd/hoa_queen_defeat.png",
+      "bytes": 76305,
+      "sha256": "f87bf9da4d3af618a3644ea09482c56baf7baec1f63ebfd29ab1b4144bd750fd"
+    },
+    {
+      "path": "assets/sprites_hd/hoa_queen_idle.png",
+      "bytes": 49235,
+      "sha256": "d4a3fa5cb7aed6aa0f81fc80fceb92bfaaf0ab56bd0de0bd6243bc1a7ef4ef3c"
+    },
+    {
+      "path": "assets/sprites_hd/hoa_queen_rage.png",
+      "bytes": 63267,
+      "sha256": "dffcfe5f6afc0ea11a47f91e98e6200e1b8778c0093464c2bffe981c819c7522"
+    },
+    {
+      "path": "assets/sprites_hd/rigsby_bark.png",
+      "bytes": 30268,
+      "sha256": "f86f90db59e74c7ee3f2b8bb0412eeb54bd63fe550a79ed4f86e95c40690b444"
+    },
+    {
+      "path": "assets/sprites_hd/rigsby_idle.png",
+      "bytes": 22344,
+      "sha256": "405d803da8788cc454805d7cd06dc2eaa912cc60529cf41e53f5c499e1144127"
+    },
+    {
+      "path": "assets/sprites_hd/rigsby_rescue.png",
+      "bytes": 43323,
+      "sha256": "d3453d6f4e06ab5f800e7d3a0c61d234a2a90dc2ada33cb58cf943aa56c611f8"
+    },
+    {
+      "path": "assets/sprites_hd/rigsby_walk.png",
+      "bytes": 31228,
+      "sha256": "a7988dcc7764d2246d5cb2f79cc52771e738ff136f2a2266ddedec9e96fc5356"
+    },
+    {
+      "path": "assets/sprites_hd/will_attack.png",
+      "bytes": 48336,
+      "sha256": "0726a64509a80f94bdd4a6847760f327390c4c198c4d25f2ac27d8fb8201a93e"
+    },
+    {
+      "path": "assets/sprites_hd/will_celebrate.png",
+      "bytes": 49004,
+      "sha256": "d4cddd75242cfe1090e5795a06f4c8a3d2522ee43cd3c45bd12830fc3a17dc12"
+    },
+    {
+      "path": "assets/sprites_hd/will_hurt.png",
+      "bytes": 56336,
+      "sha256": "f315ec736d3a35d41f6c7db4bcd47657f8e20a28a7f388b972ad486a61da0aeb"
+    },
+    {
+      "path": "assets/sprites_hd/will_idle.png",
+      "bytes": 33553,
+      "sha256": "d65040ecd50f4b547bf91ac472681249e94fffe1f4d216c78f23d3638efaac17"
+    },
+    {
+      "path": "assets/sprites_hd/will_jump.png",
+      "bytes": 35404,
+      "sha256": "9e1b2e7132e522d2952f3ce85e69a7b795d2b2eee3cf35cb0a86166b18cb44c5"
+    },
+    {
+      "path": "assets/sprites_hd/will_walk.png",
+      "bytes": 49738,
+      "sha256": "51238648e29929c44d1c10f5bc29b3dc9544cb6fffc2f57b3573a239019704e7"
+    },
+    {
+      "path": "assets/sprites_hd/zoey_walk.png",
+      "bytes": 3426,
+      "sha256": "85fa7f86c20ab3cbf0220d65456f22201817fd9ae84cd08ffd3d8a9928da3cc6"
+    },
+    {
+      "path": "assets/story2/manifest.json",
+      "bytes": 2583,
+      "sha256": "d367327b69e35c7ac2a57685a5652dc4b812b8503706d9818957a5fdb7ee94ef"
+    },
+    {
+      "path": "assets/story2/scenes.webp",
+      "bytes": 1384810,
+      "sha256": "e938bea98622f4c989c7599f1d56bad7f8e796eca448aab0c4aa9b70c5ad6be5"
+    },
+    {
+      "path": "assets/ui/dialogue_panel.png",
+      "bytes": 7573,
+      "sha256": "2fd8b23f9a3af81550b948388f03d65c2cd9e45682df5c04a9da7ad40e313a52"
+    },
+    {
+      "path": "assets/ui/hud_panel.png",
+      "bytes": 5987,
+      "sha256": "ac115354a9d00a1616a666f61fffdccf71d0850281e2bf8c60a5baaaa8eaf877"
+    },
+    {
+      "path": "assets/ui/journal_panel.png",
+      "bytes": 11433,
+      "sha256": "be50d9f2d63792762f2f4e1703b7c11c786ee6ace398f9446271630c21df57da"
+    },
+    {
+      "path": "assets/ui/objective_panel.png",
+      "bytes": 5942,
+      "sha256": "ea06728c6dd6c8a2d1370c82a8aaa63236ce8b27610f7019c7f12bb284e3dc22"
+    },
+    {
+      "path": "assets/ui/ui_icons.png",
+      "bytes": 1814,
+      "sha256": "b5b36bd01d8f6f7d8886039973c091463095212934c137a8ea7e14bc170174b7"
+    },
+    {
+      "path": "assets/will.png",
+      "bytes": 300,
+      "sha256": "2f75c7df4bdfe73441392170059874b4007ed229854723e655c91f6f4fd5f0b3"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "bytes": 26067,
+      "sha256": "c5da63ce5a0014d559302f11fb28fef165dbad646cad47822d56d812427d536f"
+    },
+    {
+      "path": "icons/favicon-16.png",
+      "bytes": 814,
+      "sha256": "5b5a72487826fc546105fb4292fa09432db6aafd30d3b42ba05121bf98557cf6"
+    },
+    {
+      "path": "icons/favicon-32.png",
+      "bytes": 2527,
+      "sha256": "5c22b82c28c9b3454749f270b71982337aaf3d3b2274c879fd9c533e69095a46"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "bytes": 28585,
+      "sha256": "91bb3d19236b062c18cdf9ac77ff8a92e6096a2e7322b279ecdc03fc0ccf63cc"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 75536,
+      "sha256": "7b70c2dca2e43bac35088e8cea43e57b27d193cb98fac0ed1de0e3f826ba2a39"
+    },
+    {
+      "path": "icons/quest-wordmark.svg",
+      "bytes": 21606,
+      "sha256": "e47a18b91924fb955336d48252dee65e44291223bbee5f4b4e894e8df4dae3d0"
+    }
+  ],
+  "protectedFiles": [
+    {
+      "path": "CNAME",
+      "sha256": "e0767633b1f51bc3da45072deccba2abcf0f03682daaa974cf21dc6b97c90217"
+    },
+    {
+      "path": "assets/story2/manifest.json",
+      "sha256": "d367327b69e35c7ac2a57685a5652dc4b812b8503706d9818957a5fdb7ee94ef"
+    },
+    {
+      "path": "assets/story2/scenes.webp",
+      "sha256": "e938bea98622f4c989c7599f1d56bad7f8e796eca448aab0c4aa9b70c5ad6be5"
+    },
+    {
+      "path": "assets/world1-r3/HC-01.png",
+      "sha256": "40c877a2cec2e5d6bbc1e6eb35d312f9b4c6ae9eecdccb26e45abe9aba37074a"
+    },
+    {
+      "path": "assets/world1-r3/HC-02.png",
+      "sha256": "119781e0508556edf44653fb9275b0b5fabc35d1c3a9eae02a44d6c9f1c7dcdc"
+    },
+    {
+      "path": "assets/world1-r3/HC-03.png",
+      "sha256": "61a82631b7cb34147caf628656c09f4bf2167b9832bf52733fcd561257679b79"
+    },
+    {
+      "path": "assets/world1-r3/PROVENANCE.json",
+      "sha256": "d021dd82340a87235713ae413bb1d3832ff083e9edd68a731e686079c64f1ed1"
+    },
+    {
+      "path": "assets/world1-r3/README.md",
+      "sha256": "aa28c2efa29a65dbf4917f007866f523e1e2bb07c0192f9617ccc98f114208ba"
+    },
+    {
+      "path": "assets/world1-r3/arena-balustrade.png",
+      "sha256": "55f51648beabd8690aea28dd4451ad819c2547d6b346c36545192ddb772ec19b"
+    },
+    {
+      "path": "assets/world1-r3/arena-cap.png",
+      "sha256": "31addac21d4125eceb27032645c24a31cb47491aa0aecd19dc85741cc7c710a3"
+    },
+    {
+      "path": "assets/world1-r3/arena-flowers.png",
+      "sha256": "88d0996870fb21ff9bf51f00178e80fd5bb22f022193719f5ea58792a4d08693"
+    },
+    {
+      "path": "assets/world1-r3/arena-support.png",
+      "sha256": "80ea76fa7508c09431e9e7a519ecb74972c88db3cfdc2c009c7c0f94d0d682cd"
+    },
+    {
+      "path": "assets/world1-r3/atlas-drained.webp",
+      "sha256": "cc7c5d3c3b2bd9a7a8f225084d7b41fdf85992cd07851662aaf9059626e9b3c3"
+    },
+    {
+      "path": "assets/world1-r3/atlas.json",
+      "sha256": "a69090336a7626d0a2534c738093f1150ddcde6ae1edd98287151e3f62bc26b3"
+    },
+    {
+      "path": "assets/world1-r3/atlas.webp",
+      "sha256": "2c4e2379337d49fe84b284fc1f83ce61f917c77d4e49864769e89782da516a73"
+    },
+    {
+      "path": "assets/world1-r3/awning-curved.png",
+      "sha256": "f737eb4dfbe7e958db115cd22d16edd65bd3d6129401211edd020f777c897ff0"
+    },
+    {
+      "path": "assets/world1-r3/awning-striped.png",
+      "sha256": "4422ea9510e358e193d887a095f6c7887c189d3fff086455f1edc5e2ebd79de4"
+    },
+    {
+      "path": "assets/world1-r3/awning-terracotta.png",
+      "sha256": "26f761b5ae9981049c72359756c8ad8c0f71a6dd8634717c5c913c5ec3ec37dc"
+    },
+    {
+      "path": "assets/world1-r3/beach-bench.png",
+      "sha256": "82b92c6c599e55973993b6871e488dc4d9f75a9b55d3c114b948529364cb1503"
+    },
+    {
+      "path": "assets/world1-r3/beach-chairs.png",
+      "sha256": "6818ffae2ec76498f5affcd2d040e23a6e047c2d763785f616056e7671b41f56"
+    },
+    {
+      "path": "assets/world1-r3/beach-palm.png",
+      "sha256": "14467974d67ea53abbc86c91dad971f20e3500e92866dc849e59709f1eeaccaf"
+    },
+    {
+      "path": "assets/world1-r3/beach-shower.png",
+      "sha256": "b6bda2e0c3d061b5d1a20c7143a698c9f4954cb158a8e2ed3bf863e2c6b6852c"
+    },
+    {
+      "path": "assets/world1-r3/beach-umbrella.png",
+      "sha256": "3f68084e6d309144c9c86a51252a85353ca7c21175b9344e0b3d7bfa65ec5fd2"
+    },
+    {
+      "path": "assets/world1-r3/bench.png",
+      "sha256": "a79b010b12d89449df9097a143db96113bc62ed75fd959f14fa8bf9e0f06cc9b"
+    },
+    {
+      "path": "assets/world1-r3/bicycle.png",
+      "sha256": "bdf1b0a8e09f38a845b5438e710354adc91f115689cdcc16fad75c884de8a80a"
+    },
+    {
+      "path": "assets/world1-r3/billboard.png",
+      "sha256": "b0bd4a760df64fa3016adb47c7df297569b52b887ffd2b0aca3993dd7122d3b8"
+    },
+    {
+      "path": "assets/world1-r3/boardwalk.png",
+      "sha256": "5a96f0bd91c21df9f0ac67fc7a08b9952fd739d84dfde86227670e27ba875a06"
+    },
+    {
+      "path": "assets/world1-r3/bracket-a.png",
+      "sha256": "862b97410d5a0ed317020cd486c3c400f41d40fc699d96b86a4054a491dc8284"
+    },
+    {
+      "path": "assets/world1-r3/bracket-b.png",
+      "sha256": "28f9fd5efeba46b0c93bdea1419dc23401198523178d3bdf42d016d46aee46d7"
+    },
+    {
+      "path": "assets/world1-r3/bracket-c.png",
+      "sha256": "82517b5ad1b48cae0929d3b49113189392da4bfd2b7ccc0fb4f9e3dff412df2f"
+    },
+    {
+      "path": "assets/world1-r3/bus-shelter.png",
+      "sha256": "e5234fa7a6506b274308173982e83bd912866abb7f53121e842c4707eeebc6a8"
+    },
+    {
+      "path": "assets/world1-r3/cliff-body.png",
+      "sha256": "5b23a7dd1bf16e017c06b9bd117ef651a713510347323d8b489ec6659f7240d5"
+    },
+    {
+      "path": "assets/world1-r3/cliff-cave.png",
+      "sha256": "e693e3de2766ce78a4b5ed3201fa0d9548a1547c5cbb301cefb3d05f341b6bee"
+    },
+    {
+      "path": "assets/world1-r3/cliff-ledge.png",
+      "sha256": "704964e82701ec2f49676121f84b02722946d3e96debc7d66f43876bdaced03c"
+    },
+    {
+      "path": "assets/world1-r3/cliff-mass.png",
+      "sha256": "50a4489c380ce272d755bbe0a5f712bfdd40ffbb7b587f4ea31357e47b42b505"
+    },
+    {
+      "path": "assets/world1-r3/coast-cap.png",
+      "sha256": "385b5f5d8a293ae1cf9ef5a8b8aa53a8dbfa79ab32b2973f568eb40420e3dfd6"
+    },
+    {
+      "path": "assets/world1-r3/coast-grass.png",
+      "sha256": "836d41b4d375c9a6035ab1450cb693c9e67877d96e48385bd2d62c0006eee9bb"
+    },
+    {
+      "path": "assets/world1-r3/coast-sign.png",
+      "sha256": "042146e6f7f23fa279c9dfab68c954b3a58f380028c9458ae13a9b206576b466"
+    },
+    {
+      "path": "assets/world1-r3/column-classic.png",
+      "sha256": "1e33fbb0bd30769ea558c988179b408a23e0cd4c634a64dc11c92ea26529eee4"
+    },
+    {
+      "path": "assets/world1-r3/column-gold.png",
+      "sha256": "3e236ee89a7e2c379ab590f2c2449b4850682f5ebd76cbdf15faad0c96195e4d"
+    },
+    {
+      "path": "assets/world1-r3/column-slim.png",
+      "sha256": "4d2efff1688fd7430d1c931d20df2672f1434789028149fb80eb22fb7eeea214"
+    },
+    {
+      "path": "assets/world1-r3/court-banner.png",
+      "sha256": "62579cd0c0cb4523fbe5492cc8db9f040517c6036ba6f183d04a766af9934634"
+    },
+    {
+      "path": "assets/world1-r3/court-house.png",
+      "sha256": "efbec02d60d2b87e21153431f0c036afda850bd5c740b2b663d262a4fe9ea166"
+    },
+    {
+      "path": "assets/world1-r3/curtain-gold.png",
+      "sha256": "1023280fe193d374105bc1c7ff17b90499dc89a2471e3ff75af23aaf2680c947"
+    },
+    {
+      "path": "assets/world1-r3/curtain-purple.png",
+      "sha256": "c7c2811d64f8a3ee7d9bc0febcf8468e4d66fd15c85eac672e4f217a96c05f4d"
+    },
+    {
+      "path": "assets/world1-r3/door-arch.png",
+      "sha256": "bfb91e8a2889be5911ff6244508d8e5d89992053f72c01055ccd3c5ef383ef8b"
+    },
+    {
+      "path": "assets/world1-r3/driftwood.png",
+      "sha256": "1b544a773adbcf625c5f1dee61069f75f3d6f74a4556dd028f325db72d041ab3"
+    },
+    {
+      "path": "assets/world1-r3/floral-arch.png",
+      "sha256": "5c57e348eff390ca454792372f052341300fcd6117c38d6b5290a49509adaaee"
+    },
+    {
+      "path": "assets/world1-r3/flower-tree.png",
+      "sha256": "9119e13dcf239ecdb0156f1b228feb51fa6c0504ce0f174c917b855cf4cf3dcc"
+    },
+    {
+      "path": "assets/world1-r3/fountain.png",
+      "sha256": "8731790ea5bdefe2f03380670f972934ab58aad291f9daf454042dd760ba8b68"
+    },
+    {
+      "path": "assets/world1-r3/ground-coast.png",
+      "sha256": "ad061d10bea0d92d60329be5f583a7a7e324446a2a328bd145d9098b505ade58"
+    },
+    {
+      "path": "assets/world1-r3/ground-marble.png",
+      "sha256": "8f590de66befd466a5040ad88541afe196ada1a533f39fd8868aa7bf694b13ab"
+    },
+    {
+      "path": "assets/world1-r3/ground-rockwall.png",
+      "sha256": "3dc3df9303a502292e7b9e4fe312710f3b1a4b78299acde6423fd8a42dbde6a6"
+    },
+    {
+      "path": "assets/world1-r3/ground-sand.png",
+      "sha256": "8fc3602cae0a91babafe91058a7a9bfbb4b8b5a4c2105a40089971b1b52099ca"
+    },
+    {
+      "path": "assets/world1-r3/ground-sidewalk.png",
+      "sha256": "c50071b218cc790cbbdfa9bc92f24045720e9047fa5a643dd0539a9aae79dc70"
+    },
+    {
+      "path": "assets/world1-r3/ground-wall.png",
+      "sha256": "4c2006c03ffd9281c68c9a1f5f6b0c279a00578c207c0d0ff0f67f4ff60671d4"
+    },
+    {
+      "path": "assets/world1-r3/hillcrest-sign.png",
+      "sha256": "e7c9dd277087d2fc6de9ac07b001799d44fae75af8e84a8abbcf1a466a2fcc9c"
+    },
+    {
+      "path": "assets/world1-r3/justice-statue.png",
+      "sha256": "ea4454a407d0116348aca8b1f9c2dc99df32226143af030f71618b09ef65b5d2"
+    },
+    {
+      "path": "assets/world1-r3/la-brick.png",
+      "sha256": "ab39178811e0f9da474ae532993d1c0caf4c74bf709d2eac3eefbb444df62978"
+    },
+    {
+      "path": "assets/world1-r3/la-cafe.png",
+      "sha256": "8371e4057cca3c7fea7ef573538ed553ea9e10635d30482c22c2817c1d1f792c"
+    },
+    {
+      "path": "assets/world1-r3/la-florist.png",
+      "sha256": "e0f7d6a7710616ef6f046c42809cb7e43ba5385224e0f3eed8753605bf4907ab"
+    },
+    {
+      "path": "assets/world1-r3/la-glass.png",
+      "sha256": "0c6f613d04fab30d7e4d780cafc3fc660c0b7b0f3574506bcfee9e3f49b5c688"
+    },
+    {
+      "path": "assets/world1-r3/la-theater.png",
+      "sha256": "37c48c4d79c297231ace06ba6f6a87f7721be46807bd468d4c7b56e5240f49ac"
+    },
+    {
+      "path": "assets/world1-r3/lifeguard.png",
+      "sha256": "fa195dca2895e48b75fb9e709b42ca0601715e4719369aa1808177d29f61905c"
+    },
+    {
+      "path": "assets/world1-r3/lion-statue.png",
+      "sha256": "8ba79297ebbaa07a12957da6cc08d6febd2ada08a1872a749b152274ef6e77c4"
+    },
+    {
+      "path": "assets/world1-r3/mailbox.png",
+      "sha256": "f171ef5eeacf8f5eb1e1d5017b2ae073e37c0475c4f500e8f5cf5405fa12282d"
+    },
+    {
+      "path": "assets/world1-r3/neon-city.png",
+      "sha256": "9a920acac9282d66df53677f051b4f73fd50061b13d3fa4f5868928e88171a25"
+    },
+    {
+      "path": "assets/world1-r3/neon-cocktail.png",
+      "sha256": "ff15a7464071ffa33845b42d835e111cae232624afdc159c4b44b0d8a68c7e75"
+    },
+    {
+      "path": "assets/world1-r3/neon-film.png",
+      "sha256": "8c69f2e42475c30e3dd099f9da99b0ffbe9e20bacf1e14501b7c630e9be5ae30"
+    },
+    {
+      "path": "assets/world1-r3/neon-palm.png",
+      "sha256": "45126dc6ff761308f279a0c960796c71a1021d8f059bcc90f980a3d96e8cdf0d"
+    },
+    {
+      "path": "assets/world1-r3/neon-rainbow.png",
+      "sha256": "20e04be35caa6482ff61b63272bd0d76278afdddc490f2120bd8fdcc52371d60"
+    },
+    {
+      "path": "assets/world1-r3/palm-fan.png",
+      "sha256": "995f032b70bb06110a6d0598089ffd30a907bfa484e0df0a39c06abd1b9a1c1c"
+    },
+    {
+      "path": "assets/world1-r3/palm-lean.png",
+      "sha256": "4984f1c6af2764a564f9071b30ecdce1ef9643646f3840e9563adda5ec1c6dc0"
+    },
+    {
+      "path": "assets/world1-r3/palm.png",
+      "sha256": "008921a93817e3f75bf789fb08ae7ff267b9a13ccca4008accfbae28fbb6ab69"
+    },
+    {
+      "path": "assets/world1-r3/parking-meter.png",
+      "sha256": "f3a0f9e651341de47a94d8de6b0492d538e737a958545cdea2cce69c2b1099db"
+    },
+    {
+      "path": "assets/world1-r3/patio.png",
+      "sha256": "eaf5273934654e3cdb7083f74f091d36dc6ad4b2e5cce0362b0d41e5c288ed88"
+    },
+    {
+      "path": "assets/world1-r3/pier.png",
+      "sha256": "9e08eb700c7f34ad7db248cfb22bb6b90303e33b75d56429d2f0843d51f27c33"
+    },
+    {
+      "path": "assets/world1-r3/planter-long.png",
+      "sha256": "07bc334f7bdfd2efb2cc2935f91bcd80736b316f0eb1e30b61b951b145f16c2d"
+    },
+    {
+      "path": "assets/world1-r3/pot-agave.png",
+      "sha256": "0854afd1d9e29cc6353080df224d3899963969bb5a2eb321069f0f33a9766835"
+    },
+    {
+      "path": "assets/world1-r3/pot-flowers.png",
+      "sha256": "9d02f5fa5a0af688f70b99626e6ff5d3fe5b2c82f4bbc5b0f3c014b523a41a6e"
+    },
+    {
+      "path": "assets/world1-r3/pride-banner.png",
+      "sha256": "7cd8de23ac154004a86489392f37a5a779489484b2ad393cdbfb97a90d7cea76"
+    },
+    {
+      "path": "assets/world1-r3/pride-flag.png",
+      "sha256": "20453870f5038825108f8e52d0f213016d2f8a503219bf633731482251d341da"
+    },
+    {
+      "path": "assets/world1-r3/pride-mural.png",
+      "sha256": "a452d8be7996732789208468d3a5982197f4ab51b7797d6ab9e43998bdc04da0"
+    },
+    {
+      "path": "assets/world1-r3/queen-banner.png",
+      "sha256": "918ee351a73243847606adb471bf9a7071c94cada9dac9e90ac0f2fbe41a400c"
+    },
+    {
+      "path": "assets/world1-r3/queen-palace.png",
+      "sha256": "e2b3c0c33591ffbfc8aab79f7958edbcf26a0b2b47837c73383a410cb989d29b"
+    },
+    {
+      "path": "assets/world1-r3/rainbow-arch.png",
+      "sha256": "db2065ca91a2c2bea5b5225234ef3f05283fe1e6fa967cea22b7815e8d1b579a"
+    },
+    {
+      "path": "assets/world1-r3/reflection.png",
+      "sha256": "24ba60ebf731c62487b2c99dfbc4784ba6c6066db8a35d2fb790c9749e8b21af"
+    },
+    {
+      "path": "assets/world1-r3/roof-utilities.png",
+      "sha256": "3a28620433fe44263a8513b933e547e6d5a1a0ffed1ab00ef7462791aa4271a2"
+    },
+    {
+      "path": "assets/world1-r3/scooter.png",
+      "sha256": "9898b1a9b941afa889e35cbeadc13f59c3b66f215f0a7414cc169fbb2a241e7f"
+    },
+    {
+      "path": "assets/world1-r3/shop-bar.png",
+      "sha256": "98f5eb6c6b132c490728c122c24b31fecc08ffd7a8f9591da3b9338ed69e462a"
+    },
+    {
+      "path": "assets/world1-r3/shop-books.png",
+      "sha256": "79c80fbca82ddc2b096c85202be981a7d40f24c9ab39c7364399dafb961a59f3"
+    },
+    {
+      "path": "assets/world1-r3/shop-flowers.png",
+      "sha256": "229618c4922d7a3c517128806f4026f819691aed39289dd15df34a2f1df3736b"
+    },
+    {
+      "path": "assets/world1-r3/shop-gym.png",
+      "sha256": "bf005e86772469938afb950b003442c3d29b4cb63ed0d201c96727cba2c3a683"
+    },
+    {
+      "path": "assets/world1-r3/shore-rocks.png",
+      "sha256": "58360be3d176d5f6d06ffeb8b01a33db0e8c6082384762230399e8245acd0c49"
+    },
+    {
+      "path": "assets/world1-r3/sidewalk-drain.png",
+      "sha256": "a3d96e9ec162866c4f6e654d75699bec6b88b2ee998799d4e41660b70d088124"
+    },
+    {
+      "path": "assets/world1-r3/stone-cap.png",
+      "sha256": "c647cebd90c67f289326901ffcdc19e28aa7a401ea8c01329bff659fae6ab6e1"
+    },
+    {
+      "path": "assets/world1-r3/streetlamp.png",
+      "sha256": "97eec497d70e7a7e0277fc15b41ff25b2c5551ec3bc7335f59a67d4df0b24842"
+    },
+    {
+      "path": "assets/world1-r3/string-lights.png",
+      "sha256": "b693065c90706eecf69bc3ce57aefab383281aa6afb8e641b5d74cb4963e188c"
+    },
+    {
+      "path": "assets/world1-r3/surfboards.png",
+      "sha256": "0876a696d74ee476db0ec7387cc8f74c663f1056f987e23acec08c5fb411fd92"
+    },
+    {
+      "path": "assets/world1-r3/table-chairs.png",
+      "sha256": "1aa95782de31f011096fb15e50e2f7c891863a93cb9ff7270038b2c9d952748b"
+    },
+    {
+      "path": "assets/world1-r3/telescope.png",
+      "sha256": "203d88e1babfc146329b2b5db77ef7a7c1374676267f6eb93c90915fbd1dd314"
+    },
+    {
+      "path": "assets/world1-r3/tide-pool.png",
+      "sha256": "dedfb8cc414d7e213251dc4d0eb24345787ac033e6e72cd6275e5124a404d614"
+    },
+    {
+      "path": "assets/world1-r3/tile-mosaic.png",
+      "sha256": "20f473e0aa85bc891c10e9cd493b91e2ff5af89e5f1ab300645813ef8eda33f7"
+    },
+    {
+      "path": "assets/world1-r3/trash.png",
+      "sha256": "fed14509dfe774c06af7b37f245d134d78593f33650d7676ee5f401045e66472"
+    },
+    {
+      "path": "assets/world1-r3/tree-planter.png",
+      "sha256": "6719ce52de07d738e5bd714120dbeda39a47c2a628a53db81abee309b6358a6b"
+    },
+    {
+      "path": "assets/world1-r3/urban-arch.png",
+      "sha256": "c0139400f81908c859de3002e62d792b94915cfc8498183a705fc37744be5206"
+    },
+    {
+      "path": "assets/world1-r3/urban-bench.png",
+      "sha256": "bf65710d83701d87e6b4fea0141d4f3abfe9c5043f53d94aeebfbc0bae5d6ad7"
+    },
+    {
+      "path": "assets/world1-r3/urban-crosswalk.png",
+      "sha256": "95cbaf32b82f228710e88b8b4ed2ba974018b8255e92c1012d5c08fc258fbf5f"
+    },
+    {
+      "path": "assets/world1-r3/urban-curb.png",
+      "sha256": "efb6b7af2c0c087e8b411b3dee562ecf43186a257f7020389d8aa4042088cdfe"
+    },
+    {
+      "path": "assets/world1-r3/urban-door.png",
+      "sha256": "4e3f40bc1bbcf8ebb942fdc7f102fdeea0b3e75dc84292c8ec1271690114c237"
+    },
+    {
+      "path": "assets/world1-r3/urban-ledge.png",
+      "sha256": "b2c9ee58eeba0b48243abd0d12e91723820a269080b8b4423c46cd7ea1e9ce8a"
+    },
+    {
+      "path": "assets/world1-r3/urban-palms.png",
+      "sha256": "e3d38189c02c1df611eb5c04b1fdf454a6c906feb07824e0829af510f265d3ad"
+    },
+    {
+      "path": "assets/world1-r3/urban-planter.png",
+      "sha256": "f8c70bcc5df1d903ccd972815b7a234f39ea28c9348fba9f2a3c1028e99fbb71"
+    },
+    {
+      "path": "assets/world1-r3/urban-roof.png",
+      "sha256": "32815a13c8225258905fbc57086fcf4ef56fd95cbdc3fe8351e18e8f0a560cfd"
+    },
+    {
+      "path": "assets/world1-r3/urban-window.png",
+      "sha256": "d9479072e636bac0f02af216f11b7a010f8a1c870c802088f70a2b1614fff55a"
+    },
+    {
+      "path": "assets/world1-r3/utility-box.png",
+      "sha256": "64f902c6cf3f743d21a1d687f107c40d13ac0c9b6c542bd45a550f38bdc8cba0"
+    },
+    {
+      "path": "assets/world1-r3/water-tank.png",
+      "sha256": "237b8e6d65e83cca25972c03f3fb9fd46327f8baafbcf775f8006cb9a6c57bd0"
+    },
+    {
+      "path": "assets/world1-r3/wave-a.png",
+      "sha256": "215104ec077221c4bc5bc945a5801af8e79c79803839d936135cdc3f4c331ef8"
+    },
+    {
+      "path": "assets/world1-r3/wave-b.png",
+      "sha256": "ef8863fd3e3e80e31166835e62fd690b326b94cd078624042644bf3745c52788"
+    },
+    {
+      "path": "assets/world1-r3/wave-c.png",
+      "sha256": "bfe85babe39c0252b6aad2ae8c0eb3579676323d739cdaa8c8d5f27eaddf1d48"
+    },
+    {
+      "path": "assets/world1-r3/wood-cap.png",
+      "sha256": "d0e25eb91c5f892151a677daedf47da1cea1d81c0af7f0101ada6f1735455f79"
+    },
+    {
+      "path": "assets/world2-r3/PROVENANCE.json",
+      "sha256": "d89276867d77b963a3d0e3ff47fa4b8fed02a2d2eb6b99293db481266bb49640"
+    },
+    {
+      "path": "assets/world2-r3/README.md",
+      "sha256": "fc1789d30596552235ab583ec2c91dd8a07f3d856039d5039ce91dbf2becc759"
+    },
+    {
+      "path": "assets/world2-r3/atlas-damaged.webp",
+      "sha256": "5c990cd0ea71d5f8f6fddb80d3de7e1cd8c411da3ada3a67ed20ed87c428693e"
+    },
+    {
+      "path": "assets/world2-r3/atlas.json",
+      "sha256": "9625ee01493b14aff0bed74f97f2e3ead1ba99ac67098dbbfc44753ed2803f96"
+    },
+    {
+      "path": "assets/world2-r3/atlas.webp",
+      "sha256": "55deaf9ed794c16afa9e35bd10a82f117c55a8599aac3ff1bf7728102d95c62c"
+    },
+    {
+      "path": "assets/world2-r3/bank-dark.png",
+      "sha256": "447b6276974c96c9ad9afc5be13797c64f2d160c594d0f5748b0cb40d532e41e"
+    },
+    {
+      "path": "assets/world2-r3/bank-granite.png",
+      "sha256": "20b2423fdd154daceb645e74d391f97d39889bd981d3b8aca3bc59f30cbf7545"
+    },
+    {
+      "path": "assets/world2-r3/bank-rock.png",
+      "sha256": "489881afaac252dc4fc16bc3d6c158079e8524db764176ece25b3e5259b19133"
+    },
+    {
+      "path": "assets/world2-r3/bush.png",
+      "sha256": "6964e3be11feb86abcf4d30da89f9265236d863813be9b13b5083cfd0fe6c932"
+    },
+    {
+      "path": "assets/world2-r3/camp-chairs.png",
+      "sha256": "dc57490ace3f1ffec1acba27790aed36a410f0202b41ff03934987914dee764d"
+    },
+    {
+      "path": "assets/world2-r3/camp-lantern.png",
+      "sha256": "cc0a016b4a6971e0a0478d4915547cf5d47f724eb2d6289998aeaf6680d1e3db"
+    },
+    {
+      "path": "assets/world2-r3/camp-tent.png",
+      "sha256": "ffd911c30c593ce9633206d4b83abd07b8d49a9033663c80a3dc54741c8f7f16"
+    },
+    {
+      "path": "assets/world2-r3/canoe-shelter.png",
+      "sha256": "47ce3dc97b8eebb2e34c650441f76466ac56b3e90a4fb04879a84224d94a0359"
+    },
+    {
+      "path": "assets/world2-r3/cave.png",
+      "sha256": "2a4494e1a009bd5550528d97ed247fb61821cb24a577ad0bab469eee5776b5c8"
+    },
+    {
+      "path": "assets/world2-r3/dock.png",
+      "sha256": "daed3425246ad20690602b7de98ad2697fee28f63d91337ea731bf7cac65dca3"
+    },
+    {
+      "path": "assets/world2-r3/earth-a.png",
+      "sha256": "8665594988c4d3b8e3b6379d739ef6f06c7862c5fa8ec4a3c9ea850af2a37932"
+    },
+    {
+      "path": "assets/world2-r3/earth-b.png",
+      "sha256": "0f5cd11e2538405f80964ea07c3df8238903efcf835ead54c5f28a99ec347076"
+    },
+    {
+      "path": "assets/world2-r3/earth-c.png",
+      "sha256": "69a4b4b824d3748a978a9d0e47042cc514643a6478ff5378919ec60a9a89d947"
+    },
+    {
+      "path": "assets/world2-r3/fern-bank.png",
+      "sha256": "ac1b6460ddbb58c428a74907706b4343609cd80c633508b41dfa13f854fdb6e5"
+    },
+    {
+      "path": "assets/world2-r3/fern.png",
+      "sha256": "bbe591341fb41f44e80e0a0754331be9282a233479f6c8073a9e3fa695cc49ae"
+    },
+    {
+      "path": "assets/world2-r3/flower-lamp.png",
+      "sha256": "9d8e3a1ba62e3fbfa9050a84317fd4b91d7cde0ca4c8e4bee5061510dc877aa0"
+    },
+    {
+      "path": "assets/world2-r3/forest-boulder.png",
+      "sha256": "71dccec051e123fa6c86011aed7b7bf76d66f57f2ad0936cc8a7ea650ec99d54"
+    },
+    {
+      "path": "assets/world2-r3/forest-cap.png",
+      "sha256": "5283a3bd4388a89063521ce1b3429701bb4771b74b8b0954940313fca1700788"
+    },
+    {
+      "path": "assets/world2-r3/forest-pine.png",
+      "sha256": "494584250a5194743a842fd84378433314f767f1f523f8f7aeb6a8d25730955d"
+    },
+    {
+      "path": "assets/world2-r3/gazebo.png",
+      "sha256": "bf0bcb5f4d90051517940807144c67b84699a28d50b4f419871660cbd1b0672f"
+    },
+    {
+      "path": "assets/world2-r3/lake-bench.png",
+      "sha256": "b5866ec4e056fe2637f62c582fcf2bb6dd0304721a625e702dd5a5566e42de33"
+    },
+    {
+      "path": "assets/world2-r3/lake-boat.png",
+      "sha256": "d4856f842ceb1236f84476704cb689486637c550d7e53a2fe01c9ad297d49279"
+    },
+    {
+      "path": "assets/world2-r3/lake-cafe.png",
+      "sha256": "f2298afea1815fcaf61764d7249cc0e882bc1fbe89704fd0ade0ea77829c4fe6"
+    },
+    {
+      "path": "assets/world2-r3/lamp.png",
+      "sha256": "61e6e635244c79c118910128f71110f1e9268afbaa56f1957616203000ef6487"
+    },
+    {
+      "path": "assets/world2-r3/lookout.png",
+      "sha256": "c97eefe8dfefb0ad4918bddc8faaa52d5c3ec45dd3f50f4a813cbadba7417639"
+    },
+    {
+      "path": "assets/world2-r3/moss-boulders.png",
+      "sha256": "ea411fd0563619b2c93db8c2cbe403333dc9b4fe6a6278f83421101db812ace3"
+    },
+    {
+      "path": "assets/world2-r3/moss-log.png",
+      "sha256": "7546dcd4684cf23627a05edec264f297a0e954759513d74bd62b36ad2472bbbc"
+    },
+    {
+      "path": "assets/world2-r3/mountain-lamp.png",
+      "sha256": "c770b848767f097bac9f7f33c2671d42594cf883bd519eba5dbf0d22b512c5c6"
+    },
+    {
+      "path": "assets/world2-r3/notice-board.png",
+      "sha256": "428b2e5b62c18485bc05c7cd4fddf0defebd167a344294d4f0cb81f47370ff4d"
+    },
+    {
+      "path": "assets/world2-r3/picnic.png",
+      "sha256": "a3958f279141b923a295c91287e12da459b71d6eba50cb402c2eea3bc6ba7e58"
+    },
+    {
+      "path": "assets/world2-r3/pine-a.png",
+      "sha256": "56775200d36be8ab7d9dc5bc3def895299bf83aed17716653dde4a60799f3794"
+    },
+    {
+      "path": "assets/world2-r3/pine-alpine.png",
+      "sha256": "25f77de936b56238086804f46679b04f1bb95035b58a1b65c16ebe1c5e0e9cf9"
+    },
+    {
+      "path": "assets/world2-r3/pine-b.png",
+      "sha256": "8228cfa4dfaed3b71cd2eef8e1a296357d4b3288edb4de6576d0ca72f2a50ee5"
+    },
+    {
+      "path": "assets/world2-r3/pine-c.png",
+      "sha256": "0959033da224f91aff5539834f442697533ce0b70ef0a3770ea91989852950fe"
+    },
+    {
+      "path": "assets/world2-r3/pine-small.png",
+      "sha256": "1c30f32b39dceb4b6e0ac64e5adfa796602241d2ee51aef21c26308e9af0b412"
+    },
+    {
+      "path": "assets/world2-r3/purple-flowers.png",
+      "sha256": "01efecb2bb1044ed2c0b299abd31a1b29e0d24b29402d4dbbb66a856ebacea23"
+    },
+    {
+      "path": "assets/world2-r3/ranger-station.png",
+      "sha256": "2c4c706ec19653a647c174ccad3a73cb6d8a339ea672f9178cac5b7789e01fdc"
+    },
+    {
+      "path": "assets/world2-r3/rock-cap.png",
+      "sha256": "93dd91715acc9728759a24a4f4e0b83c1ecb1dab9e345430d3791c9180920ee6"
+    },
+    {
+      "path": "assets/world2-r3/rock-cluster.png",
+      "sha256": "14e2603909c1d012367eea9054c32078d4081c04e1b6ce560f60200275164433"
+    },
+    {
+      "path": "assets/world2-r3/rock-face.png",
+      "sha256": "3159d819697a81036f1a47bef383f2622100ffe02028f935ec5400ef6644b8f2"
+    },
+    {
+      "path": "assets/world2-r3/root-flare.png",
+      "sha256": "bd755b3f5befd20bc4e0cd06fff4632f67e75b3c19e9f1a0928cb4f754d8543b"
+    },
+    {
+      "path": "assets/world2-r3/rope-post.png",
+      "sha256": "13f1be210d84531a7dde9a0fe4ef822c78ae83c379d0200400ca70f5f0650f5c"
+    },
+    {
+      "path": "assets/world2-r3/rope-rail.png",
+      "sha256": "ec76222ee60f1cd72479cfc43d0f93f293de66ec2c1f616727e8cdc444f0c957"
+    },
+    {
+      "path": "assets/world2-r3/shore-lodge.png",
+      "sha256": "fa34b3ba826e0de5ec3c8aca37a07fad0b0a248a5d30e86989da14ccddf40ce0"
+    },
+    {
+      "path": "assets/world2-r3/soil-face.png",
+      "sha256": "1fa8e47b7068b68c12b18065807aef92d66744ce3d3fcbab1e8468618356e194"
+    },
+    {
+      "path": "assets/world2-r3/stone-cap.png",
+      "sha256": "97cb23cb3da1fd92ddb5e5ba0f597a41a2e1e78016dbcdba01e761427677f7e1"
+    },
+    {
+      "path": "assets/world2-r3/stone-ledge.png",
+      "sha256": "6abb4e23824b8dae8b429a745ad1534eac8596f5979275132622437c7d7c4f3d"
+    },
+    {
+      "path": "assets/world2-r3/stone-support.png",
+      "sha256": "674de5c6e1f6926bcdea77293ef0909dbe3d94649f55d77c1a3876f84adb1943"
+    },
+    {
+      "path": "assets/world2-r3/stone-wall.png",
+      "sha256": "845457d0a9b4d8020261945be737b9061dd620ad1f7179575b99eb379d994eab"
+    },
+    {
+      "path": "assets/world2-r3/string-lights.png",
+      "sha256": "50a05f61dc3d7904b1fef6f2cddd1cc589484ba11c0adb5032ffbb8693815577"
+    },
+    {
+      "path": "assets/world2-r3/stump.png",
+      "sha256": "925ddec1371277b565a83636c876a787cf65645460baee58897a513f11f6d09c"
+    },
+    {
+      "path": "assets/world2-r3/supply-store.png",
+      "sha256": "1953bf7993bc13885be7bafafa6a71f1b211601bbdb15564cbe567ff6dfb0f0e"
+    },
+    {
+      "path": "assets/world2-r3/tahoe-sign.png",
+      "sha256": "be4306657daf2a9a479a28a25e8a05da4fa88dd108cbbfa751081fb3d73846cc"
+    },
+    {
+      "path": "assets/world2-r3/timber-cap.png",
+      "sha256": "ee57486548e479af72ce29eb741261df20948bb441c458c8e4e00dac9373546a"
+    },
+    {
+      "path": "assets/world2-r3/timber-support.png",
+      "sha256": "00d1344b9c0b89c2863169e10f77a73d6496a97d25a0fd578fad8791d5ac723e"
+    },
+    {
+      "path": "assets/world2-r3/trail-map.png",
+      "sha256": "6d4aaa40532a726888561fe3bd13aaf7939d00f579c5b574c22a7aec22d2a0a9"
+    },
+    {
+      "path": "assets/world2-r3/trail-sign.png",
+      "sha256": "1837a7eaa2f0fcc195abd214e9855a2114044c4df22adf16faab15c73751cbde"
+    },
+    {
+      "path": "assets/world2-r3/water.png",
+      "sha256": "f6df4d6cda569e4f3150c01044deae6437e881c2543670c338949819795ab980"
+    },
+    {
+      "path": "assets/world2-r3/waterfall-rock.png",
+      "sha256": "25f86c028d752e06ed982dd7fa027257e6177deb5ee4cbd9b617459d288c67b7"
+    },
+    {
+      "path": "assets/world2-r3/waterfall.png",
+      "sha256": "3bf7a8fb0cac6ac93d0e0759e70b3930bec4f626afe8652884c43efdb2cc467f"
+    },
+    {
+      "path": "assets/world2-r3/wildflowers.png",
+      "sha256": "cae8f170f1f743b5d95d84d44b09a881ad332e7a07dc21d9232cd9c1c83700d0"
+    },
+    {
+      "path": "assets/world2-r3/yellow-flowers.png",
+      "sha256": "a4b6566707a8a1d82f5f66f7a78d888aac9e706c50f5688ec76603bcbdc4ce9f"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "sha256": "c5da63ce5a0014d559302f11fb28fef165dbad646cad47822d56d812427d536f"
+    },
+    {
+      "path": "icons/favicon-16.png",
+      "sha256": "5b5a72487826fc546105fb4292fa09432db6aafd30d3b42ba05121bf98557cf6"
+    },
+    {
+      "path": "icons/favicon-32.png",
+      "sha256": "5c22b82c28c9b3454749f270b71982337aaf3d3b2274c879fd9c533e69095a46"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sha256": "91bb3d19236b062c18cdf9ac77ff8a92e6096a2e7322b279ecdc03fc0ccf63cc"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sha256": "7b70c2dca2e43bac35088e8cea43e57b27d193cb98fac0ed1de0e3f826ba2a39"
+    },
+    {
+      "path": "icons/quest-wordmark.svg",
+      "sha256": "e47a18b91924fb955336d48252dee65e44291223bbee5f4b4e894e8df4dae3d0"
+    },
+    {
+      "path": "index.html",
+      "sha256": "87882afb87916e4242251b48665592036d809e4887ebf0bb640528d3ea900b3c"
+    },
+    {
+      "path": "js/app109.js",
+      "sha256": "2cc900a693b3dcee5a17e555eeb88ce6eb77f41af194ac2962ceb8c0eb52d272"
+    },
+    {
+      "path": "js/core/quest-audio.js",
+      "sha256": "4147c8403c5e7c01209ad16da28525e2df2bd474f1c29e750d9770e7da88207b"
+    },
+    {
+      "path": "js/core/quest-core.js",
+      "sha256": "ede10945afc25b2dd45a0b3c4b083e5d3c0b3f92aacf715aaf2a075363b5e0c3"
+    },
+    {
+      "path": "js/core/quest-journey.js",
+      "sha256": "8f457387e1b2d3cdf814f48ca88d64a93159b5ba041f568c6c5ea81e3e1fc84c"
+    },
+    {
+      "path": "js/core/quest-runtime.js",
+      "sha256": "63f65076be4548a417d120f149e7b94bc10400ea184fdfb6bc8295db1d079019"
+    },
+    {
+      "path": "js/core/quest-socal-art.js",
+      "sha256": "45047843ecdeea682d7b364d67fdff13650e77057655548ffe3650c1b0ab1368"
+    },
+    {
+      "path": "js/core/quest-story.js",
+      "sha256": "fe98cd60746c7f6320186cbcbf87a8eac0ada506720fab3d1af20a4c63379866"
+    },
+    {
+      "path": "js/core/quest-survival.js",
+      "sha256": "433fe9aae4c9c6f8d422280f55b2c718a41cd43be04667cc4b307507dbdc95bf"
+    },
+    {
+      "path": "js/core/quest-tahoe-art.js",
+      "sha256": "3b6e50090e9d1e3769fdbea88298c2a6b6edd9d9a8a49bd7fc55e1afd31f0c20"
+    },
+    {
+      "path": "js/tahoe253.js",
+      "sha256": "5ee923faf9cea01584ffa593ac642dda6648e9a66e7a5d4a6e525c83cc548530"
+    },
+    {
+      "path": "js/world-alaska.js",
+      "sha256": "9e0073458e44805693032c1de0caf0522487e54419d300eb91b718203a78d7b0"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "9a3bf606acffe0fb7540388e75441f2be93e760338b1d7abec7aa02076c1bbbc"
+    },
+    {
+      "path": "tahoe.html",
+      "sha256": "cdf6932a7f1a6c18a9b88bba6aac8d1969a979a478a919a912cde7cf2b8d9084"
+    }
+  ],
+  "protectedFunctionRanges": [
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "makeEnemies",
+      "sha256": "8081f679b1482f7916d94017c881d8b3d21a90f5b4a6bdaec5682b2352452142"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "message",
+      "sha256": "06b69d015d33cd880ae4eb444b43ed641f84aedd75f59b7d066c66f83c11e875"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "objective",
+      "sha256": "e30a5d5f10f535092309ddfa89f55242addfa5dc6685c425b26cfa9a1c255d59"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "hud",
+      "sha256": "8d75dc25f4473b7b66a44a451452a5f4efbeb97cea5cb5b56ba1ae82d1ee481e"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "save",
+      "sha256": "d4347a2c274d414852d4d1c8c81bd49f44800d8218126c52d08a656f297647b8"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "load",
+      "sha256": "6ac700b690ec6fae4df8ac8b8c8828bf9cd09881cba1c61d903f6b8e1c0a3a4a"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "startPipelineReplay",
+      "sha256": "4c13d27c4aff8525c6443210f695ee6f9efea82ad4e64b78ed9a7b271496bfe0"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "returnPipelineReplay",
+      "sha256": "a28c36c6da188b120ba891850d377656877dbd81497c66b6f7dcd28826697870"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "spawnY",
+      "sha256": "c2b41f1550b05e9e3a1fd8d8b380d6c06686e622550e86586b5a683a8d67c8a0"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "pipelineUpdate",
+      "sha256": "7000ba9828d73785734326781aa5e1c8f7fbe2e6d994e0481c4e535b4960a683"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "setDude",
+      "sha256": "ddf07076bbc660509ff2919ce379d357b06c45f2b7555f0643feea6792a58dac"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "reset",
+      "sha256": "4f9c1bab1fcf2da7b95c854644a45a1eef1c37b1dcfef8cf4094645d3ab785cc"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "start",
+      "sha256": "11b042f038be9b3d33d0a23905d299eee6a51985d66c399505433eb045e14506"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "showVictory",
+      "sha256": "8f18a73f3913bdf7e82025b46ab258a72572dbda855952d56ac6446cdc2f0c98"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "pause",
+      "sha256": "2b7ffef9ca9d3026589b36188ce75b1da031366399cf342f482fde6392cb064c"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "burst",
+      "sha256": "794cce91509aaefebc8af09af2b995bde58b354c4a27d38a190b331c8c011aa0"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "hurt",
+      "sha256": "be068d7a90b525c3feefc3b63f16172267bfc689fb3f40de59483c323cbb0693"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "fire",
+      "sha256": "f9be155be3cd87b887d5d304a82c09ea50d1c766b533b3822a46b07091ce2378"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "targets",
+      "sha256": "cc715e11476858a843ff71e1c5cb08b704eb73bbc0e88b920a720cc26e4b02de"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "hit",
+      "sha256": "9479c15ee167fb41728ad27b09e35a2efb98c27a93c2b8cb00bd6353d8c0737b"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "hitRaw",
+      "sha256": "f81ca92ac43246caa7963cbd6a6253b13dc2c8153afa923613681741e7b94bf7"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "splash",
+      "sha256": "ca8c0ca253f6727e138d7060ec5012dd612d8e55923e89766834607d2a7759af"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "powers",
+      "sha256": "11a15c995980cd0a90bff899474db9c7c2ce6f6963421d51717f5ceba45b5f88"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "enemies",
+      "sha256": "a9afabdb49f3416cd42b65f07943c463104c053bb42ee09debc3f6ec0bee5e1e"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "summonSalmon",
+      "sha256": "55c197883170f2f352a2a4fa446699c8aedf0ba77859faee88f48bce7f24e131"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "bossUpdate",
+      "sha256": "5f7c1711f87dbdac32eb83671ce8ca589b38852c2a1de6b5f3b46c3e1f88df83"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "update",
+      "sha256": "20800bf6fa915f97bc93f908ba206d617626b3c8992a1106228fc12186cfc9d2"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "label",
+      "sha256": "a40c0835f6e13eb32f571a1839dca1aafadc600ad7030f5cce6d943cbddb896f"
+    },
+    {
+      "path": "js/core/quest-adventure.js",
+      "name": "tree",
+      "sha256": "5d20cb7c975ff614402a23c9921891a3cfa9a057ca266d18ffc9247d28563cb0"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "tile",
+      "sha256": "f2b1436a608673c83d09017e5483f095a5e08497d9cd9f3c9f8ab7cab4dd8a78"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "face",
+      "sha256": "dabf5d9d38b07795a9b8777710569e0e713cebb51c64f51438f53a6f33f86736"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "slab",
+      "sha256": "3c68d5792ee2f6e59e777c866a0b367bb6dec64c6f58083221b2ee4dc3822d4f"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "pavement",
+      "sha256": "16631c66ef3c3731088d0b88e433f784c55c9708be73bdb3650e2f2418a83804"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "building",
+      "sha256": "cddc1d5cde5200334bff1563f03f725ef92fb904032c40746598aa7825150fb1"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "forestBank",
+      "sha256": "5c6af89ed0d54f19f2e5d0377dedb5d622cc845fb8c0a9446b333960c1bcdf5a"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "districtKind",
+      "sha256": "9c8ed25f242cb60d4d084999672a4f6e3682572ee95bc34be60c4eed3604c278"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "districtGround",
+      "sha256": "9097da83387e8c9eed9e7f6f6a1fe127be1999b98c11019bcace40a855b62ec7"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "facade",
+      "sha256": "4980951cba0ac47c1a34a506dff287bddd0296c82c55d59bf486277cbaa80ede"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "thinIce",
+      "sha256": "8779e887c1143727f68f9cd00d6e6ffb7ced82cf1da146d04d87070b79e84c4f"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "lakeRipples",
+      "sha256": "999c2ef006d999e9115b81e73343cf942df1e9d857ba7324b1bcd36ac9b86392"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "relay",
+      "sha256": "57c549f188ba5d33501a3c274ac1d6c0489f19709f5896d58cc8060e98f7ea4f"
+    },
+    {
+      "path": "js/core/quest-materials.js",
+      "name": "status",
+      "sha256": "68344d391da174c1fc49d28be09a5a1f46835a1a3118c8e8ecb84c4ae8780127"
+    }
+  ]
+}

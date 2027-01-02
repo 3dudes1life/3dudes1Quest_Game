@@ -157,6 +157,7 @@
 c.save();const p=palettes[kind];c.fillStyle=p[3];c.fillRect(x+3,y+2,w-6,3);c.fillStyle=p[0];c.fillRect(x+w-6,y+5,3,h-5);c.fillRect(x+4,y+37,w-8,3);c.restore()}
   function thinIce(c,x,y,w,h){c.save();c.beginPath();c.rect(x,y,w,h);c.clip();c.fillStyle='#4d93ad';c.fillRect(x,y,w,h);for(let dx=8;dx<w;dx+=42){c.fillStyle='#153a54';c.fillRect(x+dx,y+4,13,2);c.fillRect(x+dx+11,y+6,2,6);c.fillRect(x+dx+13,y+10,9,2);c.fillRect(x+dx+20,y+12,2,8);c.fillStyle='#acd9e3';c.fillRect(x+dx+2,y+2,10,2)}c.restore()}
   function aurora(c,time,won,visible=true,progress=0){
+    if(window.QuestAlaskaArt?.loaded()){Object.assign(aura,QuestAlaskaArt.aurora(c,time,won,visible,progress));return;}
     aura.visible=visible;if(!visible)return;
     const phase=reducedMotion.matches?0:time*.00025,colors=won?['#ff5fa2','#ffae50','#ffe66d','#54e7b2','#76d3de','#977bde']:['#54e7b2','#76d3de','#977bde'];
     c.save();aura.visible=true;aura.won=won;aura.phase=phase;aura.maxAlpha=0;
@@ -200,7 +201,7 @@ c.save();const p=palettes[kind];c.fillStyle=p[3];c.fillRect(x+3,y+2,w-6,3);c.fil
         const x=(i*109+phase*(i%2+1))%1280,y=(i*83+phase*(i%3+1))%570;
         c.fillRect(x,y,i%3===0?4:2,2);
       }
-      for(let wx=Math.ceil(camera/320)*320;wx<camera+1280;wx+=320){
+      if(!window.QuestAlaskaArt?.loaded())for(let wx=Math.ceil(camera/320)*320;wx<camera+1280;wx+=320){
         if(wx<3320||wx>4400)continue;
         const x=wx-camera;c.fillStyle='#213b48';c.fillRect(x,480,44,40);
         c.fillStyle='#6e8b99';c.fillRect(x+3,483,38,3);

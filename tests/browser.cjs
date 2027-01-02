@@ -104,6 +104,7 @@ const server=http.createServer((req,res)=>{
   await require('./visual1997.cjs')(browser,base);
   await require('./world1-art.cjs')(browser,base);
   await require('./world2-art.cjs')(browser,base);
+  await require('./world3-art.cjs')(browser,base);
   await require('./refresh45.cjs')(browser,base);
   await require('./short-boss45.cjs')(browser,base);
   await require('./queen-showcase.cjs')(browser,base);

@@ -1,0 +1,3 @@
+# Alaska owner artwork — R3
+
+Two preserved owner-supplied masters; individual native cuts and one lossless atlas. Source crops, alpha masks, pivots, file hashes and animation derivations are in PROVENANCE.json. The existing floor, 12 fixed and 3 moving platforms, thin-ice spans, valve and relay targets are unchanged. Scenery and atmosphere read existing encounter/relay/victory state. Eight-phase loops derive a single coherent sample rather than cycling unrelated panels. Dogs/wolves, snowmobiles, mining buildings and ladders do not introduce gameplay. Original backgrounds, characters, audio and bosses are preserved.
